@@ -141,8 +141,34 @@ class WeeklyPaperTests(unittest.TestCase):
         self.assertIn("&lt;img src=x&gt;", rendered)
         self.assertIn("A &amp; B", rendered)
         self.assertIn(r"\[click\](https://example.test)", rendered)
-        card = ET.fromstring(weekly.render_week_card({
-            "week_start": "2026-11-30", "week_end": "2026-12-06", "papers": [paper]
-        }))
-        self.assertIn(paper["title"], list(card.itertext()))
-        self.assertFalse(any(node.tag.endswith("img") for node in card.iter()))
+
+    def test_readme_replaces_only_the_marked_section(self):
+        issue = {
+            "week_start": "2026-11-30", "week_end": "2026-12-06", "papers": [{
+                "title": "Tools for [Agentic] Recommendation", "url": "https://arxiv.org/abs/2612.00001",
+                "code": "https://github.com/example/paper",
+            }],
+        }
+        with TemporaryDirectory() as scratch:
+            path = Path(scratch) / "README.md"
+            path.write_text(f"# Intro\n{weekly.README_START}\nPrevious\n{weekly.README_END}\n## Install\n")
+            weekly.update_readme(path, issue)
+            before = path.read_bytes()
+            weekly.update_readme(path, issue)
+            self.assertEqual(path.read_bytes(), before)
+            text = path.read_text(encoding="utf-8")
+            self.assertTrue(text.startswith("# Intro\n"))
+            self.assertTrue(text.endswith("\n## Install\n"))
+            self.assertNotIn("Previous", text)
+            self.assertIn(r"[Tools for \[Agentic\] Recommendation](https://arxiv.org/abs/2612.00001)", text)
+            self.assertIn("[作者代码](https://github.com/example/paper)", text)
+
+    def test_code_links_require_author_evidence_and_public_implementation(self):
+        self.assertIsNone(weekly.CODE_MENTION.search("Baseline https://github.com/example/other"))
+        match = weekly.CODE_MENTION.search("Code is available at https://github.com/example/paper.")
+        self.assertEqual(match.group(1), "https://github.com/example/paper")
+        issue = {"papers": [{"id": "2612.01134"}, {"id": "2612.00002", "code": match.group(1)}]}
+        with patch.object(weekly, "code_available", side_effect=[True, False]):
+            weekly.verify_code_links(issue)
+        self.assertEqual(issue["papers"][0]["code"], "https://github.com/llm-ml/Agent-R")
+        self.assertNotIn("code", issue["papers"][1])

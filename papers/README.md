@@ -4,7 +4,9 @@
 
 每周一 09:16（北京时间），[GitHub Actions](../.github/workflows/weekly-papers.yml) 从 arXiv 的公开元数据中筛选上一完整周首次发布的论文。检索时间窗口按 UTC 的周一至周日计算。推荐任务与 Agent 机制都匹配才进入候选，普通生成式推荐或泛 Agent 论文不会仅因一个关键词入选。自动分类用于选读，正式分类与作者代码核验见人工索引。
 
-周报以 Markdown 和 JSON 保存到 `weekly-papers` 分支的 `papers/weekly/`。网站读取 `latest.json`，仓库 README 展示同一期生成的 `latest.svg`，最多预览四篇，点击可阅读全期。失败的检索不会覆盖上一份报告。
+周报以 Markdown 和 JSON 保存到 `weekly-papers` 分支的 `papers/weekly/`。门户直接读取 `latest.json`，Actions 会为仓库 README 的论文链接列表创建 PR，经现有审核流程合并。失败的检索不会覆盖上一份报告。
+
+作者代码来自 arXiv 明确提供的实现地址，或维护者登记的 [作者实现清单](author-code.json)。程序会检查对应的 GitHub 仓库是否公开且有内容。
 
 ## 本地预览与补录
 

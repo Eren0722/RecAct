@@ -1,6 +1,7 @@
 """Collect a completed week of Agentic Rec candidates from the arXiv Atom API."""
 
 import argparse
+import os
 import re
 import sys
 import time
@@ -10,7 +11,6 @@ from html import escape
 from json import dumps, loads
 from pathlib import Path
 from tempfile import NamedTemporaryFile
-from textwrap import wrap
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -18,7 +18,8 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 ARXIV_API = "https://export.arxiv.org/api/query"
-ATOM = {"a": "http://www.w3.org/2005/Atom", "s": "http://a9.com/-/spec/opensearch/1.1/"}
+ATOM = {"a": "http://www.w3.org/2005/Atom", "s": "http://a9.com/-/spec/opensearch/1.1/",
+        "arxiv": "http://arxiv.org/schemas/atom"}
 PAGE_SIZE = 80
 MAX_PAGES = 10
 MAX_FEED_BYTES = 2_000_000
@@ -66,6 +67,14 @@ MECHANISMS = {
     ),
     "evaluation": re.compile(r"\b(?:benchmarks?|bake[- ]off|evaluation frameworks?)\b", re.I),
 }
+CODE_REPO = re.compile(r"https://github\.com/([a-zA-Z0-9][a-zA-Z0-9-]*/[a-zA-Z0-9_.-]+[a-zA-Z0-9_-])")
+CODE_MENTION = re.compile(
+    r"\b(?:code|implementation|source)\s*(?:(?:is\s+)?(?:publicly\s+)?available\s+at\s*)?[:：]?\s*"
+    r"(" + CODE_REPO.pattern + r")(?=[/\s.)]|$)", re.I,
+)
+README_START = "<!-- weekly-papers:start -->"
+README_END = "<!-- weekly-papers:end -->"
+
 TOPIC_LABELS = {
     "memory": "Memory",
     "tools": "Tools",
@@ -162,6 +171,7 @@ def parse_feed(payload):
         except ValueError as error:
             raise ValueError("Paper has an invalid first-publication time") from error
         arxiv_id = identity["id"]
+        code = CODE_MENTION.search(metadata("arxiv:comment"))
         entries.append((int(identity["version"]), {
             "id": arxiv_id,
             "title": title,
@@ -170,6 +180,7 @@ def parse_feed(payload):
             "published": published.astimezone(UTC).date().isoformat(),
             "summary": excerpt(abstract),
             "topic": paper_topic(title, abstract),
+            **({"code": code.group(1)} if code else {}),
         }))
     return total, offset, entries
 
@@ -251,9 +262,10 @@ def render_week(issue):
     ]
     for paper in issue["papers"]:
         authors = ", ".join(markdown_text(author) for author in paper["authors"])
+        code = f" · [作者代码]({paper['code']})" if paper.get("code") else ""
         lines += [
             f"## [{markdown_text(paper['title'])}]({paper['url']})", "",
-            f"{TOPIC_LABELS[paper['topic']]} · {paper['published']} · {authors}", "",
+            f"{TOPIC_LABELS[paper['topic']]} · {paper['published']} · {authors}{code}", "",
             markdown_text(paper["summary"]), "",
         ]
     if not issue["papers"]:
@@ -274,39 +286,51 @@ def write_if_changed(path, content):
         temporary.unlink(missing_ok=True)
 
 
-def render_week_card(issue):
-    """Render a compact GitHub README preview from the same feed as the portal."""
+def code_available(url):
+    match = CODE_REPO.fullmatch(url)
+    if not match:
+        return False
+    headers = {
+        "User-Agent": "RecAct weekly papers",
+        "Accept": "application/vnd.github+json",
+    }
+    if token := os.environ.get("GH_TOKEN"):
+        headers["Authorization"] = f"Bearer {token}"
+    request = Request(f"https://api.github.com/repos/{match.group(1)}", headers=headers)
+    try:
+        with urlopen(request, timeout=8) as response:
+            metadata = loads(response.read(256_000))
+        return metadata["private"] is False and metadata["size"] > 0
+    except (OSError, ValueError, KeyError):
+        return False
+
+
+def verify_code_links(issue):
+    known = loads((ROOT / "papers" / "author-code.json").read_text(encoding="utf-8"))
+    for paper in issue["papers"]:
+        candidate = known.get(paper["id"]) or paper.pop("code", None)
+        if candidate and code_available(candidate):
+            paper["code"] = candidate
+        else:
+            paper.pop("code", None)
+
+
+def update_readme(path, issue):
+    content = path.read_text(encoding="utf-8")
+    if content.count(README_START) != 1 or content.count(README_END) != 1:
+        raise ValueError("README needs exactly one pair of weekly paper markers")
+    before, _, remaining = content.partition(README_START)
+    _, end, after = remaining.partition(README_END)
+    if not end:
+        raise ValueError("README weekly markers are out of order")
     papers = issue["papers"]
-    dates = f"{issue['week_start']} — {issue['week_end']}"
-    rows = []
-    y = 116
-    for paper in papers[:4]:
-        title_lines = wrap(paper["title"], width=62, max_lines=2, placeholder="…")
-        rows.append(f'<path d="M29 {y - 19}H691" stroke="#d9e3dc"/>')
-        rows.append(f'<path d="M32 {y - 8}h9l4 4v11H32z" fill="none" stroke="#217261"/>')
-        for line in title_lines:
-            rows.append(f'<text x="58" y="{y}" class="paper-title">{escape(line)}</text>')
-            y += 22
-        label = f"{paper['published']}  ·  {TOPIC_LABELS[paper['topic']]}"
-        rows.append(f'<text x="58" y="{y - 4}" class="meta">{escape(label)}</text>')
-        y += 34
-    footer = "View the complete issue ↗" if papers else "No matching papers this week ↗"
-    height = y + 22
-    return "\n".join([
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}">',
-        f'<title>RecAct weekly papers · {escape(dates)}</title>',
-        '<style>.paper-title{font:600 16px system-ui,sans-serif;fill:#173b35}'
-        '.meta{font:13px system-ui,sans-serif;fill:#41645b}'
-        '.date{font:13px system-ui,sans-serif;fill:#d7e9dc}</style>',
-        f'<rect x=".5" y=".5" width="719" height="{height - 1}" rx="16" fill="#f3f8f2" stroke="#c9dbd0"/>',
-        '<path d="M16 1h688a15 15 0 0 1 15 15v66H1V16A15 15 0 0 1 16 1z" fill="#123d36"/>',
-        '<path d="M30 25h23v24H30zM30 33h23m-17-12v8m11-8v8" fill="none" stroke="#bce2a8" stroke-width="1.7"/>',
-        '<text x="67" y="46" font-family="Georgia,serif" font-size="27" fill="#fff">Agentic Rec Weekly</text>',
-        f'<text x="31" y="68" class="date">{escape(dates)}  ·  {len(papers)} arXiv candidates</text>',
-        *rows,
-        f'<text x="31" y="{y - 4}" class="meta">{escape(footer)}</text>',
-        '</svg>', '',
-    ])
+    lines = ["", "", f"**{issue['week_start']} 至 {issue['week_end']}（UTC）**", ""]
+    for paper in papers:
+        code = f" · [作者代码]({paper['code']})" if paper.get("code") else ""
+        lines.append(f"- [{markdown_text(paper['title'])}]({paper['url']}){code}")
+    if not papers:
+        lines.append("本周未筛出符合条件的论文。")
+    write_if_changed(path, before + README_START + "\n".join(lines) + "\n\n" + README_END + after)
 
 
 def save_issue(issue, output_dir):
@@ -327,12 +351,10 @@ def save_issue(issue, output_dir):
         newest = (output_dir / f"{weeks[0]}.json").read_text(encoding="utf-8")
         if loads(newest)["week_start"] != weeks[0]:
             raise ValueError("Newest archived issue has an inconsistent date")
-    card = render_week_card(loads(newest))
     output_dir.mkdir(parents=True, exist_ok=True)
     write_if_changed(output_dir / f"{start}.md", render_week(issue))
     write_if_changed(output_dir / f"{start}.json", serialized)
     write_if_changed(output_dir / "latest.json", newest)
-    write_if_changed(output_dir / "latest.svg", card)
     write_if_changed(output_dir / "README.md", "\n".join(archive) + "\n")
 
 
@@ -340,14 +362,21 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--week", type=date.fromisoformat, help="first day of the week, a Monday in UTC")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "outputs" / "weekly-papers")
+    parser.add_argument("--readme", type=Path, help="update the marked weekly section in this README")
     args = parser.parse_args(argv)
+    if args.readme and args.readme.resolve() == (args.output_dir / "README.md").resolve():
+        parser.error("--readme must differ from the archive README")
     latest = previous_week(datetime.now(UTC).date())
     week_start = args.week or latest
     if week_start.weekday() != 0 or week_start > latest:
         parser.error("--week must be the Monday of a completed UTC week")
     try:
         issue = collect(week_start)
+        verify_code_links(issue)
         save_issue(issue, args.output_dir)
+        if args.readme:
+            latest_issue = loads((args.output_dir / "latest.json").read_text(encoding="utf-8"))
+            update_readme(args.readme, latest_issue)
     except (OSError, ValueError, KeyError) as error:
         parser.exit(1, f"Weekly papers update failed: {error}\n")
     print(f"{issue['week_start']} to {issue['week_end']}: {len(issue['papers'])} candidate papers")
