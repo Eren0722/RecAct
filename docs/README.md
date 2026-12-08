@@ -1,6 +1,6 @@
 # RecAct 文档
 
-[项目首页](../README.md) · [贡献指南](../CONTRIBUTING.md)
+[项目首页](../README.md) · [研究门户](https://eren0722.github.io/RecAct/) · [贡献指南](../CONTRIBUTING.md)
 
 ## 开发与协作
 
@@ -16,6 +16,7 @@
 | 我想查什么 | 从哪里开始 |
 |---|---|
 | 按综述原图找方向和代码 | [第 7 页项目索引](research/survey-page7-projects.md) |
+| 跟进上一周的 arXiv 论文 | [每周论文入口与归档说明](../papers/README.md) |
 | 查综述原表和全部参考文献 | [综述分类表](research/survey-taxonomy.md) · [完整参考文献](research/survey-bibliography.md) |
 | 看综述之后的工作和公开实现 | [论文与代码总索引](research/agentic-rec-papers.md) |
 | 看推理时的证据获取、工具使用与 SID 生成 | [Agentic Rec / GR 专题](research/agentic-gr-reading.md) |
@@ -29,6 +30,7 @@
 | [`configs/`](../configs/) | 数据集、模型和实验配置 |
 | [`tools/`](../tools/) | 环境安装与本地检查 |
 | [`tests/`](../tests/) | 单元测试与合成样例 |
+| [`papers/`](../papers/) | 每周论文入口、来源和维护说明 |
 | [`docs/`](.) | `guides/` 放开发指南，`reference/` 放协议与参考指标，`research/` 放综述和论文专题 |
 | [`licenses/`](../licenses/) | 第三方许可证 |
 

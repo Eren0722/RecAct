@@ -1,0 +1,63 @@
+name: Weekly papers
+
+on:
+  schedule:
+    - cron: '16 1 * * 1'
+  workflow_dispatch:
+    inputs:
+      week:
+        description: 'Optional Monday (YYYY-MM-DD) for a completed week'
+        type: string
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-papers
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'Eren0722/RecAct' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch and publish the completed week
+        shell: bash
+        env:
+          REQUESTED_WEEK: ${{ inputs.week }}
+        run: |
+          archive_ref=refs/heads/weekly-papers
+          archive_dir="$RUNNER_TEMP/weekly-papers"
+          if git ls-remote --exit-code origin "$archive_ref" >/dev/null; then
+            git fetch --no-tags --depth=1 origin "$archive_ref"
+            archive_base=FETCH_HEAD
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then
+              exit "$status"
+            fi
+            archive_base=HEAD
+          fi
+          git worktree add --detach "$archive_dir" "$archive_base"
+
+          options=(--output-dir "$archive_dir/papers/weekly")
+          if [ -n "$REQUESTED_WEEK" ]; then
+            options+=(--week "$REQUESTED_WEEK")
+          fi
+          python tools/update_weekly_papers.py "${options[@]}"
+
+          git -C "$archive_dir" add -- papers/weekly
+          if git -C "$archive_dir" diff --cached --quiet; then
+            echo 'This weekly archive is already up to date.'
+            exit 0
+          fi
+          git -C "$archive_dir" -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Update the weekly Agentic Rec archive'
+          git -C "$archive_dir" push origin "HEAD:$archive_ref"
