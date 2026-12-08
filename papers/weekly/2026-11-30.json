@@ -19,7 +19,8 @@
       ],
       "published": "2026-12-01",
       "summary": "Modern recommender systems leverage heterogeneous recommendation pathways to capture different aspects of user preferences, while large language models (LLMs) offer new opportunities for contextual…",
-      "topic": "memory"
+      "topic": "memory",
+      "code": "https://github.com/llm-ml/Agent-R"
     },
     {
       "id": "2611.40294",
