@@ -23,9 +23,16 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 ## 每周论文
 
-[![最新一期 Agentic Rec 周报，点击查看完整论文列表](https://raw.githubusercontent.com/Eren0722/RecAct/weekly-papers/papers/weekly/latest.svg)](https://eren0722.github.io/RecAct/#weekly)
+<!-- weekly-papers:start -->
 
-每周一更新上一完整周的 arXiv 候选。 [查看完整周报与筛选](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
+**2026-11-30 至 2026-12-06（UTC）**
+
+- [Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation](https://arxiv.org/abs/2612.01134) · [作者代码](https://github.com/llm-ml/Agent-R)
+- [ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems](https://arxiv.org/abs/2611.40294)
+
+<!-- weekly-papers:end -->
+
+每周一自动归档上一完整周的 arXiv 候选，并生成 README 更新供审核。 [查看实时周报与筛选](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
 
 ## 快速开始
 

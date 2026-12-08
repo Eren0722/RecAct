@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: weekly-papers
@@ -31,6 +32,7 @@ jobs:
         shell: bash
         env:
           REQUESTED_WEEK: ${{ inputs.week }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           archive_ref=refs/heads/weekly-papers
           archive_dir="$RUNNER_TEMP/weekly-papers"
@@ -50,14 +52,46 @@ jobs:
           if [ -n "$REQUESTED_WEEK" ]; then
             options+=(--week "$REQUESTED_WEEK")
           fi
-          python tools/update_weekly_papers.py "${options[@]}"
+          python tools/update_weekly_papers.py "${options[@]}" --readme README.md
 
           git -C "$archive_dir" add -- papers/weekly
-          if git -C "$archive_dir" diff --cached --quiet; then
-            echo 'This weekly archive is already up to date.'
+          git -C "$archive_dir" rm --ignore-unmatch -- papers/weekly/latest.svg
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git -C "$archive_dir" diff --cached --quiet; then
+            git -C "$archive_dir" commit -m 'Update the weekly Agentic Rec archive'
+            git -C "$archive_dir" push origin "HEAD:$archive_ref"
+          fi
+
+          if git diff --quiet -- README.md; then
+            echo 'The README already lists this issue.'
             exit 0
           fi
-          git -C "$archive_dir" -c user.name='github-actions[bot]' \
-            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m 'Update the weekly Agentic Rec archive'
-          git -C "$archive_dir" push origin "HEAD:$archive_ref"
+          week="$(python -c 'import json, sys; print(json.load(open(sys.argv[1]))["week_start"])' "$archive_dir/papers/weekly/latest.json")"
+          branch="automation/weekly-papers-$week"
+          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            open_pr="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$branch" --state open --json number --jq '.[].number')"
+            if [ -n "$open_pr" ]; then
+              echo 'This issue already has an open README pull request.'
+              exit 0
+            fi
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then
+              exit "$status"
+            fi
+            git add -- README.md
+            git commit -m "Update README weekly papers for $week"
+            git push origin "HEAD:refs/heads/$branch"
+          fi
+          if result="$(gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title "Update weekly papers for $week" \
+            --body 'Refresh the generated README list using the latest arXiv archive. Please review the paper scope and author code links before merging.' 2>&1)"; then
+            echo "$result"
+          elif [[ "$result" == *'GitHub Actions is not permitted to create or approve pull requests'* ]]; then
+            url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
+            echo "GitHub Actions cannot open the PR under the repository's current settings."
+            printf '[Open the prepared README pull request](%s)\n' "$url" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "$result" >&2
+            exit 1
+          fi
