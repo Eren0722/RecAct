@@ -163,6 +163,24 @@ class WeeklyPaperTests(unittest.TestCase):
             self.assertIn(r"[Tools for \[Agentic\] Recommendation](https://arxiv.org/abs/2612.00001)", text)
             self.assertIn("[作者代码](https://github.com/example/paper)", text)
 
+    def test_month_excludes_older_papers_but_keeps_browsable_weeks(self):
+        with TemporaryDirectory() as scratch:
+            output = Path(scratch)
+            for start, end, paper in [
+                ("2026-11-02", "2026-11-08", "2611.00001"),
+                ("2026-11-09", "2026-11-15", "2611.00002"),
+                ("2026-11-30", "2026-12-06", "2612.00001"),
+            ]:
+                weekly.save_issue({"week_start": start, "week_end": end, "papers": [{
+                    "id": paper, "title": paper, "published": start, "authors": [],
+                    "summary": "", "url": f"https://arxiv.org/abs/{paper}", "topic": "tools",
+                }]}, output)
+            month = weekly.save_month(output)
+            self.assertEqual(month["week_start"], "2026-11-09")
+            self.assertEqual(month["week_end"], "2026-12-06")
+            self.assertEqual([paper["id"] for paper in month["papers"]], ["2612.00001", "2611.00002"])
+            self.assertEqual(month["weeks"][-1], "2026-11-02")
+
     def test_code_links_require_author_evidence_and_public_implementation(self):
         self.assertIsNone(weekly.CODE_MENTION.search("Baseline https://github.com/example/other"))
         match = weekly.CODE_MENTION.search("Code is available at https://github.com/example/paper.")

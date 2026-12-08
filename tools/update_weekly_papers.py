@@ -358,6 +358,30 @@ def save_issue(issue, output_dir):
     write_if_changed(output_dir / "README.md", "\n".join(archive) + "\n")
 
 
+def save_month(output_dir):
+    latest = loads((output_dir / "latest.json").read_text(encoding="utf-8"))
+    start = date.fromisoformat(latest["week_start"]) - timedelta(weeks=3)
+    weeks = sorted(
+        (path.stem for path in output_dir.glob("????-??-??.json")
+         if re.fullmatch(r"\d{4}-\d{2}-\d{2}", path.stem) and path.with_suffix(".md").is_file()),
+        reverse=True,
+    )
+    papers = {}
+    for week in weeks:
+        if start.isoformat() <= week <= latest["week_start"]:
+            issue = loads((output_dir / f"{week}.json").read_text(encoding="utf-8"))
+            for paper in issue["papers"]:
+                papers.setdefault(paper["id"], paper)
+    month = {
+        "week_start": start.isoformat(),
+        "week_end": latest["week_end"],
+        "papers": sorted(papers.values(), key=lambda paper: (paper["published"], paper["id"]), reverse=True),
+        "weeks": weeks,
+    }
+    write_if_changed(output_dir / "month.json", dumps(month, ensure_ascii=False, indent=2) + "\n")
+    return month
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--week", type=date.fromisoformat, help="first day of the week, a Monday in UTC")
@@ -371,15 +395,23 @@ def main(argv=None):
     if week_start.weekday() != 0 or week_start > latest:
         parser.error("--week must be the Monday of a completed UTC week")
     try:
-        issue = collect(week_start)
-        verify_code_links(issue)
-        save_issue(issue, args.output_dir)
+        weeks = [week_start]
+        if args.week is None:
+            recent = (week_start - timedelta(weeks=offset) for offset in range(7, 0, -1))
+            weeks = [week for week in recent
+                     if not (args.output_dir / f"{week.isoformat()}.json").is_file()] + weeks
+        for index, week in enumerate(weeks):
+            if index:
+                time.sleep(3)
+            issue = collect(week)
+            verify_code_links(issue)
+            save_issue(issue, args.output_dir)
+            print(f"{issue['week_start']} to {issue['week_end']}: {len(issue['papers'])} candidate papers")
+        month = save_month(args.output_dir)
         if args.readme:
-            latest_issue = loads((args.output_dir / "latest.json").read_text(encoding="utf-8"))
-            update_readme(args.readme, latest_issue)
+            update_readme(args.readme, month)
     except (OSError, ValueError, KeyError) as error:
         parser.exit(1, f"Weekly papers update failed: {error}\n")
-    print(f"{issue['week_start']} to {issue['week_end']}: {len(issue['papers'])} candidate papers")
 
 
 if __name__ == "__main__":

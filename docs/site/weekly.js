@@ -1,125 +1,108 @@
 "use strict";
 
-const weeklyFeed = "https://raw.githubusercontent.com/Eren0722/RecAct/weekly-papers/papers/weekly/latest.json";
-const topicLabels = new Map([
-  ["memory", "记忆"],
-  ["tools", "工具"],
-  ["planning", "规划"],
-  ["simulation", "模拟"],
-  ["evaluation", "评测"],
-  ["self-improvement", "自改进"],
-  ["agentic-recommendation", "Agentic Rec"],
+const feed = "https://raw.githubusercontent.com/Eren0722/RecAct/weekly-papers/papers/weekly/";
+const topics = new Map([
+  ["memory", "记忆"], ["tools", "工具"], ["planning", "规划"],
+  ["simulation", "模拟"], ["evaluation", "评测"], ["self-improvement", "自改进"],
 ]);
 const controls = document.getElementById("weekly-controls");
+const period = document.getElementById("paper-week");
+const older = document.getElementById("week-older");
+const newer = document.getElementById("week-newer");
 const search = document.getElementById("paper-search");
-const topic = document.getElementById("paper-topic");
-const publicationDate = document.getElementById("week-date");
+const dateLabel = document.getElementById("week-date");
 const list = document.getElementById("paper-list");
 const status = document.getElementById("weekly-status");
 const retry = document.getElementById("weekly-retry");
-let papers = [];
 
-function isDate(value) {
-  return typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value);
-}
+let month;
+let report;
+let selection = 0;
+let request = 0;
 
-function isPaper(entry) {
-  if (!entry || typeof entry.title !== "string" || !entry.title.trim() ||
-      typeof entry.url !== "string" || !Array.isArray(entry.authors) ||
-      !entry.authors.every((name) => typeof name === "string") ||
-      !isDate(entry.published) || !topicLabels.has(entry.topic) ||
-      typeof entry.summary !== "string") {
-    return false;
-  }
-  try {
-    const url = new URL(entry.url);
-    return url.origin === "https://arxiv.org" && url.pathname.startsWith("/abs/");
-  } catch {
-    return false;
-  }
-}
-
-function createTextElement(tag, value, className = "") {
-  const element = document.createElement(tag);
-  element.textContent = value;
-  if (className) element.className = className;
-  return element;
-}
+const isoDate = /^\d{4}-\d{2}-\d{2}$/;
 
 function paperRow(paper) {
   const item = document.createElement("li");
-  const header = document.createElement("h3");
-  const title = createTextElement("a", paper.title);
-  title.href = paper.url;
-  header.append(title);
-  item.append(
-    createTextElement("p", `${paper.published} · ${topicLabels.get(paper.topic)}`, "paper-meta"),
-    header,
-    createTextElement("p", paper.authors.join(" · "), "paper-authors"),
-  );
-  if (paper.summary.trim()) {
-    const details = document.createElement("details");
-    const abstract = createTextElement("p", paper.summary);
-    abstract.lang = "en";
-    details.append(createTextElement("summary", "查看摘要节选"), abstract);
-    item.append(details);
+  const heading = document.createElement("h2");
+  const title = document.createElement("a");
+  title.href = `https://arxiv.org/abs/${paper.id}`;
+  title.textContent = paper.title;
+  heading.append(title);
+
+  const meta = document.createElement("p");
+  meta.className = "paper-meta";
+  meta.textContent = [paper.published, topics.get(paper.topic) || "Agentic Rec", ...paper.authors].join(" · ");
+  item.append(heading, meta);
+
+  if (/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(paper.code)) {
+    const code = document.createElement("a");
+    code.className = "paper-code";
+    code.href = paper.code;
+    code.textContent = "作者代码 ↗";
+    item.append(code);
   }
   return item;
 }
 
-function refreshResults() {
-  const query = search.value.trim().toLocaleLowerCase();
-  const matching = papers.filter((paper) => {
-    return (!topic.value || paper.topic === topic.value) &&
-      [paper.title, ...paper.authors].some((value) => value.toLocaleLowerCase().includes(query));
-  });
-  list.replaceChildren(...matching.map(paperRow));
-  if (!papers.length) {
-    status.textContent = "该周未发现符合筛选条件的论文。";
-  } else if (!matching.length) {
-    status.textContent = "没有匹配的论文。试试其他关键词或研究方向。";
-  } else {
-    status.textContent = `显示 ${matching.length} / ${papers.length} 篇候选论文`;
-  }
+function render() {
+  if (!report) return;
+  const query = search.value.trim().toLowerCase();
+  const matches = report.papers.filter(paper =>
+    [paper.title, ...paper.authors].some(value => value.toLowerCase().includes(query)));
+  list.replaceChildren(...matches.map(paperRow));
+  status.textContent = query ? `匹配 ${matches.length} / ${report.papers.length} 篇` : `${matches.length} 篇候选论文`;
 }
 
-async function loadWeekly() {
-  retry.hidden = true;
-  controls.hidden = true;
-  status.textContent = "正在加载论文周报…";
-  try {
-    const response = await fetch(weeklyFeed, {
-      cache: "no-cache",
-      signal: AbortSignal.timeout(10000),
-    });
-    if (!response.ok) throw new Error(`Weekly feed: HTTP ${response.status}`);
-    const report = await response.json();
-    if (!isDate(report?.week_start) || !isDate(report.week_end) ||
-        !Array.isArray(report.papers) || !report.papers.every(isPaper)) {
-      throw new Error("Invalid weekly feed");
-    }
+async function fetchReport(file) {
+  const response = await fetch(feed + file, { cache: "no-cache", signal: AbortSignal.timeout(10000) });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const issue = await response.json();
+  if (!isoDate.test(issue?.week_start) || !isoDate.test(issue.week_end) || !Array.isArray(issue.papers) ||
+      !issue.papers.every(paper => /^(\d{4}\.\d{4,5}|[a-z][a-z.-]*\/\d{7})$/.test(paper?.id) &&
+        typeof paper.title === "string" && Array.isArray(paper.authors) &&
+        paper.authors.every(author => typeof author === "string"))) {
+    throw new Error("Invalid paper issue");
+  }
+  return issue;
+}
 
-    papers = report.papers;
-    publicationDate.textContent = `${report.week_start} — ${report.week_end}`;
-    const availableTopics = new Set(papers.map((paper) => paper.topic));
-    topic.replaceChildren(
-      new Option("全部方向", ""),
-      ...[...topicLabels]
-        .filter(([key]) => availableTopics.has(key))
-        .map(([key, label]) => new Option(label, key)),
-    );
-    search.value = "";
+async function show(index) {
+  const current = ++request;
+  selection = index;
+  report = null;
+  list.replaceChildren();
+  dateLabel.textContent = "";
+  retry.hidden = true;
+  status.textContent = "正在加载论文…";
+  try {
+    if (!month) {
+      const first = await fetchReport("month.json");
+      if (!Array.isArray(first.weeks) || !first.weeks.every(week => isoDate.test(week))) {
+        throw new Error("Invalid archive dates");
+      }
+      month = first;
+      period.replaceChildren(new Option("最近四周", ""), ...month.weeks.map(week => new Option(`${week} 当周`, week)));
+    }
+    period.selectedIndex = index;
+    newer.disabled = index === 0;
+    older.disabled = index >= month.weeks.length;
     controls.hidden = false;
-    refreshResults();
+    const issue = index === 0 ? month : await fetchReport(`${month.weeks[index - 1]}.json`);
+    if (current !== request) return;
+    report = issue;
+    dateLabel.textContent = `${issue.week_start} — ${issue.week_end} UTC`;
+    render();
   } catch {
-    papers = [];
-    list.replaceChildren();
-    status.textContent = "暂时无法加载周报。可以重试，或在 GitHub 查阅历史周报。";
+    if (current !== request) return;
+    status.textContent = "暂时无法加载论文，请重试。";
     retry.hidden = false;
   }
 }
 
-retry.addEventListener("click", loadWeekly);
-search.addEventListener("input", refreshResults);
-topic.addEventListener("change", refreshResults);
-loadWeekly();
+period.addEventListener("change", () => show(period.selectedIndex));
+older.addEventListener("click", () => show(selection + 1));
+newer.addEventListener("click", () => show(selection - 1));
+search.addEventListener("input", render);
+retry.addEventListener("click", () => show(selection));
+show(0);
