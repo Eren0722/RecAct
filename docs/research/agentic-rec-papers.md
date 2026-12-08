@@ -40,7 +40,7 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 2026-11-29 | [CRAFTS](https://arxiv.org/abs/2611.39730) | Agent 主导 · 技能与反馈 | 根据当前请求调用可迁移的判断技能，用失败轨迹修订技能库。 | [作者代码](https://github.com/ooYooYoo/CRAFTS_code) |
 | 2026-11-26 | [WeightRec](https://arxiv.org/abs/2611.36398) | Agent 辅助 · RSI | Agent 诊断推荐器、提出权重编辑，再用后续交互验证是否采用。 | 未核实 |
 | 2026-11-26 | [OEAR](https://arxiv.org/abs/2611.36008) | 优化 · 在线学习 | 从运行轨迹提炼经验，再将经验蒸馏给推荐 Agent 和用户模拟器。 | 未核实 |
-| 2026-11-25 | [Agentic Waterfall](https://arxiv.org/abs/2611.34407) | 需求与状态 | 浏览行为和显式意图写入持续状态，再驱动后续信息发现与排序。 | 论文所列代码地址核验时返回 404 |
+| 2026-11-25 | [Agentic Waterfall](https://arxiv.org/abs/2611.34407) | 需求与状态 | 浏览行为和显式意图写入持续状态，再驱动后续信息发现与排序。 | [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall) |
 | 2026-11-17 | [GuardAgent](https://arxiv.org/abs/2611.22274) | 可靠性 · 防护 | 用可更新的检测规则评估推荐系统对操纵性宣传文本的鲁棒性。 | 未核实 |
 | 2026-11-11 | [SimRec](https://arxiv.org/abs/2611.15426) | 模拟 · 交互 | 比较模拟反馈如何帮助推荐 Agent 决定搜索、追问或直接推荐。 | [入口](https://github.com/ZJU-REAL/SimRec) |
 | 2026-11-05 | [Memory-Aware Multi-Agent Architecture](https://arxiv.org/abs/2611.08718) | 记忆 · 多会话 | 把跨会话记忆接到查询与对话编排，关注持久信息如何影响推荐。 | 未核实 |

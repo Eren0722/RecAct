@@ -33,7 +33,7 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 - [CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills](https://arxiv.org/abs/2611.39730) · [作者代码](https://github.com/ooYooYoo/CRAFTS_code)
 - [WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits](https://arxiv.org/abs/2611.36398)
 - [Experience-Driven Online Learning for Agentic Recommender Systems](https://arxiv.org/abs/2611.36008)
-- [Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy](https://arxiv.org/abs/2611.34407)
+- [Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy](https://arxiv.org/abs/2611.34407) · [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall)
 - [Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents](https://arxiv.org/abs/2611.29613)
 - [MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation](https://arxiv.org/abs/2611.28604)
 - [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910)
