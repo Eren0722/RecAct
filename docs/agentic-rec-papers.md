@@ -4,6 +4,7 @@
 
 - [先读综述](#先读综述)
 - [近期论文](#近期论文)
+- [论文代码索引](#论文代码索引)
 - [按角色读论文](#按角色读论文)
 - [按能力找论文](#按能力找论文)
 - [评价与基准](#评价与基准)
@@ -30,6 +31,35 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 2026-11 | [Memory-Aware Multi-Agent Architecture for Conversational Recommendation](https://arxiv.org/abs/2611.08718) | 跨会话记忆如何进入查询与对话编排，实验如何检验跨会话信息利用。 |
 | 2026-11 | [τ-Rec-Books](https://arxiv.org/abs/2611.04459) | 规则模拟用户如何逐步披露需求，基准如何用目录元数据自动判分。 |
 | 2026-10 | [AGR](https://arxiv.org/abs/2610.26831) | 生成式检索怎样按需调用特征工具，以及工具取得的异质特征在何处进入检索。 |
+| 2026-09 | [LION](https://arxiv.org/abs/2609.15598) | 生成式推荐如何用稀疏键值记忆隔离不同的偏好变化，适合与文本型记忆对读。 |
+
+## 论文代码索引
+
+把综述引用的项目和近期公开发布的项目放在一起。能力标签用于查找起点，一个项目可以有多个标签。下表链接到公开的作者实现或基准入口。各项目的许可和运行条件以其仓库说明为准。
+
+| 方向 | 论文 | 作者代码或基准 | 代码里先看什么 |
+|---|---|---|---|
+| 记忆 · 协同 | [AgentCF](https://arxiv.org/abs/2310.09233) | [AgentCF](https://github.com/leoleojie/AgentCF-WWW) | 用户与物品 Agent 的记忆读写 |
+| 记忆 · 跨域 | [AgentCF++](https://arxiv.org/abs/2502.13843) | [AgentCF-plus](https://github.com/jhliu0807/AgentCF-plus) | 双层记忆与兴趣组共享记忆 |
+| 记忆 · 用户画像 | [PUMA](https://arxiv.org/abs/2410.17236) | [PersonalWAB](https://github.com/HongruCai/PersonalWAB) | 个性化 Web Agent 的情节记忆，属于相邻任务 |
+| 记忆 · 协同 | [MemRec](https://aclanthology.org/2026.acl-long.2061/) | [MemRec](https://github.com/rutgerswiselab/memrec) | 协同记忆的构建和检索 |
+| 记忆 · 持续适应 | [LION](https://arxiv.org/abs/2609.15598) | [Self-Evolving-Memory](https://github.com/JazyJiang/Self-Evolving-Memory-for-Generative-Recommendation) | 稀疏键值记忆和持续更新 |
+| 工具 · 外部信息 | [iAgent](https://aclanthology.org/2025.findings-acl.928/) | [iAgent](https://github.com/agiresearch/iAgent) | 用户指令与平台推荐之间的接口 |
+| 工具 · 属性 | [ToolRec](https://wujcan.github.io/papers/sigir24-toolrec.pdf) | [ToolRec-Code](https://github.com/Go0day/ToolRec-Code) | 属性推荐与检索工具 |
+| 工具 · 工作流 | [InteRecAgent](https://doi.org/10.1145/3731446) | [RecAI / InteRecAgent](https://github.com/microsoft/RecAI/tree/main/InteRecAgent) | 候选缓冲区和工具调用 |
+| 规划 · 用户预期 | [ECPO](https://aclanthology.org/2025.findings-acl.307/) | [ECPO](https://github.com/XueyangFeng/ECPO) | 用户期望确认、逐轮反馈和偏好样本构造 |
+| 规划 · 反思学习 | [Re2LLM](https://arxiv.org/abs/2403.16427) | [Re2LLM](https://github.com/wang1351/Re2LLM) | 如何从会话推荐错误中生成并选取反思提示 |
+| 规划 · 反思学习 | [MoRE](https://doi.org/10.1145/3705328.3748055) | [MoRE-Rec](https://github.com/E-qin/MoRE-Rec) | 反思提示的生成、迭代与选择 |
+| 多 Agent · 工作流 | [MACRec](https://arxiv.org/abs/2402.15235) | [MACRec](https://github.com/wzf2000/MACRec) | Manager 如何调度各角色 |
+| 多 Agent · 检索与排序 | [Agent-R](https://arxiv.org/abs/2612.01134) | [Agent-R](https://github.com/llm-ml/Agent-R) | 规划、记忆、排序三个 Agent 与候选预算 |
+| 模拟 · 反馈优化 | [AFL](https://arxiv.org/abs/2410.20027) | [AFL](https://github.com/Lanyu0303/AFL) | 推荐 Agent 和用户 Agent 的反馈循环 |
+| 模拟 · 用户行为 | [Agent4Rec](https://arxiv.org/abs/2310.10108) | [Agent4Rec](https://github.com/LehengTHU/Agent4Rec) | 用户画像、记忆和动作模块 |
+| 模拟 · 环境 | [RecInter](https://aclanthology.org/2025.emnlp-main.956/) | [RecInter](https://github.com/jinsong8/RecInter) | 用户和商家动作如何更新环境 |
+| 模拟 · 工具与追问 | [SimRec](https://arxiv.org/abs/2611.15426) | [SimRec](https://github.com/ZJU-REAL/SimRec) | 工具运行时、模拟用户和留出评测 |
+| 评测 · 对话 | [τ-Rec](https://arxiv.org/abs/2606.10156) | [tau-rec](https://github.com/nbharaths/tau-rec) | 电影任务环境和可验证评分 |
+| 评测 · 需求澄清 | [τ-Rec-Books](https://arxiv.org/abs/2611.04459) | [Books track](https://github.com/nbharaths/tau-rec/tree/main/data/tracks/books-wikidata-v2) | 图书元数据、规则模拟用户和任务校验 |
+
+[ARAG](https://arxiv.org/abs/2506.21931) 另有一份 [NVIDIA 参考实现](https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce/blob/main/docs/features/feature-07-recommendation-agent.md)，适合参考多 Agent 串接方式，实验配置需以各自材料为准。
 
 ## 按角色读论文
 
