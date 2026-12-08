@@ -6,6 +6,7 @@
 - [综述之后的论文](#综述之后的论文)
 - [按综述第 7 页找代码](survey-page7-projects.md)
 - [Agentic Rec / GR 专题](agentic-gr-reading.md)
+- [推荐系统自改进（RSI）专题](recommender-rsi.md)
 - [综述原表分类](survey-taxonomy.md)
 - [综述全部参考文献](survey-bibliography.md)
 - [论文代码索引](#论文代码索引)
