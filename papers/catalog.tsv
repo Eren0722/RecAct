@@ -1,0 +1,124 @@
+id	name	year	topics	preprint	venue	publication	resource	resource_url
+adaptjobrec	AdaptJobRec	2025	tools-rec,planning-interaction	2508.13423
+afl	Agentic Feedback Loop (AFL)	2024	memory,multi-optimization,simulation-environment,simulation-utility	2410.20027			code	gh:Lanyu0303/AFL
+agent-r	Agent-R	2026	multi-coordination,multi-communication	2612.01134			code	gh:llm-ml/Agent-R
+agent-recommender	AgentRecommender	2026	tools-rec,tools-attribute	2609.31166
+agent-society-challenge	AgentSociety Challenge	2025	simulation-environment,rec-quality	2502.18754			code	gh:tsinghua-fib-lab/AgentSocietyChallenge
+agent4rec	Agent4Rec	2023	simulation-user,simulation-validity	2310.10108	SIGIR 2024	doi:10.1145/3626772.3657844	code	gh:LehengTHU/Agent4Rec
+agentcf	AgentCF	2023	retrieval-content,retrieval-process,planning-representation,memory	2310.09233	WWW 2024	doi:10.1145/3589334.3645537	code	gh:leoleojie/AgentCF-WWW
+agentcf-plus	AgentCF++	2025	retrieval-content,retrieval-process,planning-representation,memory	2502.13843	SIGIR 2025	doi:10.1145/3726302.3730161	code	gh:jhliu0807/AgentCF-plus
+agentcom	AgentCom	2026	multi-communication	2608.08417
+agentcr	AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence	2026	optimization	2612.11277
+agentdr	AgentDR	2025	retrieval-content,tools-rec,memory,workflow,rec-quality	2510.05598	The Web Conference 2026	doi:10.1145/3774904.3792304
+agentic-tagger	AgenticTagger	2026	planning-representation,multi-communication	2602.05945	Findings of EMNLP 2026	acl:2026.findings-emnlp.2069
+agenticrag	AgenticRAG	2025	tools-external,tool-use,output-quality	2510.02668
+agenticrec	AgenticRec: Progressive Tool-Integrated Reasoning Optimization	2026	tool-use,optimization	2603.21613	Findings of EMNLP 2026	acl:2026.findings-emnlp.234	code	https://anonymous.4open.science/r/AgenticRec-FB16
+agentmmrec	AgentMMRec	2026	memory,tools-multimodal	2608.29410
+agentrecbench	AgentRecBench	2025	memory,action-quality,simulation-validity	2505.19623	NeurIPS 2025 Datasets and Benchmarks	https://proceedings.neurips.cc/paper_files/paper/2025/hash/e2d6f7249add096e26679eade1b4cc6f-Abstract-Datasets_and_Benchmarks_Track.html	code	gh:tsinghua-fib-lab/AgentSocietyChallenge/tree/final
+agentwebrec	AgentWebRec	2026	tools-external,multi-communication	2610.01705
+agentx	AgentX	2026	rsi	2606.26859
+agr	AGR: Agentic Generative Retrieval with Tool-Augmented Search	2026	tools-rec,tool-use,agentic-gr	2610.26831
+akf-agent	Intelligent Agents with Adaptive Knowledge Fusion	2025	planning-ranking,memory		The Web Conference 2025 Companion	doi:10.1145/3701716.3719230
+alignuser	AlignUSER	2026	simulation-user,simulation-validity	2601.00930
+amem4rec	AMEM4Rec	2026	memory	2602.08837
+antidote	ANTIDOTE	2026	output-quality,action-quality	2611.40294
+arag	ARAG	2025	retrieval-purpose,retrieval-content,retrieval-process,multi-coordination,multi-communication,output-quality	2506.21931
+atomrec	AtomRec	2026	retrieval-content,memory	2609.04882
+autorse	AutoRSE	2026	rsi,action-quality	2610.37228			code	gh:Ray-Tiann/AutoRSE
+belief-state	Agentic Recommender System with Hierarchical Belief-State Memory	2026	profile,memory	2605.14401
+carts	CARTS: Collaborative Agents for Recommendation Textual Summarization	2025	multi-communication,output-quality	2506.17765
+cath	CATH	2026	tools-multimodal,multi-coordination	2610.25801
+chainrec	ChainRec	2026	tool-use,workflow	2602.10490
+cogrec	CogRec	2025	workflow,output-quality	2512.24113
+coldllm	ColdLLM	2024	simulation-data,simulation-user,rec-quality,simulation-utility	2402.09176	WSDM 2025	doi:10.1145/3701551.3703546
+collab-rec	Collab-REC	2025	multi-coordination,multi-communication,multi-optimization,action-quality	2508.15030
+covemem	CoVeMem	2026	memory	2608.26895
+crafts	CRAFTS	2026	memory,optimization	2611.39730			code	gh:ooYooYoo/CRAFTS_code
+creagent	CreAgent	2025	simulation-environment	2502.07307			code	gh:shawnye2000/CreAgent
+cshi	CSHI	2024	simulation-user,simulation-validity	2405.08035	The Web Conference 2025	doi:10.1145/3696410.3714858	code	gh:zlxxlz1026/CSHI
+dealagent	DealAgent	2026	tool-use,workflow		Scientific Reports	doi:10.1038/s41598-026-82871-2
+decision4rec	Decision4Rec	2026	multi-coordination	2610.26035			code	gh:marcopoli/decision4rec
+drdt	DRDT: Dynamic Reflection with Divergent Thinking	2023	planning-ranking,workflow	2312.11336
+dualevolve	DualEvolve	2026	rsi	2611.04439
+ecpo	ECPO	2025	planning-interaction,optimization,rec-quality		Findings of ACL 2025	acl:2025.findings-acl.307	code	gh:XueyangFeng/ECPO
+evorec-dual	EvoRec: Self-Evolving Agentic Recommender Systems	2026	rsi	2606.28368
+evorec-tree	EvoRec: Dynamic Reflective Tree Planning	2026	workflow,optimization	2611.01977
+evoskillrec	EvoSkillRec	2026	rsi	2609.34552			code	gh:Xiaopengli1/EvoSkill-Rec
+fairgate	FAIRGate	2026	planning-ranking	2610.30359
+generative-user-sim	Evaluating LLMs as Generative User Simulators for Conversational Recommendation	2024	simulation-user,simulation-validity		NAACL 2024	acl:2024.naacl-long.83
+ggbond	GGBond	2025	simulation-environment	2505.21154
+google-self-evolving	Self-Evolving Recommendation System (Google / YouTube)	2026	rsi	2602.10226
+guardagent	GuardAgent	2026	action-quality	2611.22274
+harp	HARP	2026	planning-representation,profile,retrieval-content	2611.05319			code	gh:Jove-Zhen/HARP
+harpo	HARPO	2026	workflow,optimization,multi-coordination		ACL 2026	acl:2026.acl-long.1646	code	gh:harpo-bench/harpo-crs
+hybrid-macrs	Hybrid-MACRS	2024	tools-external,multi-coordination		RecSys 2024	doi:10.1145/3640457.3688061
+iagent	iAgent	2025	retrieval-purpose,retrieval-content,retrieval-process,tools-external		Findings of ACL 2025	acl:2025.findings-acl.928	code	gh:agiresearch/iAgent
+interecagent	InteRecAgent	2023	retrieval-process,planning-interaction,profile,memory,tool-use,workflow,rec-quality	2308.16505	ACM TOIS	doi:10.1145/3731446	code	gh:microsoft/RecAI/tree/main/InteRecAgent
+itemrag	ItemRAG	2025	retrieval-purpose	2511.15141			code	gh:kswoo97/ItemRAG
+lasso	Lasso	2025	simulation-user,simulation-utility		RecSys 2025	doi:10.1145/3705328.3748048
+llm-orchestrators	LLMs as Orchestrators for Recommendation Systems	2026	multi-coordination,multi-optimization	2601.19121
+macrec	MACRec	2024	tool-use,multi-coordination,multi-communication,action-quality	2402.15235	SIGIR 2024	doi:10.1145/3626772.3657669	code	gh:wzf2000/MACRec
+macrs	MACRS	2024	multi-coordination,multi-communication,multi-optimization,rec-quality	2402.01135
+madrec-aspects	MADREC: Multi-Aspect Driven LLM Agent	2025	profile,output-quality	2510.13371
+madrec-debate	MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate	2026	planning-ranking,multi-coordination,multi-communication,output-quality	2611.28604
+marc	MARC: Multimodal and Multi-task Agentic RAG	2025	tools-multimodal	2511.08181
+matcha	MATCHA	2025	multi-coordination,multi-communication,action-quality	2504.20094
+memory-multi-agent	Memory-Aware Multi-Agent Architecture with LLM-Based Orchestration	2026	memory,multi-coordination	2611.08718
+memrec	MemRec	2026	memory	2601.08816	ACL 2026	acl:2026.acl-long.2061	code	gh:rutgerswiselab/memrec
+mirroring-users	Mirroring Users: Preference-Aligned User Simulator	2025	simulation-user,simulation-validity	2508.18142
+mixragrec	MixRAGRec	2026	retrieval-process,multi-coordination	2605.28175	KDD 2026	doi:10.1145/3770855.3817630
+more	MoRE	2025	planning-ranking,workflow,optimization		RecSys 2025	doi:10.1145/3705328.3748055	code	gh:E-qin/MoRE-Rec
+multi-agent-internalization	Internalizing Multi-Agent Reasoning for Recommendation	2026	multi-optimization	2602.09829
+muser	MUSER	2026	memory,multi-coordination		CIKM 2026	doi:10.1145/3799682.3841142
+oear	OEAR	2026	memory,optimization,simulation-user	2611.36008
+pamo	MediateRec / PAMO	2026	profile,memory	2610.07588
+pcn-rec	PCN-Rec	2026	multi-coordination,multi-communication	2601.09771
+pmrecbench	PMRecBench	2026	tools-multimodal,action-quality	2611.06349
+privacy-preferences	Aligning Conversational Recommendation Agents with Users’ Privacy Preferences	2025	action-quality	2508.07672
+psyber	PsyBer-Agent	2026	simulation-user,simulation-validity	2610.13989
+puma	PUMA: Personalized Web Agents	2024	memory,workflow	2410.17236			code	gh:HongruCai/PersonalWAB
+rag-visualrec	RAG-VisualRec	2025	tools-multimodal	2506.20817			code	gh:RecSys-lab/RAG-VisualRec
+rah	RAH: RecSys–Assistant–Human	2023	retrieval-purpose,retrieval-content,workflow	2308.09904	IEEE Transactions on Computational Social Systems	doi:10.1109/TCSS.2024.3404039
+re2llm	Re2LLM	2024	planning-ranking,workflow,optimization	2403.16427			code	gh:wang1351/Re2LLM
+realworldshop	RealWorldShop	2026	rec-quality,simulation-environment	2609.38974
+reasonrec	ReasonRec	2026	tools-multimodal,tool-use		Findings of ACL 2026	acl:2026.findings-acl.391
+rec-evolve	RecEvolve	2026	rsi	2609.01622
+rec-mind	RecMind	2023	memory,tool-use,workflow,action-quality	2308.14296	Findings of NAACL 2024	acl:2024.findings-naacl.271
+recagent	RecAgent	2023	simulation-user,simulation-validity	2306.02552			code	gh:RUC-GSAI/YuLan-Rec
+recai	RecAI	2024	tools-rec,tools-external,memory	2403.06465			code	gh:microsoft/RecAI
+recbot	RecBot / IRF: Interactive Recommendation Agent with Active User Commands	2025	tools-rec,profile,multi-communication,multi-optimization,action-quality	2509.21317	KDD 2026	https://kdd2026.kdd.org/papers/
+recharness	RecHarness	2026	rsi	2607.29241			code	gh:6lyc/RecHarness
+recinter	RecInter	2025	simulation-environment	2505.16429	EMNLP 2025	acl:2025.emnlp-main.956	code	gh:jinsong8/RecInter
+recnet	RecNet: Self-Evolving Preference Propagation	2026	multi-optimization,memory	2601.21609
+recoworld	RecoWorld	2025	simulation-environment,simulation-utility	2509.10397	The Web Conference 2026 Companion	doi:10.1145/3774905.3794661
+recrsi	RecRSI / Try Before You Evolve	2026	rsi	2610.39352
+recthinker	RecThinker	2026	tool-use,workflow	2603.09843
+rectoolbench	RecToolBench	2026	output-quality,action-quality	2609.30717	Findings of EMNLP 2026	acl:2026.findings-emnlp.1132	code	gh:ShawnChenn/RecToolBench
+recusersim	RecUserSim	2025	simulation-user,simulation-validity	2507.22897
+remem	ReMem	2026	memory,tools-multimodal	2609.37311
+retrieval-multi-agent	Retrieval Augmented Multi-agent Recommender	2025	retrieval-process,multi-coordination		The Web Conference 2025 Companion	doi:10.1145/3701716.3719231
+rrcm	RRCM	2026	retrieval-content,tool-use	2605.07129
+ruleagent	RuleAgent	2025	memory,workflow	2503.23374
+sager	SAGER	2026	memory,optimization	2604.14972	Findings of EMNLP 2026	acl:2026.findings-emnlp.872
+sciencedb-ai	ScienceDB AI	2026	workflow,tool-use	2601.01118
+self-evolverec	Self-EvolveRec	2026	rsi	2602.12612	ICLR 2026	https://openreview.net/forum?id=KCcpSuocz0	code	gh:Sein-Kim/self_evolverec
+shape-your-feed	Shape Your Feed	2026	planning-interaction,profile,workflow,optimization	2608.06632	RecSys 2026	doi:10.1145/3773078.3831877
+simrec	SimRec	2026	simulation-user,workflow,simulation-utility	2611.15426			code	gh:ZJU-REAL/SimRec
+simtok	Simulating Filter Bubble on Short-video Recommender System with LLM Agents	2025	simulation-environment,simulation-validity	2504.08742
+srlf	SRLF: Set-Wise Reflective Learning	2025	planning-ranking,workflow	2511.11370
+steps	STEPS	2026	planning-interaction,workflow	2608.01949	RecSys 2026	doi:10.1145/3773078.3831932
+t-pra	T-PRA: Tunable LLM-based Proactive Recommendation Agent	2025	workflow,optimization		ACL 2025	acl:2025.acl-long.944	code	gh:gnaWeinrE/T-PRA
+taira	TAIRA	2025	tools-rec,planning-ranking,multi-coordination,multi-communication,multi-optimization,action-quality	2506.23485			code	gh:USTC-StarTeam/TAIRA
+talkplaydata	TalkPlayData 2	2025	simulation-data	2509.09685			data	https://huggingface.co/datasets/talkpl-ai/TalkPlayData-2
+tau-rec	τ-Rec	2026	rec-quality,output-quality,action-quality	2606.10156	RecSys 2026	doi:10.1145/3773078.3831847	code	gh:nbharaths/tau-rec
+tau-rec-books	τ-Rec-Books	2026	rec-quality,action-quality	2611.04459			benchmark	gh:nbharaths/tau-rec/tree/main/data/tracks/books-wikidata-v2
+tgr-evodag	TGR-EvoDAG	2026	rsi	2610.32326
+tmemagent	TMemAgent	2026	simulation-user		CIKM 2026	doi:10.1145/3799682.3840738
+toolrec	ToolRec	2024	tools-rec,tools-attribute,memory,tool-use,rec-quality,action-quality	2405.15114	SIGIR 2024	doi:10.1145/3626772.3657828	code	gh:Go0day/ToolRec-Code
+twi-star	TwiSTAR	2026	planning-ranking,workflow,agentic-gr	2605.11553
+usb-rec	USB-Rec	2025	simulation-utility,optimization		RecSys 2025	doi:10.1145/3705328.3748089
+userarena	UserArena	2026	simulation-validity,rec-quality	2610.30932			code	gh:RecGPT-Team/UserArena
+vragent	VRAgent-R1	2025	tools-multimodal,tool-use	2507.02626
+waterfall	Agentic Waterfall	2026	profile,memory,workflow	2611.34407			code	gh:XiaoLuoLYG/Agentic-Waterfall
+weightrec	WeightRec	2026	rsi	2611.36398
+wemusic	WeMusic-Agent	2025	tool-use,workflow	2512.16108

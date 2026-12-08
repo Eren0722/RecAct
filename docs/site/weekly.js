@@ -69,7 +69,7 @@ async function fetchReport(file) {
   return issue;
 }
 
-async function show(index) {
+async function show(index = null) {
   const current = ++request;
   selection = index;
   report = null;
@@ -86,6 +86,8 @@ async function show(index) {
       month = first;
       period.replaceChildren(new Option("最近四周", ""), ...month.weeks.map(week => new Option(`${week} 当周`, week)));
     }
+    index ??= month.weeks.length ? 1 : 0;
+    selection = index;
     period.selectedIndex = index;
     newer.disabled = index === 0;
     older.disabled = index >= month.weeks.length;
@@ -107,4 +109,4 @@ older.addEventListener("click", () => show(selection + 1));
 newer.addEventListener("click", () => show(selection - 1));
 search.addEventListener("input", render);
 retry.addEventListener("click", () => show(selection));
-show(0);
+show();

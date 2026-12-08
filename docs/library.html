@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8ff">
+  <meta name="description" content="按综述原文方向检索 Agentic Rec 历史论文、新论文与公开作者实现。">
+  <title>RecAct · Agentic Rec 论文库</title>
+  <link rel="icon" href="site/favicon.png" type="image/png">
+  <link rel="stylesheet" href="site/recact.css">
+  <script src="site/library.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="library.html"><img src="site/favicon.png" alt="" width="34" height="34">RecAct</a>
+      <nav aria-label="站点导航">
+        <a href="./#weekly">每周新增</a>
+        <a href="https://arxiv.org/pdf/2607.04433v1#page=7">综述分类图</a>
+        <a href="https://github.com/Eren0722/RecAct/blob/main/papers/library.md">GitHub 索引 ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <header class="intro">
+      <p class="edition">AGENTIC RECOMMENDATION</p>
+      <h1>Agentic Rec 论文库</h1>
+      <p>从综述的辅助、主导与模拟三个角色出发，查找历史代表作、近期论文、评测和作者代码。</p>
+    </header>
+    <section class="digest" aria-label="论文索引">
+      <div class="toolbar" id="library-controls" hidden>
+        <div class="library-direction">
+          <label for="library-topic">研究方向</label>
+          <select id="library-topic"><option value="">全部方向</option></select>
+        </div>
+        <div class="search">
+          <label for="library-search">查找论文</label>
+          <input id="library-search" type="search" placeholder="名称、年份或出版场所" autocomplete="off">
+        </div>
+        <label class="library-code-filter"><input type="checkbox" id="library-code"> 有作者代码</label>
+      </div>
+      <p class="issue" id="library-status" role="status">正在加载论文…</p>
+      <ol class="paper-list" id="library-list"></ol>
+      <noscript><p>请在 <a href="https://github.com/Eren0722/RecAct/blob/main/papers/library.md">GitHub 论文库</a>查看全部论文。</p></noscript>
+    </section>
+  </main>
+  <footer class="shell">
+    <a href="https://github.com/Eren0722/RecAct/blob/main/docs/research/survey-bibliography.md">综述全部参考文献 ↗</a>
+  </footer>
+</body>
+</html>
