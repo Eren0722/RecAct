@@ -1,0 +1,20 @@
+{
+  "week_start": "2026-10-12",
+  "week_end": "2026-10-18",
+  "papers": [
+    {
+      "id": "2610.18308",
+      "title": "SimInter: Evidence-Grounded User Simulation with Interview-Based Profile Enrichment for Conversational Recommender Systems",
+      "url": "https://arxiv.org/abs/2610.18308",
+      "authors": [
+        "Erfan Shahabi",
+        "Amirhossein Roshandel",
+        "Mohammad Sadegh Sadeghi",
+        "Azadeh Shakery"
+      ],
+      "published": "2026-10-13",
+      "summary": "Conversational Recommender Systems (CRSs) require reliable user simulators for cost-effective evaluation. LLM-based simulators have made realistic simulation possible but typically condition on profiles derived…",
+      "topic": "simulation"
+    }
+  ]
+}

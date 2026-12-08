@@ -1,0 +1,67 @@
+{
+  "week_start": "2026-11-16",
+  "week_end": "2026-11-22",
+  "papers": [
+    {
+      "id": "2611.29613",
+      "title": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents",
+      "url": "https://arxiv.org/abs/2611.29613",
+      "authors": [
+        "Junpeng Hou",
+        "Jiaxing Qu",
+        "Derek Cheng",
+        "Jaewon Yang",
+        "Abhinav Naikawadi",
+        "Karthik Subbian"
+      ],
+      "published": "2026-11-22",
+      "summary": "Web-scale recommender models evolve primarily through retraining or fine-tuning. We propose \\emph{weight coding}, a methodology for model evolution through direct, executable weight edits. A…",
+      "topic": "tools"
+    },
+    {
+      "id": "2611.28604",
+      "title": "MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation",
+      "url": "https://arxiv.org/abs/2611.28604",
+      "authors": [
+        "Zunlong Liu",
+        "Weijie Feng",
+        "Jingzhi Li",
+        "Lei Zhu",
+        "Zhiyong Cheng",
+        "Meng Wang"
+      ],
+      "published": "2026-11-21",
+      "summary": "Large Language Models (LLMs) are transforming recommender systems from conventional preference matching toward reasoning-driven and explainable decision-making. Multi-agent collaboration further advances this paradigm by…",
+      "topic": "planning"
+    },
+    {
+      "id": "2611.23910",
+      "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+      "url": "https://arxiv.org/abs/2611.23910",
+      "authors": [
+        "Matthew Li",
+        "Albert Jiongqian Liang",
+        "Dilip Raj"
+      ],
+      "published": "2026-11-18",
+      "summary": "The typical workflow for improving large-scale ranking and recommendation models is slow and tedious: an engineer forms a hypothesis, implements it as a code…",
+      "topic": "planning"
+    },
+    {
+      "id": "2611.22274",
+      "title": "GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation",
+      "url": "https://arxiv.org/abs/2611.22274",
+      "authors": [
+        "Shiyi Yang",
+        "Xinshu Li",
+        "Chen Wang",
+        "Xiwei Xu",
+        "Liming Zhu",
+        "Lina Yao"
+      ],
+      "published": "2026-11-17",
+      "summary": "In traditional recommender systems (RSs), textual information typically serves as auxiliary signals for representation learning. In contrast, in LLM-based RSs, textual information becomes the…",
+      "topic": "memory"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "week_start": "2026-10-19",
+  "week_end": "2026-10-25",
+  "papers": [
+    {
+      "id": "2610.32326",
+      "title": "TGR-EvoDAG: A DAG-based Multi-Agent Code Evolution Framework for Generative Recommendation on Tencent",
+      "url": "https://arxiv.org/abs/2610.32326",
+      "authors": [
+        "Junlin He",
+        "Junzhang Zhu",
+        "Yudong Li",
+        "Yihong Tang",
+        "Xuefeng Jiang",
+        "Wei Ma",
+        "Chengxiang Zhuo",
+        "Zang Li"
+      ],
+      "published": "2026-10-23",
+      "summary": "Large Language Model (LLM) agents have enabled automated code evolution for algorithm discovery. However, current recursive self-improvement (RSI) research for sequential recommendation faces a…",
+      "topic": "self-improvement"
+    },
+    {
+      "id": "2610.30359",
+      "title": "FAIRGate: Agentic Runtime Policy Selection and Verified Repair for Fairer Recommendation Delivery",
+      "url": "https://arxiv.org/abs/2610.30359",
+      "authors": [
+        "Navkar Jain",
+        "Enock Ayiku",
+        "Kenneth Fletcher"
+      ],
+      "published": "2026-10-21",
+      "summary": "Fairness-aware recommender systems often encode one fairness objective during training or apply a fixed re-ranking rule after scoring. In deployment, however, the appropriate fairness…",
+      "topic": "planning"
+    },
+    {
+      "id": "2610.26035",
+      "title": "Decision4Rec: A Jev-Inspired Framework of Decision Models on Knowledge and Active Graphs for Multi-Agent Recommender Systems",
+      "url": "https://arxiv.org/abs/2610.26035",
+      "authors": [
+        "Marco Polignano",
+        "Het Darshan Mehta",
+        "Pasquale Lops",
+        "Ernesto William De Luca",
+        "Giovanni Semeraro"
+      ],
+      "published": "2026-10-19",
+      "summary": "Decision models, such as the commercial Jev, are language models that return one probability for each option of a question instead of generating text.…",
+      "topic": "planning"
+    },
+    {
+      "id": "2610.25801",
+      "title": "Learning Complementary Agent Groups via Task Hypergraphs for Next-POI Recommendation with Missing Modalities",
+      "url": "https://arxiv.org/abs/2610.25801",
+      "authors": [
+        "Jinze Wang",
+        "Yuze Liu",
+        "Liang Yuan",
+        "Gaoyuan Du",
+        "Xiaohang Xu",
+        "Yong Xiang",
+        "Jiong Jin"
+      ],
+      "published": "2026-10-19",
+      "summary": "Next point-of-interest (POI) recommendation uses visit histories and POI content, but text and images are often missing. Large language model agents have been applied…",
+      "topic": "memory"
+    }
+  ]
+}

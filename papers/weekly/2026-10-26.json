@@ -1,0 +1,92 @@
+{
+  "week_start": "2026-10-26",
+  "week_end": "2026-11-01",
+  "papers": [
+    {
+      "id": "2611.01977",
+      "title": "EvoRec: A Unified Self-Evolving Agentic Recommender with Dynamic Reflection Trees",
+      "url": "https://arxiv.org/abs/2611.01977",
+      "authors": [
+        "Mengting Li",
+        "Long Zhang",
+        "Hao Jiang",
+        "Sheng Yu",
+        "Fei Pan",
+        "Peng Jiang"
+      ],
+      "published": "2026-11-01",
+      "summary": "Conventional recommender systems rely on fixed cascaded pipelines, limiting their ability to adapt to evolving user needs and feedback. Existing agentic recommenders introduce reasoning…",
+      "topic": "self-improvement"
+    },
+    {
+      "id": "2610.39289",
+      "title": "Federated Recommender Agents",
+      "url": "https://arxiv.org/abs/2610.39289",
+      "authors": [
+        "Jaehyung Lim",
+        "Woojoo Kim",
+        "Junyoung Kim",
+        "Dongha Kim",
+        "Wonbin Kweon",
+        "Hwanjo Yu"
+      ],
+      "published": "2026-10-29",
+      "summary": "LLM-powered recommender agents use reasoning and memory for personalization, but centralized access to user information raises privacy concerns, while isolated agents cannot learn from…",
+      "topic": "memory"
+    },
+    {
+      "id": "2610.37228",
+      "title": "AutoRSE: Evaluating LLM Agents as Recommendation Engineers for Self-Evolving Recommender Systems",
+      "url": "https://arxiv.org/abs/2610.37228",
+      "authors": [
+        "Rui Tian",
+        "Yi Fang",
+        "Yejin Hua",
+        "Du Wang",
+        "Yuzhe Wang",
+        "Minxuan Shan",
+        "Zirui Ren",
+        "Xinyu Lin",
+        "Chongming Gao",
+        "Wenjie Wang",
+        "Fuli Feng"
+      ],
+      "published": "2026-10-27",
+      "summary": "Recommender Systems Engineer Agents (RSE-Agents), which use LLM-based agents to autonomously improve recommendation algorithms, are emerging as a promising paradigm. However, their capabilities and…",
+      "topic": "self-improvement",
+      "code": "https://github.com/Ray-Tiann/AutoRSE"
+    },
+    {
+      "id": "2610.36389",
+      "title": "MAREval: A Multi-Agent Framework for Evaluating Natural Language Recommendation Explanations",
+      "url": "https://arxiv.org/abs/2610.36389",
+      "authors": [
+        "Reza Yousefi Maragheh",
+        "Jayesh Uddhav Kudase",
+        "Aysenur Inan",
+        "Ramin Giahi",
+        "Kai Zhao",
+        "Parth Parikh",
+        "Jianpeng Xu",
+        "Jason Cho",
+        "Evren Korpeoglu",
+        "Sushant Kumar"
+      ],
+      "published": "2026-10-26",
+      "summary": "Evaluating natural language explanations in recommender systems is essential for fostering user trust, transparency, and engagement. However, existing evaluation approaches like human evaluations, while…",
+      "topic": "planning"
+    },
+    {
+      "id": "2610.34673",
+      "title": "Agent Memory as Recommendation: Recommender-System Design for Long-Term Memory of LLM Agents",
+      "url": "https://arxiv.org/abs/2610.34673",
+      "authors": [
+        "Xinyu Zhang",
+        "Weiwei Sun"
+      ],
+      "published": "2026-10-26",
+      "summary": "Large language model (LLM) agents that serve users across many sessions must choose, for every request, the few stored memories that enter a limited…",
+      "topic": "memory"
+    }
+  ]
+}

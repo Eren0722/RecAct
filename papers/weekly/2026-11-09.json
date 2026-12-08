@@ -1,0 +1,45 @@
+{
+  "week_start": "2026-11-09",
+  "week_end": "2026-11-15",
+  "papers": [
+    {
+      "id": "2611.19847",
+      "title": "Reflection Is Not Always Worth It: Budgeted Reflection Allocation for Recommendation Agents",
+      "url": "https://arxiv.org/abs/2611.19847",
+      "authors": [
+        "Jinfeng Xu",
+        "Zheyu Chen",
+        "Ziyue Peng",
+        "Jianheng Tang",
+        "Zheng Lin",
+        "Wenhao Yuan",
+        "Jian Chen",
+        "Shujie Li",
+        "Victor Leung"
+      ],
+      "published": "2026-11-15",
+      "summary": "This work aims to make recommendation agents more efficient by reducing unnecessary LLM reflection while preserving full-catalog ranking and inference reranking. Since BRAVE changes…",
+      "topic": "planning"
+    },
+    {
+      "id": "2611.15426",
+      "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction",
+      "url": "https://arxiv.org/abs/2611.15426",
+      "authors": [
+        "Yaxin Zhang",
+        "Xingyu Wu",
+        "Yuchen Yan",
+        "Yuqin Dai",
+        "Hong Zhao",
+        "Lixing Shen",
+        "Zhan Chen",
+        "Jian Shao",
+        "Yongliang Shen"
+      ],
+      "published": "2026-11-11",
+      "summary": "LLM-based recommendation agents can search catalogs, inspect products, ask users, and revise rejected recommendations. However, these behaviors are often governed by hand-designed workflows, while…",
+      "topic": "simulation",
+      "code": "https://github.com/ZJU-REAL/SimRec"
+    }
+  ]
+}

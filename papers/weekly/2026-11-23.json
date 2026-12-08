@@ -1,0 +1,21 @@
+{
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "papers": [
+    {
+      "id": "2611.36008",
+      "title": "Experience-Driven Online Learning for Agentic Recommender Systems",
+      "url": "https://arxiv.org/abs/2611.36008",
+      "authors": [
+        "Xin Xia",
+        "Junliang Yu",
+        "Min Gao",
+        "Hongzhi Yin",
+        "Shane Culpepper"
+      ],
+      "published": "2026-11-26",
+      "summary": "Large language models have enabled a new generation of agentic recommender systems, where recommendation can be formulated as an interactive decision-making process. However, most…",
+      "topic": "simulation"
+    }
+  ]
+}

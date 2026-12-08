@@ -1,0 +1,173 @@
+{
+  "week_start": "2026-11-09",
+  "week_end": "2026-12-06",
+  "papers": [
+    {
+      "id": "2612.01134",
+      "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
+      "url": "https://arxiv.org/abs/2612.01134",
+      "authors": [
+        "Wei Yang",
+        "Zihan Lin",
+        "Zhishan Jiang",
+        "Yiqun Chen",
+        "Yu Xia",
+        "Rui Zhong",
+        "Jiaxin Mao",
+        "Cheng Chen",
+        "Huan Ren"
+      ],
+      "published": "2026-12-01",
+      "summary": "Modern recommender systems leverage heterogeneous recommendation pathways to capture different aspects of user preferences, while large language models (LLMs) offer new opportunities for contextual…",
+      "topic": "memory",
+      "code": "https://github.com/llm-ml/Agent-R"
+    },
+    {
+      "id": "2611.40294",
+      "title": "ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems",
+      "url": "https://arxiv.org/abs/2611.40294",
+      "authors": [
+        "Hongru Hou",
+        "Denghui Geng",
+        "Jinhui Huang",
+        "Zixi Liu",
+        "Zhitao Yin",
+        "Tiehua Mei",
+        "Weiyuan Li",
+        "Ao Xu",
+        "Hengrui Chen",
+        "Ganlin Xu",
+        "Jiaqing Liang",
+        "Deqing Yang"
+      ],
+      "published": "2026-11-30",
+      "summary": "Agentic recommender systems operate as proxies to bridge users with platforms. They receive requests and construct recommendations by actively querying external tools to retrieve…",
+      "topic": "tools"
+    },
+    {
+      "id": "2611.36008",
+      "title": "Experience-Driven Online Learning for Agentic Recommender Systems",
+      "url": "https://arxiv.org/abs/2611.36008",
+      "authors": [
+        "Xin Xia",
+        "Junliang Yu",
+        "Min Gao",
+        "Hongzhi Yin",
+        "Shane Culpepper"
+      ],
+      "published": "2026-11-26",
+      "summary": "Large language models have enabled a new generation of agentic recommender systems, where recommendation can be formulated as an interactive decision-making process. However, most…",
+      "topic": "simulation"
+    },
+    {
+      "id": "2611.29613",
+      "title": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents",
+      "url": "https://arxiv.org/abs/2611.29613",
+      "authors": [
+        "Junpeng Hou",
+        "Jiaxing Qu",
+        "Derek Cheng",
+        "Jaewon Yang",
+        "Abhinav Naikawadi",
+        "Karthik Subbian"
+      ],
+      "published": "2026-11-22",
+      "summary": "Web-scale recommender models evolve primarily through retraining or fine-tuning. We propose \\emph{weight coding}, a methodology for model evolution through direct, executable weight edits. A…",
+      "topic": "tools"
+    },
+    {
+      "id": "2611.28604",
+      "title": "MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation",
+      "url": "https://arxiv.org/abs/2611.28604",
+      "authors": [
+        "Zunlong Liu",
+        "Weijie Feng",
+        "Jingzhi Li",
+        "Lei Zhu",
+        "Zhiyong Cheng",
+        "Meng Wang"
+      ],
+      "published": "2026-11-21",
+      "summary": "Large Language Models (LLMs) are transforming recommender systems from conventional preference matching toward reasoning-driven and explainable decision-making. Multi-agent collaboration further advances this paradigm by…",
+      "topic": "planning"
+    },
+    {
+      "id": "2611.23910",
+      "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+      "url": "https://arxiv.org/abs/2611.23910",
+      "authors": [
+        "Matthew Li",
+        "Albert Jiongqian Liang",
+        "Dilip Raj"
+      ],
+      "published": "2026-11-18",
+      "summary": "The typical workflow for improving large-scale ranking and recommendation models is slow and tedious: an engineer forms a hypothesis, implements it as a code…",
+      "topic": "planning"
+    },
+    {
+      "id": "2611.22274",
+      "title": "GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation",
+      "url": "https://arxiv.org/abs/2611.22274",
+      "authors": [
+        "Shiyi Yang",
+        "Xinshu Li",
+        "Chen Wang",
+        "Xiwei Xu",
+        "Liming Zhu",
+        "Lina Yao"
+      ],
+      "published": "2026-11-17",
+      "summary": "In traditional recommender systems (RSs), textual information typically serves as auxiliary signals for representation learning. In contrast, in LLM-based RSs, textual information becomes the…",
+      "topic": "memory"
+    },
+    {
+      "id": "2611.19847",
+      "title": "Reflection Is Not Always Worth It: Budgeted Reflection Allocation for Recommendation Agents",
+      "url": "https://arxiv.org/abs/2611.19847",
+      "authors": [
+        "Jinfeng Xu",
+        "Zheyu Chen",
+        "Ziyue Peng",
+        "Jianheng Tang",
+        "Zheng Lin",
+        "Wenhao Yuan",
+        "Jian Chen",
+        "Shujie Li",
+        "Victor Leung"
+      ],
+      "published": "2026-11-15",
+      "summary": "This work aims to make recommendation agents more efficient by reducing unnecessary LLM reflection while preserving full-catalog ranking and inference reranking. Since BRAVE changes…",
+      "topic": "planning"
+    },
+    {
+      "id": "2611.15426",
+      "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction",
+      "url": "https://arxiv.org/abs/2611.15426",
+      "authors": [
+        "Yaxin Zhang",
+        "Xingyu Wu",
+        "Yuchen Yan",
+        "Yuqin Dai",
+        "Hong Zhao",
+        "Lixing Shen",
+        "Zhan Chen",
+        "Jian Shao",
+        "Yongliang Shen"
+      ],
+      "published": "2026-11-11",
+      "summary": "LLM-based recommendation agents can search catalogs, inspect products, ask users, and revise rejected recommendations. However, these behaviors are often governed by hand-designed workflows, while…",
+      "topic": "simulation",
+      "code": "https://github.com/ZJU-REAL/SimRec"
+    }
+  ],
+  "weeks": [
+    "2026-11-30",
+    "2026-11-23",
+    "2026-11-16",
+    "2026-11-09",
+    "2026-11-02",
+    "2026-10-26",
+    "2026-10-19",
+    "2026-10-12"
+  ]
+}

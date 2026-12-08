@@ -1,0 +1,95 @@
+{
+  "week_start": "2026-11-02",
+  "week_end": "2026-11-08",
+  "papers": [
+    {
+      "id": "2611.08718",
+      "title": "Memory-Aware Multi-Agent Architecture with LLM-based Orchestration for Conversational Recommendation",
+      "url": "https://arxiv.org/abs/2611.08718",
+      "authors": [
+        "Emilly Pitman de Castro",
+        "Vanessa Silva",
+        "Gustavo Kanno",
+        "Marcus Santos",
+        "Bruno Ferraz do Amaral",
+        "Marcelo Nogueira",
+        "Lucas Francisco Pellicer",
+        "Lucas Lanaro",
+        "Pedro Augusto Luiz",
+        "João Renato Ribeiro Manesco",
+        "Giovanni Carbinatti",
+        "Isabela de Lima Santos",
+        "Lucas Oliveira Jeronymo",
+        "Jeison Fappi",
+        "Raul Rotilli Aguirre",
+        "Fabio André Frantz",
+        "Renata De Paris",
+        "Fabiana Marucci",
+        "Lohan Silva",
+        "Vinicius Diniz Reolon",
+        "Wandemberg Gibaut"
+      ],
+      "published": "2026-11-05",
+      "summary": "Conversational recommender systems often treat user sessions in isolation, limiting their ability to capture how user intent evolves over time. While large language models…",
+      "topic": "memory"
+    },
+    {
+      "id": "2611.06349",
+      "title": "PMRecBench: A Benchmark for Personalization in Recommendation Agents under Multimodal Queries",
+      "url": "https://arxiv.org/abs/2611.06349",
+      "authors": [
+        "Xiaoyu Zhang",
+        "Yougang Lyu",
+        "Bin Wu",
+        "Sahan Bulathwela",
+        "Emine Yilmaz"
+      ],
+      "published": "2026-11-04",
+      "summary": "On Web platforms for shopping and entertainment, recommendation agents under multimodal queries aim to deliver personalized recommendations that satisfy users' visually specified requirements and…",
+      "topic": "evaluation"
+    },
+    {
+      "id": "2611.05319",
+      "title": "HARP: Training-Free Dual-Profile Agentic Communication for LLM-Based Recommendation",
+      "url": "https://arxiv.org/abs/2611.05319",
+      "authors": [
+        "Zhen Tao",
+        "Xun Zhou",
+        "Xuhui Chen",
+        "Ziyue Qiao",
+        "Qingqiang Sun"
+      ],
+      "published": "2026-11-03",
+      "summary": "In LLM-based recommendation, memory acts as a user-level agent in a memory-augmented backbone. Yet users and items remain asymmetric: only the user is given…",
+      "topic": "memory"
+    },
+    {
+      "id": "2611.04459",
+      "title": "$τ$-Rec-Books: A Disclosure-Controlled Benchmark for Requirement Elicitation in Agentic Recommender Systems",
+      "url": "https://arxiv.org/abs/2611.04459",
+      "authors": [
+        "Bharath Sivaram Narasimhan",
+        "Karthik R. Narasimhan"
+      ],
+      "published": "2026-11-03",
+      "summary": "While conversational recommendation systems provide a more natural user interface, they face the challenge of progressively discovering a user's needs before they can recommend…",
+      "topic": "evaluation"
+    },
+    {
+      "id": "2611.04203",
+      "title": "Toward User-Centered Agentic Recommendation: When Does Platform Competition Benefit Users?",
+      "url": "https://arxiv.org/abs/2611.04203",
+      "authors": [
+        "Kehan Zheng",
+        "Deyao Hong",
+        "Qian Li",
+        "Jun Zhang",
+        "Jie Jiang",
+        "Hongning Wang"
+      ],
+      "published": "2026-11-03",
+      "summary": "Conventional recommender systems operate within platform-specific catalogs, limiting access to potentially valuable resources across platforms. We propose user-centered agentic recommendation, a paradigm in which…",
+      "topic": "planning"
+    }
+  ]
+}
