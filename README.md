@@ -32,7 +32,7 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 <!-- weekly-papers:end -->
 
-每周一归档上一完整周的 arXiv 候选，并提交 README 更新 PR。 [查看实时周报与筛选](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
+每周一自动归档上一完整周的 arXiv 候选，并生成 README 更新供审核。 [查看实时周报与筛选](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
 
 ## 快速开始
 
