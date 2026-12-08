@@ -3,6 +3,36 @@
   "week_end": "2026-11-29",
   "papers": [
     {
+      "id": "2611.39730",
+      "title": "CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills",
+      "url": "https://arxiv.org/abs/2611.39730",
+      "authors": [
+        "Jiayin Feng",
+        "Min Gao",
+        "Zongwei Wang",
+        "Bincheng Gu",
+        "Junliang Yu"
+      ],
+      "published": "2026-11-29",
+      "summary": "LLM-based recommendation agents have demonstrated considerable potential in understanding user preferences and supporting personalized decision-making. However, existing approaches primarily rely on instance-specific interaction contexts…",
+      "topic": "self-improvement",
+      "code": "https://github.com/ooYooYoo/CRAFTS_code"
+    },
+    {
+      "id": "2611.36398",
+      "title": "WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits",
+      "url": "https://arxiv.org/abs/2611.36398",
+      "authors": [
+        "Xu Huang",
+        "Jiawei Feng",
+        "Hongzheng Qin",
+        "Jiancan Wu"
+      ],
+      "published": "2026-11-26",
+      "summary": "Sequential recommenders require continual adaptation as new user interactions arrive, item popularity changes, and previously unseen items enter the catalog. Existing update methods typically…",
+      "topic": "self-improvement"
+    },
+    {
       "id": "2611.36008",
       "title": "Experience-Driven Online Learning for Agentic Recommender Systems",
       "url": "https://arxiv.org/abs/2611.36008",
@@ -16,6 +46,22 @@
       "published": "2026-11-26",
       "summary": "Large language models have enabled a new generation of agentic recommender systems, where recommendation can be formulated as an interactive decision-making process. However, most…",
       "topic": "simulation"
+    },
+    {
+      "id": "2611.34407",
+      "title": "Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy",
+      "url": "https://arxiv.org/abs/2611.34407",
+      "authors": [
+        "Yige Luo",
+        "Shining Zhang",
+        "Jikun Liu",
+        "Hongjiao Qiang",
+        "Ran Guan"
+      ],
+      "published": "2026-11-25",
+      "summary": "We formalize Agentic Waterfall Feed, a new problem of personalized information discovery in which users actively direct recommendations and the system adapts to evolving…",
+      "topic": "planning",
+      "code": "https://github.com/XiaoLuoLYG/Agentic-Waterfall"
     }
   ]
 }

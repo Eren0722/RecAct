@@ -3,6 +3,22 @@
   "week_end": "2026-12-06",
   "papers": [
     {
+      "id": "10.1038/s41598-026-82871-2",
+      "title": "DealAgent: an agentic AI framework for deal optimization in recommender systems",
+      "published": "2026-12-03",
+      "venue": "Scientific Reports · 在线发表",
+      "url": "https://doi.org/10.1038/s41598-026-82871-2",
+      "authors": [
+        "Waqar Ali",
+        "May Altulyan",
+        "Rajesh Kumar",
+        "Belal Abuhaija",
+        "Shahid Yousaf"
+      ],
+      "topic": "planning",
+      "summary": "通过需求解析、动作规划和多属性比较，为用户筛选具体交易方案。"
+    },
+    {
       "id": "2612.01134",
       "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
       "url": "https://arxiv.org/abs/2612.01134",
