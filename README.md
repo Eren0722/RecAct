@@ -1,12 +1,32 @@
-# RecAct
+<div align="center">
 
-面向 Agentic Recommendation 的研究框架，为课题组提供共享的数据处理、T5-SID 推理接口和配对评测。
+<img src="docs/site/favicon.png" width="56" height="56" alt="">
 
-**[快速开始](#快速开始) · [选题分类](#选题分类) · [文档导航](docs/README.md) · [贡献指南](CONTRIBUTING.md)**
+<h1>RecAct</h1>
+
+<p>Agentic Recommendation 研究框架 · 数据处理、T5-SID 推理与配对评测</p>
+
+**[研究门户](https://eren0722.github.io/RecAct/) · [每周论文](papers/README.md) · [文档导航](docs/README.md) · [参与贡献](CONTRIBUTING.md)**
+
+</div>
 
 ## 快速开始
 
-在 Python 3.12+ 环境中，从仓库根目录执行 `python tools/setup_env.py`。脚本会创建项目环境并运行测试和合成评测。激活项目环境后，运行 `recact download amazon2023_video_games` 下载官方数据。[环境、模型与 Agent 接入](docs/guides/getting-started.md) · [数据与评测约定](docs/reference/protocol.md)
+在仓库根目录使用 Python 3.12+ 运行以下命令，创建项目环境并运行测试和合成评测。
+
+```bash
+python tools/setup_env.py
+```
+
+激活项目环境后，运行 `recact download amazon2023_video_games` 下载官方数据。 [环境、模型与 Agent 接入](docs/guides/getting-started.md) · [数据与评测约定](docs/reference/protocol.md)
+
+## 研究入口
+
+| 我想做什么 | 从哪里开始 |
+|---|---|
+| 跟进最新论文 | [每周论文简报](https://eren0722.github.io/RecAct/#weekly) · [自动归档](papers/README.md) |
+| 根据综述选题、找公开实现 | [选题表](#选题分类) · [第 7 页项目索引](docs/research/survey-page7-projects.md) · [完整参考文献](docs/research/survey-bibliography.md) |
+| 系统读一个方向 | [Agentic Rec / GR](docs/research/agentic-gr-reading.md) · [推荐系统自改进（RSI）](docs/research/recommender-rsi.md) |
 
 ## 选题分类
 

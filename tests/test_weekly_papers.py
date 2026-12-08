@@ -1,0 +1,143 @@
+import json
+import unittest
+import xml.etree.ElementTree as ET
+from datetime import date
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+
+from tools import update_weekly_papers as weekly
+
+
+START = date(2026, 11, 30)
+
+
+def atom_page(records, *, total=None, offset=0):
+    atom = "{" + weekly.ATOM["a"] + "}"
+    search = "{" + weekly.ATOM["s"] + "}"
+    feed = ET.Element(atom + "feed")
+    ET.SubElement(feed, search + "totalResults").text = str(len(records) if total is None else total)
+    ET.SubElement(feed, search + "startIndex").text = str(offset)
+    for arxiv_id, published, title, abstract in records:
+        entry = ET.SubElement(feed, atom + "entry")
+        for field, value in {
+            "id": f"http://arxiv.org/abs/{arxiv_id}",
+            "title": title,
+            "published": published,
+            "summary": abstract,
+        }.items():
+            ET.SubElement(entry, atom + field).text = value
+        author = ET.SubElement(entry, atom + "author")
+        ET.SubElement(author, atom + "name").text = "Example Author"
+    return ET.tostring(feed, encoding="utf-8")
+
+
+class WeeklyPaperTests(unittest.TestCase):
+    def test_completed_week_crosses_years(self):
+        self.assertEqual(weekly.previous_week(date(2027, 1, 4)), date(2026, 12, 28))
+        self.assertEqual(weekly.previous_week(date(2027, 1, 10)), date(2026, 12, 28))
+        self.assertIn("submittedDate:[202612280000 TO 202701032359]", weekly.query_for(date(2026, 12, 28)))
+
+    def test_selects_recommendation_agent_mechanisms(self):
+        self.assertEqual(weekly.paper_topic(
+            "Memory-Augmented Agentic Recommendation",
+            "We build a recommender with a collaborative memory.",
+        ), "memory")
+        self.assertEqual(weekly.paper_topic(
+            "Tool-Using Agents for Conversational Recommendation",
+            "The agent calls a catalogue tool and revises its recommendation.",
+        ), "tools")
+        self.assertEqual(weekly.paper_topic(
+            "Recursive Self-Improvement of Recommender Systems",
+            "We introduce an agent for iterative code evolution and evaluate its changes.",
+        ), "self-improvement")
+
+    def test_does_not_promote_gr_or_generic_agents(self):
+        self.assertIsNone(weekly.paper_topic(
+            "A Generative Recommender with Better Semantic IDs",
+            "Prior agents use tools. We propose a lightweight sequence ranker for generative recommendation.",
+        ))
+        self.assertIsNone(weekly.paper_topic(
+            "Robotic Agent Planning with Memory",
+            "We design a planning agent and provide recommendations for its deployment.",
+        ))
+        self.assertIsNone(weekly.paper_topic(
+            "A Better Recommender with Recursive Self-Improvement",
+            "We use self-training to improve a sequential recommendation model without external feedback.",
+        ))
+
+    def test_feed_selects_first_publication_and_deduplicates_versions(self):
+        records = [
+            ("2612.00001v1", "2026-12-01T10:00:00Z", "Memory for Agentic Recommendation", "A recommender agent."),
+            ("2612.00001v3", "2026-12-01T10:00:00Z", "Memory in Agentic Recommendation", "A recommender agent."),
+            ("2612.00002v1", "2026-12-07T01:00:00+02:00", "Agents for Item Recommendation", "We use tooling."),
+            ("2611.00001v2", "2026-11-29T23:59:59Z", "Tool-Using Recommender Agents", "We use tools."),
+            ("2612.00003v1", "2026-12-07T00:00:00Z", "Tool-Using Recommender Agents", "We use tools."),
+            ("2612.00004v1", "2026-12-02T00:00:00Z", "Generative Recommendation with SIDs", "We tune T5."),
+        ]
+        result = weekly.collect(START, fetch=lambda query, start: atom_page(records))
+        self.assertEqual(result["week_start"], "2026-11-30")
+        self.assertEqual(result["week_end"], "2026-12-06")
+        self.assertEqual([paper["id"] for paper in result["papers"]], ["2612.00002", "2612.00001"])
+        self.assertEqual(result["papers"][0]["published"], "2026-12-06")
+        self.assertEqual(result["papers"][1]["title"], "Memory in Agentic Recommendation")
+        self.assertEqual(result["papers"][1]["url"], "https://arxiv.org/abs/2612.00001")
+        self.assertEqual(result["papers"][1]["authors"], ["Example Author"])
+
+    def test_uses_serial_paging_and_waits_between_requests(self):
+        paper = ("2612.00001v1", "2026-12-03T00:00:00Z", "Tool-Using Recommender Agents", "We use tools.")
+        fetches = []
+
+        def fetch(query, offset):
+            fetches.append(offset)
+            return atom_page([paper], total=2, offset=offset)
+
+        with patch.object(weekly, "PAGE_SIZE", 1), patch.object(weekly.time, "sleep") as pause:
+            result = weekly.collect(START, fetch=fetch)
+        self.assertEqual(fetches, [0, 1])
+        pause.assert_called_once_with(3)
+        self.assertEqual(len(result["papers"]), 1)
+
+    def test_faulty_or_truncated_feeds_do_not_become_empty_reports(self):
+        broken = [
+            (b"<feed", "Malformed"),
+            (b"<html />", "not an Atom"),
+            (atom_page([], total=1), "incomplete"),
+            (atom_page([], total=1_000), "above the pagination limit"),
+            (atom_page([], offset=1), "incomplete"),
+            (atom_page([("error", "2026-12-03T10:00:00Z", "Error", "Bad query")]), "error record"),
+        ]
+        for page, message in broken:
+            with self.subTest(message=message), self.assertRaisesRegex(ValueError, message):
+                weekly.collect(START, fetch=lambda query, start: page)
+        self.assertEqual(weekly.collect(START, fetch=lambda query, start: atom_page([]))["papers"], [])
+
+    def test_output_is_stable_and_backfill_keeps_latest(self):
+        with TemporaryDirectory() as scratch:
+            output = Path(scratch) / "weekly"
+            older = {"week_start": "2026-11-30", "week_end": "2026-12-06", "papers": []}
+            newer = {"week_start": "2026-12-07", "week_end": "2026-12-13", "papers": []}
+            weekly.save_issue(newer, output)
+            weekly.save_issue(older, output)
+            prior = {file.name: file.read_bytes() for file in output.iterdir()}
+            weekly.save_issue(older, output)
+            self.assertEqual(prior, {file.name: file.read_bytes() for file in output.iterdir()})
+            self.assertEqual(json.loads(prior["latest.json"]), newer)
+            self.assertEqual(json.loads(prior["2026-11-30.json"]), older)
+            self.assertIn(b"[2026-12-07](2026-12-07.md)", prior["README.md"])
+            self.assertIn(b"[2026-11-30](2026-11-30.md)", prior["README.md"])
+
+    def test_escapes_untrusted_metadata_for_markdown(self):
+        paper = {
+            "id": "2612.00001", "title": "Tools for [Agentic] Recommendation <img src=x>",
+            "url": "https://arxiv.org/abs/2612.00001", "authors": ["A & B"],
+            "published": "2026-12-03", "summary": "[click](https://example.test)",
+            "topic": "tools",
+        }
+        rendered = weekly.render_week({
+            "week_start": "2026-11-30", "week_end": "2026-12-06", "papers": [paper]
+        })
+        self.assertIn(r"\[Agentic\]", rendered)
+        self.assertIn("&lt;img src=x&gt;", rendered)
+        self.assertIn("A &amp; B", rendered)
+        self.assertIn(r"\[click\](https://example.test)", rendered)
