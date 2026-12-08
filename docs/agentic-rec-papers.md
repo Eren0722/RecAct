@@ -3,7 +3,9 @@
 更新于 2026 年 12 月 8 日。面向组会和课题入门，收录公开论文、作者仓库和评测资源。标为 arXiv 的条目按预印本阅读，日期为首发月份。
 
 - [先读综述](#先读综述)
-- [近期论文](#近期论文)
+- [综述之后的论文](#综述之后的论文)
+- [综述原表分类](survey-taxonomy.md)
+- [综述全部参考文献](survey-bibliography.md)
 - [论文代码索引](#论文代码索引)
 - [按角色读论文](#按角色读论文)
 - [按能力找论文](#按能力找论文)
@@ -20,22 +22,59 @@
 
 Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arxiv.org/html/2607.04433#S4.SS2) 中明确列出的两类**组件**，对应 §4.2.2 和 §4.2.3。同层还有 Profile、Workflow 和 Optimization。工具驱动辅助也在 [§3.2](https://arxiv.org/html/2607.04433#S3.SS2) 单列一节。下文将这些组件作为跨角色阅读标签。论文的角色仍按 §2.3 的宏观角色判断。
 
-## 近期论文
+## 综述之后的论文
 
-| 首发 | 工作 | 组会先看哪一处 |
-|---|---|---|
-| 2026-12 | [Agent-R](https://arxiv.org/abs/2612.01134) | 规划 Agent 如何在固定预算内选择召回路径，排序 Agent 如何使用用户记忆和多路推荐信号。 |
-| 2026-11 | [Experience-Driven Online Learning for Agentic Recommender Systems（OEAR）](https://arxiv.org/abs/2611.36008) | 运行轨迹如何提炼成可迁移经验，以及作者如何将经验蒸馏给推荐 Agent 和用户模拟器。 |
-| 2026-11 | [Agentic Waterfall](https://arxiv.org/abs/2611.34407) | 浏览行为和显式意图如何更新持久状态，再改变下一轮检索与排序。 |
-| 2026-11 | [SimRec](https://arxiv.org/abs/2611.15426) | 用户模拟器如何基于当前任务给反馈，推荐 Agent 何时搜索、追问或推荐。 |
-| 2026-11 | [Memory-Aware Multi-Agent Architecture for Conversational Recommendation](https://arxiv.org/abs/2611.08718) | 跨会话记忆如何进入查询与对话编排，实验如何检验跨会话信息利用。 |
-| 2026-11 | [τ-Rec-Books](https://arxiv.org/abs/2611.04459) | 规则模拟用户如何逐步披露需求，基准如何用目录元数据自动判分。 |
-| 2026-10 | [AGR](https://arxiv.org/abs/2610.26831) | 生成式检索怎样按需调用特征工具，以及工具取得的异质特征在何处进入检索。 |
-| 2026-09 | [LION](https://arxiv.org/abs/2609.15598) | 生成式推荐如何用稀疏键值记忆隔离不同的偏好变化，适合与文本型记忆对读。 |
+以综述 v1 首次公开日 **2026-07-05** 为界，检索截至 **2026-12-08**。通过 arXiv、RecSys 2026、ACL Anthology 和论文关联条目查找推荐中的寻证、记忆、工具编排、模拟及评价工作。按首次公开时间排序，期刊或会议入口已确认时另列。
+
+作者代码列中的“未核实”表示本轮没有确认到对应的公开作者实现。相邻工作标出任务对象，便于区分给用户做推荐的 Agent 和改推荐算法的研发 Agent。
+
+| 首发 | 工作 | 方向 | 读什么 | 作者代码或基准 |
+|---|---|---|---|---|
+| 2026-12-01 | [Agent-R](https://arxiv.org/abs/2612.01134) | 多 Agent · 检索与排序 | 固定候选预算下怎样协调多路召回，如何把记忆与候选信号交给排序 Agent。 | [入口](https://github.com/llm-ml/Agent-R) |
+| 2026-11-26 | [OEAR](https://arxiv.org/abs/2611.36008) | 优化 · 在线学习 | 从运行轨迹提炼经验，再将经验蒸馏给推荐 Agent 和用户模拟器。 | 未核实 |
+| 2026-11-25 | [Agentic Waterfall](https://arxiv.org/abs/2611.34407) | 需求与状态 | 浏览行为和显式意图写入持续状态，再驱动后续信息发现与排序。 | 未核实 |
+| 2026-11-18 | [MLE Agents](https://arxiv.org/abs/2611.23910) | 相邻 · 研发 Agent | 评估工业排序系统中从假设到训练和线上评价的研发闭环。 | 未核实 |
+| 2026-11-17 | [GuardAgent](https://arxiv.org/abs/2611.22274) | 可靠性 · 防护 | 用可更新的检测规则评估推荐系统对操纵性宣传文本的鲁棒性。 | 未核实 |
+| 2026-11-11 | [SimRec](https://arxiv.org/abs/2611.15426) | 模拟 · 交互 | 比较模拟反馈如何帮助推荐 Agent 决定搜索、追问或直接推荐。 | [入口](https://github.com/ZJU-REAL/SimRec) |
+| 2026-11-05 | [Memory-Aware Multi-Agent Architecture](https://arxiv.org/abs/2611.08718) | 记忆 · 多会话 | 把跨会话记忆接到查询与对话编排，关注持久信息如何影响推荐。 | 未核实 |
+| 2026-11-03 | [τ-Rec-Books](https://arxiv.org/abs/2611.04459) | 评测 · 需求澄清 | 以规则模拟用户控制需求披露，用图书目录元数据自动判分。 | [入口](https://github.com/nbharaths/tau-rec/tree/main/data/tracks/books-wikidata-v2) |
+| 2026-11-03 | [Toward User-Centered Agentic Recommendation](https://arxiv.org/abs/2611.04203) | 理论 · 平台竞争 | 建模用户 Agent 消费后验证商品事实及平台竞争的影响。 | 未核实 |
+| 2026-11-03 | [HARP](https://arxiv.org/abs/2611.05319) | 画像 · 检索 | 在冻结模型下，用用户和商品双画像做检索，并检查单轮反思更新的作用。 | [入口](https://github.com/Jove-Zhen/HARP) |
+| 2026-11-01 | [EvoRec](https://arxiv.org/abs/2611.01977) | 规划 · 反思 | 分析需求识别、预算分配和执行记录如何进入动态反思树。 | 未核实 |
+| 2026-10-27 | [AutoRSE](https://arxiv.org/abs/2610.37228) | 相邻 · 研发 Agent | 评估 Agent 修改推荐算法的能力，并提供任务、基线与轨迹供比较。 | [入口](https://github.com/Ray-Tiann/AutoRSE) |
+| 2026-10-23 | [TGR-EvoDAG](https://arxiv.org/abs/2610.32326) | 相邻 · 生成式推荐研发 | 多 Agent 在分词、预训练和对齐组成的 DAG 上分配重跑预算。 | 未核实 |
+| 2026-10-22 | [UserArena](https://arxiv.org/abs/2610.30932) | 评测 · 长程模拟 | 检查会话轨迹级评价及模拟结果与线上 A/B 的一致性。 | 未核实 |
+| 2026-10-22 | [Learning What to Ask for Tomorrow](https://arxiv.org/abs/2610.31107) | 相邻 · 主动追问 | 把未来任务可复用的答案价值纳入当前提问决策。 | 未核实 |
+| 2026-10-21 | [FAIRGate](https://arxiv.org/abs/2610.30359) | 规划 · 公平 | 按当前候选与曝光约束，从预定义策略库选择重排策略。 | 未核实 |
+| 2026-10-19 | [Decision4Rec](https://arxiv.org/abs/2610.26035) | 多 Agent · 决策 | 将知识图谱事实、候选 Agent 和概率型决策模型接到统一决策流程。 | [入口](https://github.com/marcopoli/decision4rec) |
+| 2026-10-19 | [CATH](https://arxiv.org/abs/2610.25801) | 工具 · 缺失模态 | 根据可用的文本与图像证据，为下一地点推荐选择互补角色。 | 未核实 |
+| 2026-10-19 | [AGR](https://arxiv.org/abs/2610.26831) | 工具 · 生成式检索 | 观察异质特征在什么时点被调用，以及怎样进入生成式检索。 | 未核实 |
+| 2026-10-16 | [QD-Rec](https://arxiv.org/abs/2610.23470) | 相邻 · 开放式推荐 | 通过质量与多样性搜索构造多样的推荐方案，适合比较目标定义。 | [入口](https://github.com/SakanaAI/QD-Rec) |
+| 2026-10-06 | [MediateRec / PAMO](https://arxiv.org/abs/2610.07588) | 记忆 · 跨平台 | 用授权的跨平台历史改写平台排序，配对统计找回与误覆盖。 | 未核实 |
+| 2026-10-01 | [AgentWebRec](https://arxiv.org/abs/2610.01705) | 工具 · 多来源寻证 | 在查询预算下，融合分散于多个用户侧 Agent 的证据。 | 未核实 |
+| 2026-09-30 | [RealWorldShop](https://arxiv.org/abs/2609.38974) | 评测 · 购物对话 | 用商品目录和用户模拟评价多目标、会变化约束的购物过程。 | 未核实 |
+| 2026-09-29 | [ReMem](https://arxiv.org/abs/2609.37311) | 记忆 · 多模态 | 用 OCR 从商品截图提取事实，再结合动态记忆处理长上下文。 | 未核实 |
+| 2026-09-26 | [PsyBer-Agent](https://arxiv.org/abs/2610.13989) | 模拟 · 用户状态 | 将疲劳、情绪和偏好变化纳入长程模拟，并用真实日志进行校准。 | 未核实 |
+| 2026-09-25 | [RecToolBench](https://arxiv.org/abs/2609.30717) | 评测 · 工具编排 | 在模糊请求下分别考察单次、并行、串行和混合工具调用。 | [入口](https://github.com/ShawnChenn/RecToolBench) |
+| 2026-09-25 | [AgentRecommender](https://arxiv.org/abs/2609.31166) | 工具 · 用户侧 | 用用户侧 Agent 组合平台推荐结果，执行用户添加的约束。 | 未核实 |
+| 2026-09-24 | [AgentX-Model](https://arxiv.org/abs/2609.30001) | 相邻 · 研发 Agent | 对照研究 Agent 提案与模型 Agent 验证如何形成多轮循环。 | 未核实 |
+| 2026-09-15 | [AURA](https://arxiv.org/abs/2609.16625) | 相邻 · 研发 Agent | 从用户级的推荐失败诊断走到代码修复，观察其评价流程。 | 未核实 |
+| 2026-09-14 | [LION](https://arxiv.org/abs/2609.15598) | 记忆 · 生成式推荐 | 用稀疏键值记忆减少不同偏好更新之间的干扰。 | [入口](https://github.com/JazyJiang/Self-Evolving-Memory-for-Generative-Recommendation) |
+| 2026-09-10 | [Auto-RecSys](https://arxiv.org/abs/2609.10922) | 相邻 · 研发 Agent | 区分经验驱动的实验执行改进与研究想法迭代，关注真实计算预算。 | 未核实 |
+| 2026-09-04 | [AtomRec](https://arxiv.org/abs/2609.04882) | 记忆 · 协同 | 把用户和商品记忆拆成可独立更新的单元，对比多跳证据与单个邻居摘要。 | 未核实 |
+| 2026-09-02 | [CORAL](https://arxiv.org/abs/2609.02730) | 相邻 · 线上优化 | 在运维预算内用历史决策记忆和数值工具调整在线推荐配置。 | 未核实 |
+| 2026-08-03 | [STEPS](https://arxiv.org/abs/2608.01949) · [RecSys 2026](https://recsys.acm.org/recsys26/session-4/) | 规划 · 主动触发 | 分析何时重新规划推送、何时发出推送，以及过滤器怎样减少调用。 | 未核实 |
+| 2026-07-22 | [Who Are We Recommending To?](https://arxiv.org/abs/2609.11945) | 观点 · 用户代理 | 按偏好可表达性和结果可验证性，区分哪些推荐决策适合委托给 Agent。 | 未核实 |
+
+### 本轮找到的后续正式发表版本
+
+- **AgenticRec** 的预印本首发于 2026-03，正式版本发表于综述之后。关注工具轨迹训练和细粒度偏好区分。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.234/) · [首版预印本](https://arxiv.org/abs/2603.21613)
+- **AgenticTagger** 的预印本首发于 2026-02，正式版本发表于综述之后。关注商品标签词表如何由多 Agent 提议、标注和验证。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2069/) · [首版预印本](https://arxiv.org/abs/2602.05945)
+- **τ-Rec** 的预印本首发于 2026-06，正式版本发表于综述之后。其后续 Books track 的首次公开日期列在上表。 [RecSys 2026](https://doi.org/10.1145/3773078.3831847) · [代码](https://github.com/nbharaths/tau-rec)
 
 ## 论文代码索引
 
-把综述引用的项目和近期公开发布的项目放在一起。能力标签用于查找起点，一个项目可以有多个标签。下表链接到公开的作者实现或基准入口。各项目的许可和运行条件以其仓库说明为准。
+把综述引用的项目和近期公开发布的项目放在一起。能力标签用于查找起点，一个项目可以有多个标签。下表链接到公开的作者实现或基准入口。各项目的许可和运行条件以其仓库说明为准。也可在[综述分类表](survey-taxonomy.md)按原分类查找代码。
 
 | 方向 | 论文 | 作者代码或基准 | 代码里先看什么 |
 |---|---|---|---|
@@ -58,6 +97,14 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 模拟 · 工具与追问 | [SimRec](https://arxiv.org/abs/2611.15426) | [SimRec](https://github.com/ZJU-REAL/SimRec) | 工具运行时、模拟用户和留出评测 |
 | 评测 · 对话 | [τ-Rec](https://arxiv.org/abs/2606.10156) | [tau-rec](https://github.com/nbharaths/tau-rec) | 电影任务环境和可验证评分 |
 | 评测 · 需求澄清 | [τ-Rec-Books](https://arxiv.org/abs/2611.04459) | [Books track](https://github.com/nbharaths/tau-rec/tree/main/data/tracks/books-wikidata-v2) | 图书元数据、规则模拟用户和任务校验 |
+| 画像 · 检索 | [HARP](https://arxiv.org/abs/2611.05319) | [入口](https://github.com/Jove-Zhen/HARP) | 在冻结模型下，用用户和商品双画像做检索，并检查单轮反思更新的作用。 |
+| 相邻 · 研发 Agent | [AutoRSE](https://arxiv.org/abs/2610.37228) | [入口](https://github.com/Ray-Tiann/AutoRSE) | 评估 Agent 修改推荐算法的能力，并提供任务、基线与轨迹供比较。 |
+| 相邻 · 开放式推荐 | [QD-Rec](https://arxiv.org/abs/2610.23470) | [入口](https://github.com/SakanaAI/QD-Rec) | 通过质量与多样性搜索构造多样的推荐方案，适合比较目标定义。 |
+| 评测 · 工具编排 | [RecToolBench](https://arxiv.org/abs/2609.30717) | [入口](https://github.com/ShawnChenn/RecToolBench) | 在模糊请求下分别考察单次、并行、串行和混合工具调用。 |
+| 工具 · 多模态 | [HuggingGPT](https://arxiv.org/abs/2303.17580) | [JARVIS](https://github.com/microsoft/JARVIS) | 综述表 3 的通用工具示例。看怎样在模型之间分配任务。 |
+| 工具 · 工作流 | [RecAI](https://arxiv.org/abs/2403.06465) | [RecAI](https://github.com/microsoft/RecAI) | 对照同一项目下的推荐 Agent 和评价模块。 |
+| 评测 · 用户模拟 | [AgentRecBench](https://arxiv.org/abs/2505.19623) | [基准数据](https://huggingface.co/datasets/SGJQovo/AgentRecBench) | 普通、兴趣演化和冷启动三类场景。 |
+| 多 Agent · 决策 | [Decision4Rec](https://arxiv.org/abs/2610.26035) | [入口](https://github.com/marcopoli/decision4rec) | 将知识图谱事实、候选 Agent 和概率型决策模型接到统一决策流程。 |
 
 [ARAG](https://arxiv.org/abs/2506.21931) 另有一份 [NVIDIA 参考实现](https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce/blob/main/docs/features/feature-07-recommendation-agent.md)，适合参考多 Agent 串接方式，实验配置需以各自材料为准。
 

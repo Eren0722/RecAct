@@ -6,22 +6,23 @@
 
 ## 选题分类
 
-按 Lin 等人的综述整理。[表 3](https://arxiv.org/html/2607.04433#S3.T3) 用于细分推荐辅助，[表 4](https://arxiv.org/html/2607.04433#S4.T4) 用于细分记忆。表末并列列出综述其他章节的方向，便于按课题选择入口。
+首页按[综述的角色与自治程度](https://arxiv.org/html/2607.04433v1#S2.SS3)和表 3–5 整理。每行选列有公开代码的入门论文，全部分类行及代表作见[综述原表分类](docs/survey-taxonomy.md)。
 
-| 综述出处 | 方向 | 细分方向 | 入门论文 |
+| 综述出处 | 方向 | 细分方向 | 入门论文与公开代码 |
 |---|---|---|---|
-| 表 3 · 检索增强 | 检索用途 | 补充偏好线索、补充商品事实、扩展请求上下文 | iAgent、AgentCF、ARAG |
-| 表 3 · 检索增强 | 检索内容 | 用户信息、商品语义、外部辅助知识 | InteRecAgent、AgentCF++、ARAG |
-| 表 3 · 检索增强 | 检索流程 | 从粗到细、迭代后反思、多来源融合 | InteRecAgent、iAgent、AgentCF++ |
-| 表 3 · 工具驱动 | 工具类型 | 召回／排序、外部搜索／知识、属性与约束、多模态工具 | ToolRec、InteRecAgent、iAgent |
-| 表 3 · 规划辅助 | 交互规划 | 读后修订行动计划、根据用户预期调整 | InteRecAgent、ECPO |
-| 表 3 · 规划辅助 | 表示规划 | 丰富用户与商品的语义表示、跨域迁移 | AgentCF、AgentCF++ |
-| 表 3 · 规划辅助 | 排序规划 | 推理式重排、以反思更新推荐策略 | MoRE、Re2LLM |
-| 表 4 · 记忆 | Memory | 工作记忆、情节记忆、语义记忆 | InteRecAgent、PUMA、MemRec |
-| §4.2–4.3 | Agent 主导推荐 | 单 Agent 决策、多 Agent 分工与通信 | InteRecAgent、MACRec |
-| §5.2 | Agent 模拟 | 数据合成、用户模拟、闭环环境 | Agent4Rec、RecoWorld、RecInter |
+| 表 3 · 检索增强 | 检索用途 | 偏好依据、商品依据、上下文扩展 | [iAgent](https://aclanthology.org/2025.findings-acl.928/) · [代码](https://github.com/agiresearch/iAgent)、[AgentCF](https://arxiv.org/abs/2310.09233) · [代码](https://github.com/leoleojie/AgentCF-WWW) |
+| 表 3 · 检索增强 | 检索内容 | 用户信息、商品语义、辅助知识 | [InteRecAgent](https://doi.org/10.1145/3731446) · [代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)、[AgentCF++](https://arxiv.org/abs/2502.13843) · [代码](https://github.com/jhliu0807/AgentCF-plus)、[iAgent](https://aclanthology.org/2025.findings-acl.928/) · [代码](https://github.com/agiresearch/iAgent) |
+| 表 3 · 检索增强 | 检索流程 | 从粗到细、迭代反思、多来源融合 | [InteRecAgent](https://doi.org/10.1145/3731446) · [代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)、[iAgent](https://aclanthology.org/2025.findings-acl.928/) · [代码](https://github.com/agiresearch/iAgent)、[AgentCF++](https://arxiv.org/abs/2502.13843) · [代码](https://github.com/jhliu0807/AgentCF-plus) |
+| 表 3 · 工具驱动 | 工具类型 | 推荐工具、外部信息、属性工具、多模态工具 | [ToolRec](https://wujcan.github.io/papers/sigir24-toolrec.pdf) · [代码](https://github.com/Go0day/ToolRec-Code)、[iAgent](https://aclanthology.org/2025.findings-acl.928/) · [代码](https://github.com/agiresearch/iAgent)、[HuggingGPT](https://arxiv.org/abs/2303.17580) · [代码](https://github.com/microsoft/JARVIS) |
+| 表 3 · 规划辅助 | 交互规划 | 反思修订计划、按用户预期调整 | [InteRecAgent](https://doi.org/10.1145/3731446) · [代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)、[ECPO](https://aclanthology.org/2025.findings-acl.307/) · [代码](https://github.com/XueyangFeng/ECPO) |
+| 表 3 · 规划辅助 | 表示规划 | 语义增强、跨域迁移 | [AgentCF](https://arxiv.org/abs/2310.09233) · [代码](https://github.com/leoleojie/AgentCF-WWW)、[AgentCF++](https://arxiv.org/abs/2502.13843) · [代码](https://github.com/jhliu0807/AgentCF-plus) |
+| 表 3 · 规划辅助 | 排序规划 | 推理重排、反思学习 | [MoRE](https://doi.org/10.1145/3705328.3748055) · [代码](https://github.com/E-qin/MoRE-Rec)、[Re2LLM](https://arxiv.org/abs/2403.16427) · [代码](https://github.com/wang1351/Re2LLM) |
+| 表 4 · 记忆 | 记忆类型 | 工作记忆、情节记忆、语义记忆 | [InteRecAgent](https://doi.org/10.1145/3731446) · [代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)、[PUMA](https://arxiv.org/abs/2410.17236) · [代码](https://github.com/HongruCai/PersonalWAB)、[MemRec](https://aclanthology.org/2026.acl-long.2061/) · [代码](https://github.com/rutgerswiselab/memrec) |
+| 表 5 · 工作流 | 工作流类型 | ReAct、先规划后执行、反思 | [ToolRec](https://wujcan.github.io/papers/sigir24-toolrec.pdf) · [代码](https://github.com/Go0day/ToolRec-Code)、[InteRecAgent](https://doi.org/10.1145/3731446) · [代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent) |
+| §4.2–4.3 | Agent 主导推荐 | 单 Agent、多 Agent | [InteRecAgent](https://doi.org/10.1145/3731446) · [代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)、[MACRec](https://arxiv.org/abs/2402.15235) · [代码](https://github.com/wzf2000/MACRec) |
+| §5.2 | Agent 模拟 | 数据合成、用户模拟、闭环环境 | [Agent4Rec](https://arxiv.org/abs/2310.10108) · [代码](https://github.com/LehengTHU/Agent4Rec)、[RecInter](https://aclanthology.org/2025.emnlp-main.956/) · [代码](https://github.com/jinsong8/RecInter) |
 
-综述另有[角色与自治程度两条轴](https://arxiv.org/html/2607.04433#S2.SS3)。选题时可以按上表选组件，再说明 Agent 是在**辅助推荐、主导推荐，还是模拟用户或环境**。代码入口和近期工作见[论文索引](docs/agentic-rec-papers.md)，评测设计见[综述 §6](https://arxiv.org/html/2607.04433#S6)。
+[综述全部参考文献](docs/survey-bibliography.md) · [综述之后的论文](docs/agentic-rec-papers.md#综述之后的论文) · [论文代码索引](docs/agentic-rec-papers.md#论文代码索引)
 
 ## 快速开始
 
