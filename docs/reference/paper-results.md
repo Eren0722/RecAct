@@ -1,5 +1,7 @@
 # 论文参考成绩
 
+[文档首页](../README.md)
+
 下表节选 Hou 等人（2026）表 1，列出其 Amazon Reviews 2023 实验中各方法的 Recall@10 和 NDCG@10。表内为原作者报告值，采用其验证集选择的超参数与 beam 宽度。RecAct 的 T5-SID 基线和 Agent 实验使用各自锁定的协议。 [原文表 1](https://arxiv.org/html/2605.06331v1#S5.T1)
 
 | 论文方法 | Instruments R@10 | N@10 | Scientific R@10 | N@10 | Games R@10 | N@10 |

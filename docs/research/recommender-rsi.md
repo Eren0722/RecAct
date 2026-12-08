@@ -1,5 +1,7 @@
 # 推荐系统自改进（RSI）
 
+[文档首页](../README.md)
+
 核对日期为 2026 年 12 月 8 日。专题收录 Agent 根据实验反馈迭代推荐代码、训练方案或改进流程的研究，以及用于评价这些闭环的基准。沿用 [Lin 等人综述 §3.3](https://arxiv.org/html/2607.04433v1#S3.SS3) 中 Agent 辅助推荐的视角。这里关注跨轮开发，推理阶段的寻证和工具调用见 [Agentic Rec / GR 专题](agentic-gr-reading.md)。
 
 [Self-Evolving Recommender Systems: A Survey and an Evaluation Audit](https://shangliy.github.io/recforge/survey/) 专门审查了 27 个配置、代码和组件层面的自演化闭环。其[作者维护的论文与代码清单](https://github.com/shangliy/Awesome-Self-Evolving-RecSys)适合继续追踪。下面的代码状态以本次核查为准，公开仓库的存在只代表能查阅实现。
