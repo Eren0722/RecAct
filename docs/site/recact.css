@@ -141,3 +141,10 @@ h1 span { color: #76933e; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+.icon-defs { position: absolute; overflow: hidden; }
+.icon { width: 1.1em; height: 1.1em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.main-nav a:has(.icon), .icon-label, .reading-label { display: inline-flex; align-items: center; gap: .42em; }
+.icon-label .icon, .reading-label .icon { color: #38796b; }
+@media (max-width: 375px) {
+  .main-nav .icon { display: none; }
+}
