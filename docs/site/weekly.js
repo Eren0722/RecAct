@@ -21,18 +21,20 @@ let selection = 0;
 let request = 0;
 
 const isoDate = /^\d{4}-\d{2}-\d{2}$/;
+const arxivId = /^(\d{4}\.\d{4,5}|[a-z][a-z.-]*\/\d{7})$/;
+const doiId = /^10\.\d{4,9}\/[a-z\d._;-]+$/i;
 
 function paperRow(paper) {
   const item = document.createElement("li");
   const heading = document.createElement("h2");
   const title = document.createElement("a");
-  title.href = `https://arxiv.org/abs/${paper.id}`;
+  title.href = arxivId.test(paper.id) ? `https://arxiv.org/abs/${paper.id}` : `https://doi.org/${paper.id}`;
   title.textContent = paper.title;
   heading.append(title);
 
   const meta = document.createElement("p");
   meta.className = "paper-meta";
-  meta.textContent = [paper.published, topics.get(paper.topic) || "Agentic Rec", ...paper.authors].join(" · ");
+  meta.textContent = [paper.published, paper.venue, topics.get(paper.topic) || "Agentic Rec", ...paper.authors].filter(Boolean).join(" · ");
   item.append(heading, meta);
 
   if (/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(paper.code)) {
@@ -59,7 +61,7 @@ async function fetchReport(file) {
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const issue = await response.json();
   if (!isoDate.test(issue?.week_start) || !isoDate.test(issue.week_end) || !Array.isArray(issue.papers) ||
-      !issue.papers.every(paper => /^(\d{4}\.\d{4,5}|[a-z][a-z.-]*\/\d{7})$/.test(paper?.id) &&
+      !issue.papers.every(paper => (arxivId.test(paper?.id) || doiId.test(paper?.id)) &&
         typeof paper.title === "string" && Array.isArray(paper.authors) &&
         paper.authors.every(author => typeof author === "string"))) {
     throw new Error("Invalid paper issue");

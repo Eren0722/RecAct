@@ -27,9 +27,13 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 **2026-11-09 至 2026-12-06（UTC）**
 
+- [DealAgent: an agentic AI framework for deal optimization in recommender systems](https://doi.org/10.1038/s41598-026-82871-2) · Scientific Reports · 在线发表
 - [Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation](https://arxiv.org/abs/2612.01134) · [作者代码](https://github.com/llm-ml/Agent-R)
 - [ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems](https://arxiv.org/abs/2611.40294)
+- [CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills](https://arxiv.org/abs/2611.39730) · [作者代码](https://github.com/ooYooYoo/CRAFTS_code)
+- [WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits](https://arxiv.org/abs/2611.36398)
 - [Experience-Driven Online Learning for Agentic Recommender Systems](https://arxiv.org/abs/2611.36008)
+- [Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy](https://arxiv.org/abs/2611.34407) · [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall)
 - [Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents](https://arxiv.org/abs/2611.29613)
 - [MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation](https://arxiv.org/abs/2611.28604)
 - [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910)
@@ -39,7 +43,7 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 <!-- weekly-papers:end -->
 
-这里列出最近四个完整周的 arXiv 候选。每周一自动归档并生成 README 更新供审核。 [按周翻阅](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
+这里列出最近四个完整周的 arXiv 候选和已核对的正式出版论文。每周一自动归档并生成 README 更新供审核。 [按周翻阅](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
 
 ## 快速开始
 

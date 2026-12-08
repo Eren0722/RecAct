@@ -9,6 +9,10 @@ on:
         description: 'Optional Monday (YYYY-MM-DD) for a completed week'
         type: string
         required: false
+      refresh_month:
+        description: 'Recheck the four completed weeks'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +36,7 @@ jobs:
         shell: bash
         env:
           REQUESTED_WEEK: ${{ inputs.week }}
+          REFRESH_MONTH: ${{ inputs.refresh_month }}
           GH_TOKEN: ${{ github.token }}
         run: |
           archive_ref=refs/heads/weekly-papers
@@ -51,6 +56,9 @@ jobs:
           options=(--output-dir "$archive_dir/papers/weekly")
           if [ -n "$REQUESTED_WEEK" ]; then
             options+=(--week "$REQUESTED_WEEK")
+          fi
+          if [ "$REFRESH_MONTH" = true ]; then
+            options+=(--refresh-month)
           fi
           python tools/update_weekly_papers.py "${options[@]}" --readme README.md
 

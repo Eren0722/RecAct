@@ -35,9 +35,12 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 
 | 首发 | 工作 | 方向 | 读什么 | 作者代码或基准 |
 |---|---|---|---|---|
+| 2026-12-03 | [DealAgent](https://doi.org/10.1038/s41598-026-82871-2) · Scientific Reports | Agent 主导 · 交易决策 | 把推荐转成带价格、配送和商品约束的动作规划，并保留人工确认环节。 | 未核实 |
 | 2026-12-01 | [Agent-R](https://arxiv.org/abs/2612.01134) | 多 Agent · 检索与排序 | 固定候选预算下怎样协调多路召回，如何把记忆与候选信号交给排序 Agent。 | [入口](https://github.com/llm-ml/Agent-R) |
+| 2026-11-29 | [CRAFTS](https://arxiv.org/abs/2611.39730) | Agent 主导 · 技能与反馈 | 根据当前请求调用可迁移的判断技能，用失败轨迹修订技能库。 | [作者代码](https://github.com/ooYooYoo/CRAFTS_code) |
+| 2026-11-26 | [WeightRec](https://arxiv.org/abs/2611.36398) | Agent 辅助 · RSI | Agent 诊断推荐器、提出权重编辑，再用后续交互验证是否采用。 | 未核实 |
 | 2026-11-26 | [OEAR](https://arxiv.org/abs/2611.36008) | 优化 · 在线学习 | 从运行轨迹提炼经验，再将经验蒸馏给推荐 Agent 和用户模拟器。 | 未核实 |
-| 2026-11-25 | [Agentic Waterfall](https://arxiv.org/abs/2611.34407) | 需求与状态 | 浏览行为和显式意图写入持续状态，再驱动后续信息发现与排序。 | 未核实 |
+| 2026-11-25 | [Agentic Waterfall](https://arxiv.org/abs/2611.34407) | 需求与状态 | 浏览行为和显式意图写入持续状态，再驱动后续信息发现与排序。 | [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall) |
 | 2026-11-17 | [GuardAgent](https://arxiv.org/abs/2611.22274) | 可靠性 · 防护 | 用可更新的检测规则评估推荐系统对操纵性宣传文本的鲁棒性。 | 未核实 |
 | 2026-11-11 | [SimRec](https://arxiv.org/abs/2611.15426) | 模拟 · 交互 | 比较模拟反馈如何帮助推荐 Agent 决定搜索、追问或直接推荐。 | [入口](https://github.com/ZJU-REAL/SimRec) |
 | 2026-11-05 | [Memory-Aware Multi-Agent Architecture](https://arxiv.org/abs/2611.08718) | 记忆 · 多会话 | 把跨会话记忆接到查询与对话编排，关注持久信息如何影响推荐。 | 未核实 |
@@ -62,6 +65,10 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 2026-07-22 | [Who Are We Recommending To?](https://arxiv.org/abs/2609.11945) | 观点 · 用户代理 | 按偏好可表达性和结果可验证性，区分哪些推荐决策适合委托给 Agent。 | 未核实 |
 
 ### 综述之后发表的正式版本
+
+- **MUSER** 用用户 Agent 管理多模态记忆，由推荐 Agent 结合记忆生成推荐。 **TMemAgent** 为推荐评测模拟跨域用户行为，由策略选择检索、更新或忘记记忆。两篇均见 CIKM 2026 正式论文，作为近期会议阅读材料。 [MUSER 原文](https://doi.org/10.1145/3799682.3841142) · [TMemAgent 原文](https://doi.org/10.1145/3799682.3840738) · [大会日程](https://cikm2026.diag.uniroma1.it/cikm-program/program.html)
+- **SAGER** 按用户更新推荐策略技能，可与 CRAFTS 的跨用户技能迁移对读。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.872/) · [CRAFTS 相关工作](https://arxiv.org/html/2611.39730v1#S2)
+- **RecToolBench** 检查意图模糊时的工具编排。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.1132/) · [作者代码](https://github.com/ShawnChenn/RecToolBench)
 
 - **AgenticRec** 的预印本首发于 2026-03，正式版本发表于综述之后。关注工具轨迹训练和细粒度偏好区分。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.234/) · [首版预印本](https://arxiv.org/abs/2603.21613)
 - **AgenticTagger** 的预印本首发于 2026-02，正式版本发表于综述之后。关注商品标签词表如何由多 Agent 提议、标注和验证。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2069/) · [首版预印本](https://arxiv.org/abs/2602.05945)

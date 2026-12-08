@@ -65,6 +65,36 @@ class WeeklyPaperTests(unittest.TestCase):
             "A Better Recommender with Recursive Self-Improvement",
             "We use self-training to improve a sequential recommendation model without external feedback.",
         ))
+        self.assertIsNone(weekly.paper_topic(
+            "An Agentic Information Discovery System",
+            "We build a research agent with retrieval and ranking for scientific papers.",
+        ))
+
+    def test_selects_verified_recent_agent_mechanisms(self):
+        examples = [
+            ("Candidate-Ranking Agent with Feedback-Refined Transferable Skills",
+             "Agentic recommender systems can use a skill bank to guide candidate ordering.",
+             "self-improvement"),
+            ("Agentic Waterfall: An Intent-Driven Information Discovery Framework",
+             "Users direct recommendations. Our controller maintains user state and coordinates retrieval and ranking.",
+             "planning"),
+            ("WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits",
+             "We propose a framework for sequential recommenders. An LLM agent evaluates candidate programs on subsequent interactions.",
+             "self-improvement"),
+        ]
+        for title, abstract, expected in examples:
+            with self.subTest(title=title):
+                self.assertEqual(weekly.paper_topic(title, abstract), expected)
+
+    def test_formal_publication_appears_only_in_its_own_week(self):
+        current = {"week_start": "2026-11-30", "week_end": "2026-12-06", "papers": []}
+        earlier = {"week_start": "2026-11-23", "week_end": "2026-11-29", "papers": []}
+        weekly.add_publisher_papers(current)
+        weekly.add_publisher_papers(current)
+        weekly.add_publisher_papers(earlier)
+        self.assertEqual(len(current["papers"]), 1)
+        self.assertEqual(current["papers"][0]["id"], "10.1038/s41598-026-82871-2")
+        self.assertEqual(earlier["papers"], [])
 
     def test_feed_selects_first_publication_and_deduplicates_versions(self):
         records = [
