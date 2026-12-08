@@ -8,10 +8,14 @@ from pathlib import Path
 
 import yaml
 
+from .data.amazon2023 import download
 from .data.colagr import prepare
 from .data.prepared import prepared_paths
 from .evaluation import evaluate
 from .io import index, jsonl
+
+
+DEFAULT_CACHE = Path("data/_downloads/AmazonReviews2023")
 
 
 def read_config(path):
@@ -78,8 +82,13 @@ def main(argv=None):
     evaluation.add_argument("--config", type=Path, default=Path("configs/experiment/smoke.yaml"))
     preparation = commands.add_parser("prepare", help="prepare a pinned CoLaGR data cache")
     preparation.add_argument("dataset")
-    preparation.add_argument("--cache-root", type=Path, required=True)
+    preparation.add_argument("--cache-root", type=Path)
     preparation.add_argument("--root", type=Path, default=Path.cwd())
+    download_parser = commands.add_parser("download", help="download and rebuild the official Amazon data cache")
+    download_parser.add_argument("dataset")
+    download_parser.add_argument("--cache-root", type=Path)
+    download_parser.add_argument("--sid-file", type=Path, help="copy an existing matching SID file into the cache")
+    download_parser.add_argument("--root", type=Path, default=Path.cwd())
     prediction = commands.add_parser("predict", help="generate rankings with the frozen T5-SID baseline")
     prediction.add_argument("--root", type=Path, default=Path.cwd())
     prediction.add_argument("--config", type=Path,
@@ -99,7 +108,12 @@ def main(argv=None):
             dataset = dataset_config(args.root, args.dataset)
             if "source" not in dataset:
                 raise ValueError("Preparation requires a registered CoLaGR benchmark")
-            result = prepare(dataset, args.cache_root, args.root / dataset["root"])
+            result = prepare(dataset, args.cache_root or args.root / DEFAULT_CACHE, args.root / dataset["root"])
+        elif args.command == "download":
+            dataset = dataset_config(args.root, args.dataset)
+            if "source" not in dataset:
+                raise ValueError("Download requires a registered Amazon Reviews 2023 benchmark")
+            result = download(dataset, args.cache_root or args.root / DEFAULT_CACHE, args.sid_file)
         elif args.command == "predict":
             from .prediction import predict_t5_sid
 
@@ -114,7 +128,7 @@ def main(argv=None):
             )
         else:
             result = evaluate_config(args.root, args.config)
-    except (OSError, KeyError, ValueError, yaml.YAMLError) as exc:
+    except (OSError, EOFError, KeyError, ValueError, yaml.YAMLError) as exc:
         parser.exit(2, f"{exc}\n")
     print(json.dumps(result, indent=2, allow_nan=False))
 

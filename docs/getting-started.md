@@ -18,21 +18,30 @@ python tools/setup_env.py
 | Musical Instruments | `amazon2023_musical_instruments` | 339,519 | 57,439 | 57,439 |
 | Video Games | `amazon2023_video_games` | 530,300 | 94,762 | 94,762 |
 
+从 [McAuley Lab 官方数据源](https://amazon-reviews-2023.github.io/)自动下载指定品类的三份 5-core leave-last-out 划分（含历史）和商品元数据，并校验重建后的缓存。
+
 ```bash
-recact prepare amazon2023_video_games --cache-root /path/to/CoLaGR/cache/AmazonReviews2023
+recact download amazon2023_video_games
 ```
 
-切换数据集配置即可处理其余两套。输出落在忽略的 `data/<dataset>/`，清单记录源文件、输出文件的 SHA-256 和样本数。Demo 默认使用合成排名。
+使用获准的同版本 SID 文件补齐缓存，再导出真实数据。第二次运行会复用已校验的缓存。
+
+```bash
+recact download amazon2023_video_games --sid-file /path/to/processed_sid.sem_ids
+recact prepare amazon2023_video_games
+```
+
+官方数据源提供交互和元数据。固定 SID 和模型权重通过各自的授权来源获取。已有完整缓存时，可直接运行 `recact prepare amazon2023_video_games --cache-root /path/to/AmazonReviews2023`。切换数据集配置即可处理其余两套。下载缓存和导出结果都放在 Git 忽略的 `data/` 目录，清单记录 SHA-256 和样本数。Demo 默认使用合成排名。
 
 ## T5-SID 生成式推荐基线
 
-**[T5-SID](../src/recact/model/sequential_recommender/t5_sid.py** 是共享的生成式推荐推理入口。它采用 T5 Encoder–Decoder，层数和隐藏维度由外部模型配置决定。
+**[T5-SID](../src/recact/model/sequential_recommender/t5_sid.py)** 是共享的生成式推荐推理入口。它采用 T5 Encoder–Decoder，层数和隐藏维度由外部模型配置决定。
 
 1. **编码历史**。按顺序把最近的商品映射为 SID，再与用户标记、结束标记一起交给 T5 Encoder。
 2. **生成商品 SID**。Decoder 逐位预测下一码，根据全目录的前缀树限制合法延展。每一层累加生成对数概率，保留全局最高的 50 条路径。
 3. **输出排名**。把完整 SID 映射回商品 ID，输出按累计分数排序的商品。同一份排名可以直接交给共享评测器，也可以作为 Agent 的初始候选。
 
-运行 `python tools/setup_env.py --model` 安装推理依赖。准备自己的 T5-SID 权重与目录匹配的 [模型资产](protocol.md#t5-sid-模型资产，再用下面的命令跑一条 Video Games 验证请求。去掉 `--limit` 即可生成完整验证排名。
+运行 `python tools/setup_env.py --model` 安装推理依赖。准备自己的 T5-SID 权重与目录匹配的 [模型资产](protocol.md#t5-sid-模型资产)，再用下面的命令跑一条 Video Games 验证请求。去掉 `--limit` 即可生成完整验证排名。
 
 ```bash
 python -m recact.cli predict --config configs/experiment/t5_sid_video_games.yaml \
@@ -40,7 +49,7 @@ python -m recact.cli predict --config configs/experiment/t5_sid_video_games.yaml
   --device cpu --limit 1 --output runs/t5_sid/smoke.jsonl
 ```
 
-完整排名写入 [实验配置](../configs/experiment/t5_sid_video_games.yaml 对应的路径后，运行 `recact evaluate --config configs/experiment/t5_sid_video_games.yaml`。
+完整排名写入 [实验配置](../configs/experiment/t5_sid_video_games.yaml) 对应的路径后，运行 `recact evaluate --config configs/experiment/t5_sid_video_games.yaml`。
 
 ## 开发一个 Agent 项目
 

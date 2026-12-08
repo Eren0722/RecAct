@@ -46,6 +46,6 @@
 python tools/setup_env.py
 ~~~
 
-脚本会创建项目环境并运行测试和合成评测。真实数据、T5-SID 和新 Agent 接入见[开发指南](docs/getting-started.md)及[数据协议](docs/protocol.md)。组内协作见[贡献指南](CONTRIBUTING.md)和[课题分工](docs/roadmap.md)。
+脚本会创建项目环境并运行测试和合成评测。使用 `recact download amazon2023_video_games` 自动获取官方数据。真实数据准备、T5-SID 和新 Agent 接入见[开发指南](docs/getting-started.md)及[数据协议](docs/protocol.md)。组内协作见[贡献指南](CONTRIBUTING.md)和[课题分工](docs/roadmap.md)。
 
 [论文参考成绩](docs/paper-results.md) · [第三方许可](licenses/LATTE-MIT.txt)
