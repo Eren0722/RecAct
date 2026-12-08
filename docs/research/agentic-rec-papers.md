@@ -1,6 +1,6 @@
 # Agentic Rec 论文索引
 
-[文档首页](../README.md) · [每周论文简报](../../papers/README.md)
+[文档首页](../README.md) · [长期论文库](../../papers/library.md) · [每周论文简报](../../papers/README.md)
 
 更新于 2026 年 12 月 8 日。面向组会和课题入门，收录公开论文、作者仓库和评测资源。标为 arXiv 的条目按预印本阅读，日期为首发月份。
 
