@@ -61,7 +61,7 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 2026-08-03 | [STEPS](https://arxiv.org/abs/2608.01949) · [RecSys 2026](https://recsys.acm.org/recsys26/session-4/) | 规划 · 主动触发 | 分析何时重新规划推送、何时发出推送，以及过滤器怎样减少调用。 | 未核实 |
 | 2026-07-22 | [Who Are We Recommending To?](https://arxiv.org/abs/2609.11945) | 观点 · 用户代理 | 按偏好可表达性和结果可验证性，区分哪些推荐决策适合委托给 Agent。 | 未核实 |
 
-### 本轮找到的后续正式发表版本
+### 综述之后发表的正式版本
 
 - **AgenticRec** 的预印本首发于 2026-03，正式版本发表于综述之后。关注工具轨迹训练和细粒度偏好区分。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.234/) · [首版预印本](https://arxiv.org/abs/2603.21613)
 - **AgenticTagger** 的预印本首发于 2026-02，正式版本发表于综述之后。关注商品标签词表如何由多 Agent 提议、标注和验证。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2069/) · [首版预印本](https://arxiv.org/abs/2602.05945)
@@ -110,19 +110,18 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 
 ### 1. Agent 辅助推荐器
 
-对应综述 §3 的检索增强、工具驱动与规划辅助。读论文时先画出 Agent 和候选生成器、评分器之间的调用关系。
+对应综述 §3 的检索增强、工具驱动与规划辅助。读论文时先画出 Agent 和候选生成器、评分器之间的调用关系。推理时按需读取异质特征的 AGR 见 [Agentic GR 专题](agentic-gr-reading.md#agentic-gr)。
 
 | 工作 | 发表或首发 | 阅读重点 | 资源 |
 |---|---|---|---|
 | [ARAG](https://arxiv.org/abs/2506.21931) | 2025，arXiv | 检索增强入口。看用户上下文和候选证据怎样进入推荐流水线。 | [综述 §3.1](https://arxiv.org/html/2607.04433#S3.SS1) |
 | [iAgent](https://aclanthology.org/2025.findings-acl.928/) | Findings ACL 2025 | 用户指令如何经由 Agent 传给推荐平台。适合对比指令遵循和单纯排序。 | 论文页 |
 | [ToolRec](https://wujcan.github.io/papers/sigir24-toolrec.pdf) | SIGIR 2024 | 属性工具如何提供协同相关性，规划器如何选取查询属性。 | [代码](https://github.com/Go0day/ToolRec-Code) |
-| [AGR](https://arxiv.org/abs/2610.26831) | 2026-10，arXiv | 按需访问异质特征的生成式检索。适合与固定提供特征的方案比较。 | 论文页 |
 | [RecMind](https://aclanthology.org/2024.findings-naacl.271/) | Findings NAACL 2024 | 规划时怎样利用历史推理路径、记忆和外部工具。综述在 §2.3 将其列为增强例子，也在 §4 讨论其组件。 | 论文页 |
 
 ### 2. Agent 主导推荐
 
-对应综述 §4。单 Agent 可按画像、记忆、工具、工作流和优化读。多 Agent 再看分工、通信与冲突怎么解决。
+对应综述 §4。单 Agent 可按画像、记忆、工具、工作流和优化阅读，多 Agent 再看角色分工与冲突解决。Agent-R、Agentic Waterfall、跨会话记忆架构和 OEAR 见[近期论文表](#综述之后的论文)。
 
 | 工作 | 发表或首发 | 阅读重点 | 资源 |
 |---|---|---|---|
@@ -131,21 +130,16 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | [ChainRec](https://arxiv.org/abs/2602.10490) | 2026-02，arXiv | 根据用户情境路由工具链。适合和固定工具顺序对读。 | 论文页 |
 | [MACRec](https://arxiv.org/abs/2402.15235) | SIGIR 2024 | 多角色分工与协调。先跟踪同一请求在各角色间传递了哪些信息。 | [代码](https://github.com/wzf2000/MACRec) |
 | [Shape Your Feed](https://arxiv.org/abs/2608.06632) | 2026-08，arXiv | 对话指令如何改变个性化 feed，适合读工业场景的接口和评价。 | 论文页 |
-| [Agent-R](https://arxiv.org/abs/2612.01134) | 2026-12，arXiv | 规划与排序由两个 Agent 分担，结合多路推荐器。对照召回路径调度与排序阶段的作用。 | 论文页 |
-| [Agentic Waterfall](https://arxiv.org/abs/2611.34407) | 2026-11，arXiv | 持久状态、交互式修改与推荐控制器的闭环。 | 论文页 |
-| [Memory-Aware Multi-Agent Architecture](https://arxiv.org/abs/2611.08718) | 2026-11，arXiv | 跨会话记忆、查询构造和多角色编排。 | 论文页 |
-| [OEAR](https://arxiv.org/abs/2611.36008) | 2026-11，arXiv | 经验蒸馏与在线迭代，推荐和模拟两侧都值得读。 | 论文页 |
 
 ### 3. Agent 模拟用户与环境
 
-对应综述 §5 的数据合成、用户模拟与闭环环境。SimRec 同时包含推荐 Agent 和模拟器，这里从模拟反馈的用途切入。
+对应综述 §5 的数据合成、用户模拟与闭环环境。任务条件化的模拟反馈见[近期论文表](#综述之后的论文)中的 SimRec。
 
 | 工作 | 发表或首发 | 阅读重点 | 资源 |
 |---|---|---|---|
 | [Agent4Rec](https://arxiv.org/abs/2310.10108) | SIGIR 2024 | 画像、记忆和动作如何合成用户行为，模拟偏好怎样验证。 | [代码](https://github.com/LehengTHU/Agent4Rec) |
 | [RecoWorld](https://doi.org/10.1145/3774905.3794661) | The Web Conference 2026 Companion | 用户与推荐 Agent 在 feed 中形成的闭环，以及反馈如何影响后续交互。 | 论文页 |
 | [RecInter](https://arxiv.org/abs/2505.16429) | 2025，arXiv | 用户和商家 Agent 的行为可以改变环境状态，适合与静态模拟器对照。 | 论文页 |
-| [SimRec](https://arxiv.org/abs/2611.15426) | 2026-11，arXiv | 用任务条件化的模拟反馈提供训练轨迹。读模拟用户能看见什么、反馈如何生成。 | 论文页 |
 
 ## 按能力找论文
 

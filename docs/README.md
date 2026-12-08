@@ -7,7 +7,7 @@
 | 我想做什么 | 从哪里开始 |
 |---|---|
 | 安装环境、下载数据、运行 T5-SID 或接入 Agent | [开发指南](guides/getting-started.md) |
-| 选题、登记负责人和首轮对照 | [研究分工](guides/roadmap.md) |
+| 选题、登记负责人和首轮对照 | [研究分工](../CONTRIBUTING.md#研究分工) |
 | 核对数据划分、文件格式、模型资产和评测规则 | [数据与评测约定](reference/protocol.md) |
 | 查已发表的参考指标 | [论文参考成绩](reference/paper-results.md) |
 
@@ -29,7 +29,7 @@
 | [`configs/`](../configs/) | 数据集、模型和实验配置 |
 | [`tools/`](../tools/) | 环境安装与本地检查 |
 | [`tests/`](../tests/) | 单元测试与合成样例 |
-| [`docs/`](.) | `guides/` 放开发与协作指南，`reference/` 放协议与参考指标，`research/` 放综述和论文专题 |
+| [`docs/`](.) | `guides/` 放开发指南，`reference/` 放协议与参考指标，`research/` 放综述和论文专题 |
 | [`licenses/`](../licenses/) | 第三方许可证 |
 
 下载缓存、处理后的数据和运行产物按各自配置放到本地的 `data/` 和 `runs/`。
