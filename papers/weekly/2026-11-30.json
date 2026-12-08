@@ -1,0 +1,47 @@
+{
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "papers": [
+    {
+      "id": "2612.01134",
+      "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
+      "url": "https://arxiv.org/abs/2612.01134",
+      "authors": [
+        "Wei Yang",
+        "Zihan Lin",
+        "Zhishan Jiang",
+        "Yiqun Chen",
+        "Yu Xia",
+        "Rui Zhong",
+        "Jiaxin Mao",
+        "Cheng Chen",
+        "Huan Ren"
+      ],
+      "published": "2026-12-01",
+      "summary": "Modern recommender systems leverage heterogeneous recommendation pathways to capture different aspects of user preferences, while large language models (LLMs) offer new opportunities for contextual…",
+      "topic": "memory"
+    },
+    {
+      "id": "2611.40294",
+      "title": "ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems",
+      "url": "https://arxiv.org/abs/2611.40294",
+      "authors": [
+        "Hongru Hou",
+        "Denghui Geng",
+        "Jinhui Huang",
+        "Zixi Liu",
+        "Zhitao Yin",
+        "Tiehua Mei",
+        "Weiyuan Li",
+        "Ao Xu",
+        "Hengrui Chen",
+        "Ganlin Xu",
+        "Jiaqing Liang",
+        "Deqing Yang"
+      ],
+      "published": "2026-11-30",
+      "summary": "Agentic recommender systems operate as proxies to bridge users with platforms. They receive requests and construct recommendations by actively querying external tools to retrieve…",
+      "topic": "tools"
+    }
+  ]
+}
