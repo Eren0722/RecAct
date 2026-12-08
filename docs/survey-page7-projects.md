@@ -6,7 +6,7 @@
 
 资源核查于 2026 年 12 月 8 日完成。仓库及数据入口按条核验，外部项目未逐个运行。空白方向和“图中其他工作”可用于后续追踪作者资源。
 
-[论文与代码总索引](agentic-rec-papers.md#论文代码索引) · [综述之后的论文](agentic-rec-papers.md#综述之后的论文) · [综述全部参考文献](survey-bibliography.md)
+[论文与代码总索引](agentic-rec-papers.md#论文代码索引) · [Agentic Rec / GR 专题](agentic-gr-reading.md) · [综述之后的论文](agentic-rec-papers.md#综述之后的论文) · [综述全部参考文献](survey-bibliography.md)
 
 ## §3 · Agent 辅助推荐
 

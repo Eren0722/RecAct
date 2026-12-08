@@ -54,7 +54,7 @@ flowchart LR
 | §4.2–4.3 | Agent 主导推荐 | 单 Agent、多 Agent | [InteRecAgent](https://doi.org/10.1145/3731446) · [代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)、[MACRec](https://arxiv.org/abs/2402.15235) · [代码](https://github.com/wzf2000/MACRec) |
 | §5.2 | Agent 模拟 | 数据合成、用户模拟、闭环环境 | [Agent4Rec](https://arxiv.org/abs/2310.10108) · [代码](https://github.com/LehengTHU/Agent4Rec)、[RecInter](https://aclanthology.org/2025.emnlp-main.956/) · [代码](https://github.com/jinsong8/RecInter) |
 
-[综述全部参考文献](docs/survey-bibliography.md) · [综述之后的论文](docs/agentic-rec-papers.md#综述之后的论文) · [论文代码索引](docs/agentic-rec-papers.md#论文代码索引)
+[综述全部参考文献](docs/survey-bibliography.md) · [综述之后的论文](docs/agentic-rec-papers.md#综述之后的论文) · [Agentic Rec / GR 专题](docs/agentic-gr-reading.md) · [论文代码索引](docs/agentic-rec-papers.md#论文代码索引)
 
 ## 快速开始
 

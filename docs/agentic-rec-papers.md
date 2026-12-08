@@ -5,6 +5,7 @@
 - [先读综述](#先读综述)
 - [综述之后的论文](#综述之后的论文)
 - [按综述第 7 页找代码](survey-page7-projects.md)
+- [Agentic Rec / GR 专题](agentic-gr-reading.md)
 - [综述原表分类](survey-taxonomy.md)
 - [综述全部参考文献](survey-bibliography.md)
 - [论文代码索引](#论文代码索引)
@@ -111,6 +112,10 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 模拟 · 数据合成 | [TalkPlayData 2](https://arxiv.org/abs/2509.09685) | [公开数据](https://huggingface.co/datasets/talkpl-ai/TalkPlayData-2) | 多模态音乐对话数据。 |
 | 模拟 · 用户行为 | [RecAgent](https://arxiv.org/abs/2306.02552) | [YuLan-Rec](https://github.com/RUC-GSAI/YuLan-Rec) | 早期 RecAgent 实现的用户状态和社交环境。 |
 | 模拟 · 创作者环境 | [CreAgent](https://arxiv.org/abs/2502.07307) | [CreAgent](https://github.com/shawnye2000/CreAgent) | 创作者、平台和用户之间的长期反馈。 |
+| 工具 · 排序轨迹 | [AgenticRec](https://aclanthology.org/2026.findings-emnlp.234/) | [作者匿名实现](https://anonymous.4open.science/r/AgenticRec-FB16) | 工具轨迹训练与偏好区分。 |
+| GR · 文本推理 | [OneRec-Think](https://arxiv.org/abs/2510.11639) | [OneRec-Think](https://github.com/wangshy31/OneRec-Think) | 文本推理与 SID 输出。 |
+| GR · 推理训练 | [Evo-Rec](https://arxiv.org/abs/2609.29973) | [Evo-Rec](https://github.com/mengdanzhu/evo-rec) | SID 对齐、监督微调和后续策略训练。 |
+| GR · 前缀搜索 | [APAO](https://arxiv.org/abs/2603.02730) | [APAO](https://github.com/yuyq18/APAO) | 针对脆弱前缀的优化与解码评测。 |
 
 [ARAG](https://arxiv.org/abs/2506.21931) 另有一份 [NVIDIA 参考实现](https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce/blob/main/docs/features/feature-07-recommendation-agent.md)，适合参考多 Agent 串接方式，实验配置需以各自材料为准。
 
