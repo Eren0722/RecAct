@@ -2,7 +2,7 @@
 
 面向 Agentic Recommendation 的研究框架，为课题组提供共享的数据处理、T5-SID 推理接口和配对评测。
 
-**[选题分类](#选题分类) · [论文与公开代码](docs/agentic-rec-papers.md#论文代码索引) · [开发指南](docs/getting-started.md)**
+**[选题分类](#选题分类) · [按综述找代码](docs/survey-page7-projects.md) · [开发指南](docs/getting-started.md)**
 
 ## 选题分类
 

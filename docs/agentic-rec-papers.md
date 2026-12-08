@@ -4,6 +4,7 @@
 
 - [先读综述](#先读综述)
 - [综述之后的论文](#综述之后的论文)
+- [按综述第 7 页找代码](survey-page7-projects.md)
 - [综述原表分类](survey-taxonomy.md)
 - [综述全部参考文献](survey-bibliography.md)
 - [论文代码索引](#论文代码索引)
@@ -105,6 +106,11 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 工具 · 工作流 | [RecAI](https://arxiv.org/abs/2403.06465) | [RecAI](https://github.com/microsoft/RecAI) | 对照同一项目下的推荐 Agent 和评价模块。 |
 | 评测 · 用户模拟 | [AgentRecBench](https://arxiv.org/abs/2505.19623) | [基准数据](https://huggingface.co/datasets/SGJQovo/AgentRecBench) | 普通、兴趣演化和冷启动三类场景。 |
 | 多 Agent · 决策 | [Decision4Rec](https://arxiv.org/abs/2610.26035) | [入口](https://github.com/marcopoli/decision4rec) | 将知识图谱事实、候选 Agent 和概率型决策模型接到统一决策流程。 |
+| 检索 · 商品事实 | [ItemRAG](https://arxiv.org/abs/2511.15141) | [ItemRAG](https://github.com/kswoo97/ItemRAG) | 从相邻商品补充候选和历史商品的描述。 |
+| 规划 · 交互推荐 | [TAIRA](https://arxiv.org/abs/2506.23485) | [TAIRA](https://github.com/USTC-StarTeam/TAIRA) | 历史策略的提炼与规划 Agent 的调用轨迹。 |
+| 模拟 · 数据合成 | [TalkPlayData 2](https://arxiv.org/abs/2509.09685) | [公开数据](https://huggingface.co/datasets/talkpl-ai/TalkPlayData-2) | 多模态音乐对话数据。 |
+| 模拟 · 用户行为 | [RecAgent](https://arxiv.org/abs/2306.02552) | [YuLan-Rec](https://github.com/RUC-GSAI/YuLan-Rec) | 早期 RecAgent 实现的用户状态和社交环境。 |
+| 模拟 · 创作者环境 | [CreAgent](https://arxiv.org/abs/2502.07307) | [CreAgent](https://github.com/shawnye2000/CreAgent) | 创作者、平台和用户之间的长期反馈。 |
 
 [ARAG](https://arxiv.org/abs/2506.21931) 另有一份 [NVIDIA 参考实现](https://github.com/NVIDIA-AI-Blueprints/Retail-Agentic-Commerce/blob/main/docs/features/feature-07-recommendation-agent.md)，适合参考多 Agent 串接方式，实验配置需以各自材料为准。
 
