@@ -1,0 +1,3 @@
+model: T5-SID
+dataset: amazon2023_video_games
+beam_size: 50

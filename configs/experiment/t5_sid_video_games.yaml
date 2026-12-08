@@ -1,0 +1,7 @@
+model: T5-SID
+dataset: amazon2023_video_games
+protocol: colagr-amazon2023-5core-last-out
+split: valid
+cutoffs: [5, 10, 50]
+predictions:
+  t5_sid: runs/t5_sid/video_games/valid.jsonl

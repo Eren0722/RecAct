@@ -1,0 +1,13 @@
+id: amazon2023_industrial_scientific
+root: data/amazon2023_industrial_scientific
+items: items.jsonl
+protocol: colagr-amazon2023-5core-last-out
+max_history: 20
+counts: {users: 50985, items: 25848, events: 412947, train: 259992, valid: 50985, test: 50985}
+source:
+  category: Industrial_and_Scientific
+  sha256:
+    id_mapping.json: 73a63ebef9be8d1d5e824c57e063c4bae5cce13b03f2e463f4f546de5dd4d103
+    all_item_seqs.json: 41c6063f996dbec6114340f1223915f0b660f2215be8380946b1125179480a2b
+    metadata.sentence.json: 1a08a0b52a006bce476aa4de3ba553387c27039735294f638f898fe5c5077b6f
+    sentence-t5-base_rqkmeans_3x256_psid.sem_ids: 6816772c9a32289cdf3d1b4ba7dda41ece8b62fa736802f3646691e52076cbee

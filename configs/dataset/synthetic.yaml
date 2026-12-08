@@ -1,0 +1,4 @@
+root: tests/fixtures
+items: items.jsonl
+requests: requests.jsonl
+labels: labels.jsonl

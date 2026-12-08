@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recact"
+version = "0.1.0"
+description = "Shared research infrastructure for agentic recommender systems"
+requires-python = ">=3.12"
+dependencies = ["PyYAML==6.0.2"]
+
+[project.optional-dependencies]
+t5-sid = ["torch==2.7.1", "transformers==4.56.1"]
+
+[project.scripts]
+recact = "recact.cli:main"
+recagentlab = "recact.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

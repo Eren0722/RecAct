@@ -1,0 +1,16 @@
+name: 研究子课题
+description: 申请或登记一个 Agentic Rec 子方向
+title: "[Track] "
+body:
+  - type: textarea
+    attributes:
+      label: 研究问题和负责人
+      description: 说明 Agent 的角色、具体任务、可见信息与负责同学。
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 首次验收
+      description: 写清匹配对照、数据与样本、工具预算、指标及首个可运行交付。
+    validations:
+      required: true

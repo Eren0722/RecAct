@@ -1,0 +1,13 @@
+id: amazon2023_video_games
+root: data/amazon2023_video_games
+items: items.jsonl
+protocol: colagr-amazon2023-5core-last-out
+max_history: 20
+counts: {users: 94762, items: 25612, events: 814586, train: 530300, valid: 94762, test: 94762}
+source:
+  category: Video_Games
+  sha256:
+    id_mapping.json: 8314498c232313fa8b53c57da670f2f5a020f29cfdb038e8427d63ca06f9b1b8
+    all_item_seqs.json: 8fb6640673f3548d25ec72b123bfb43dcf0eae09dfa0de8a52db8cc8916fc158
+    metadata.sentence.json: 0a6711cfecd36c3cf78a642f1b05a66535d0a014a1063ff86e3f2b9491a9d2ae
+    sentence-t5-base_rqkmeans_3x256_psid.sem_ids: e475ae082141b4ad52fb298d9fe3075ece38564e78230f8c3e530ccae5b3eccf

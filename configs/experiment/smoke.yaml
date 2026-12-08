@@ -1,0 +1,6 @@
+dataset: synthetic
+protocol: sequential-next-item-v1
+cutoffs: [1, 3]
+predictions:
+  fixed: tests/fixtures/fixed.jsonl
+  adaptive: tests/fixtures/adaptive.jsonl
