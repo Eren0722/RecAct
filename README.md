@@ -25,14 +25,21 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 <!-- weekly-papers:start -->
 
-**2026-11-30 至 2026-12-06（UTC）**
+**2026-11-09 至 2026-12-06（UTC）**
 
 - [Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation](https://arxiv.org/abs/2612.01134) · [作者代码](https://github.com/llm-ml/Agent-R)
 - [ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems](https://arxiv.org/abs/2611.40294)
+- [Experience-Driven Online Learning for Agentic Recommender Systems](https://arxiv.org/abs/2611.36008)
+- [Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents](https://arxiv.org/abs/2611.29613)
+- [MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation](https://arxiv.org/abs/2611.28604)
+- [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910)
+- [GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation](https://arxiv.org/abs/2611.22274)
+- [Reflection Is Not Always Worth It: Budgeted Reflection Allocation for Recommendation Agents](https://arxiv.org/abs/2611.19847)
+- [SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction](https://arxiv.org/abs/2611.15426) · [作者代码](https://github.com/ZJU-REAL/SimRec)
 
 <!-- weekly-papers:end -->
 
-每周一自动归档上一完整周的 arXiv 候选，并生成 README 更新供审核。 [查看实时周报与筛选](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
+这里列出最近四个完整周的 arXiv 候选。每周一自动归档并生成 README 更新供审核。 [按周翻阅](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
 
 ## 快速开始
 
