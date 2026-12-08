@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="294" viewBox="0 0 720 294">
+<title>RecAct weekly papers · 2026-11-30 — 2026-12-06</title>
+<style>.paper-title{font:600 16px system-ui,sans-serif;fill:#173b35}.meta{font:13px system-ui,sans-serif;fill:#41645b}.date{font:13px system-ui,sans-serif;fill:#d7e9dc}</style>
+<rect x=".5" y=".5" width="719" height="293" rx="16" fill="#f3f8f2" stroke="#c9dbd0"/>
+<path d="M16 1h688a15 15 0 0 1 15 15v66H1V16A15 15 0 0 1 16 1z" fill="#123d36"/>
+<path d="M30 25h23v24H30zM30 33h23m-17-12v8m11-8v8" fill="none" stroke="#bce2a8" stroke-width="1.7"/>
+<text x="67" y="46" font-family="Georgia,serif" font-size="27" fill="#fff">Agentic Rec Weekly</text>
+<text x="31" y="68" class="date">2026-11-30 — 2026-12-06  ·  2 arXiv candidates</text>
+<path d="M29 97H691" stroke="#d9e3dc"/>
+<path d="M32 108h9l4 4v11H32z" fill="none" stroke="#217261"/>
+<text x="58" y="116" class="paper-title">Agent-R: Making More Evidence Matter in Agentic Multi-Path</text>
+<text x="58" y="138" class="paper-title">Recommendation</text>
+<text x="58" y="156" class="meta">2026-12-01  ·  Memory</text>
+<path d="M29 175H691" stroke="#d9e3dc"/>
+<path d="M32 186h9l4 4v11H32z" fill="none" stroke="#217261"/>
+<text x="58" y="194" class="paper-title">ANTIDOTE: A Defense Harness for Retrieval Diversification and</text>
+<text x="58" y="216" class="paper-title">Evidence Consolidation in Agentic Recommender Systems</text>
+<text x="58" y="234" class="meta">2026-11-30  ·  Tools</text>
+<text x="31" y="268" class="meta">View the complete issue ↗</text>
+</svg>
