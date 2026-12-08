@@ -10,6 +10,7 @@ from html import escape
 from json import dumps, loads
 from pathlib import Path
 from tempfile import NamedTemporaryFile
+from textwrap import wrap
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -273,6 +274,41 @@ def write_if_changed(path, content):
         temporary.unlink(missing_ok=True)
 
 
+def render_week_card(issue):
+    """Render a compact GitHub README preview from the same feed as the portal."""
+    papers = issue["papers"]
+    dates = f"{issue['week_start']} — {issue['week_end']}"
+    rows = []
+    y = 116
+    for paper in papers[:4]:
+        title_lines = wrap(paper["title"], width=62, max_lines=2, placeholder="…")
+        rows.append(f'<path d="M29 {y - 19}H691" stroke="#d9e3dc"/>')
+        rows.append(f'<path d="M32 {y - 8}h9l4 4v11H32z" fill="none" stroke="#217261"/>')
+        for line in title_lines:
+            rows.append(f'<text x="58" y="{y}" class="paper-title">{escape(line)}</text>')
+            y += 22
+        label = f"{paper['published']}  ·  {TOPIC_LABELS[paper['topic']]}"
+        rows.append(f'<text x="58" y="{y - 4}" class="meta">{escape(label)}</text>')
+        y += 34
+    footer = "View the complete issue ↗" if papers else "No matching papers this week ↗"
+    height = y + 22
+    return "\n".join([
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}">',
+        f'<title>RecAct weekly papers · {escape(dates)}</title>',
+        '<style>.paper-title{font:600 16px system-ui,sans-serif;fill:#173b35}'
+        '.meta{font:13px system-ui,sans-serif;fill:#41645b}'
+        '.date{font:13px system-ui,sans-serif;fill:#d7e9dc}</style>',
+        f'<rect x=".5" y=".5" width="719" height="{height - 1}" rx="16" fill="#f3f8f2" stroke="#c9dbd0"/>',
+        '<path d="M16 1h688a15 15 0 0 1 15 15v66H1V16A15 15 0 0 1 16 1z" fill="#123d36"/>',
+        '<path d="M30 25h23v24H30zM30 33h23m-17-12v8m11-8v8" fill="none" stroke="#bce2a8" stroke-width="1.7"/>',
+        '<text x="67" y="46" font-family="Georgia,serif" font-size="27" fill="#fff">Agentic Rec Weekly</text>',
+        f'<text x="31" y="68" class="date">{escape(dates)}  ·  {len(papers)} arXiv candidates</text>',
+        *rows,
+        f'<text x="31" y="{y - 4}" class="meta">{escape(footer)}</text>',
+        '</svg>', '',
+    ])
+
+
 def save_issue(issue, output_dir):
     start = issue["week_start"]
     past = set()
@@ -291,10 +327,12 @@ def save_issue(issue, output_dir):
         newest = (output_dir / f"{weeks[0]}.json").read_text(encoding="utf-8")
         if loads(newest)["week_start"] != weeks[0]:
             raise ValueError("Newest archived issue has an inconsistent date")
+    card = render_week_card(loads(newest))
     output_dir.mkdir(parents=True, exist_ok=True)
     write_if_changed(output_dir / f"{start}.md", render_week(issue))
     write_if_changed(output_dir / f"{start}.json", serialized)
     write_if_changed(output_dir / "latest.json", newest)
+    write_if_changed(output_dir / "latest.svg", card)
     write_if_changed(output_dir / "README.md", "\n".join(archive) + "\n")
 
 

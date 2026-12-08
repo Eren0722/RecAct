@@ -141,3 +141,8 @@ class WeeklyPaperTests(unittest.TestCase):
         self.assertIn("&lt;img src=x&gt;", rendered)
         self.assertIn("A &amp; B", rendered)
         self.assertIn(r"\[click\](https://example.test)", rendered)
+        card = ET.fromstring(weekly.render_week_card({
+            "week_start": "2026-11-30", "week_end": "2026-12-06", "papers": [paper]
+        }))
+        self.assertIn(paper["title"], list(card.itertext()))
+        self.assertFalse(any(node.tag.endswith("img") for node in card.iter()))
