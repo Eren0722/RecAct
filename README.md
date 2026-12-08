@@ -4,11 +4,22 @@
 
 <h1>RecAct</h1>
 
-<p>Agentic Recommendation 研究框架 · 数据处理、T5-SID 推理与配对评测</p>
+<p>面向 Agentic Recommendation 的开源研究框架</p>
 
 **[研究门户](https://eren0722.github.io/RecAct/) · [每周论文](papers/README.md) · [文档导航](docs/README.md) · [参与贡献](CONTRIBUTING.md)**
 
 </div>
+
+RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检验一个具体问题：**Agent 主动查到的证据，能不能让推荐更好？**
+
+## 核心功能
+
+- **从官方数据开始** · 自动下载 Amazon Reviews 2023 的指定品类，校验缓存，按固定划分准备实验数据。 [数据准备](docs/guides/getting-started.md#首批数据集)
+- **复用 T5-SID 基线** · 编码用户历史，在商品目录约束下逐码生成合法的语义 ID，再映射为商品排序。 [基线架构与运行方式](docs/guides/getting-started.md#t5-sid-生成式推荐基线)
+- **在同一批请求上评测 Agent** · 接入新方法的排序输出，与冻结基线配对比较 NDCG、Recall，以及找回和丢失的命中。 [数据与评测约定](docs/reference/protocol.md)
+- **按方向选题，持续跟进新论文** · 从综述分类查论文和公开实现，再用每周 arXiv 简报发现新工作。 [选题索引](docs/research/survey-page7-projects.md) · [每周论文](papers/README.md)
+
+例如，当两个商品的排名接近时，Agent 可以先查配件是否兼容用户已有的设备，再依据查到的事实调整排序。用同一批请求比较固定方案和主动查询方案，就能看到它找回了哪些命中、又丢掉了哪些原有命中。
 
 ## 快速开始
 
