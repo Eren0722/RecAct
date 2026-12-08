@@ -27,7 +27,8 @@ ARXIV_ID = re.compile(
     r"https?://arxiv\.org/abs/(?P<id>\d{4}\.\d{4,5}|[a-z][a-z.-]*/\d{7})v(?P<version>[1-9]\d*)"
 )
 
-REC_QUERY = ("recommender", "recommenders", "recommendation", "recommendations", "RecSys")
+REC_QUERY = ("recommender", "recommenders", "recommendation", "recommendations", "RecSys",
+             "personalized information discovery")
 AGENT_QUERY = ("agent", "agents", "agentic", "multi-agent", "self-evolving", "self-improvement")
 
 REC_CONTEXT = re.compile(
@@ -53,7 +54,7 @@ CENTRAL = re.compile(
 MECHANISMS = {
     "self-improvement": re.compile(
         r"\b(?:self[- ](?:evolv\w*|improv\w*|iterat\w*)|recursive self.improvement|"
-        r"code evolution|harness evolution)\b", re.I
+        r"code evolution|harness evolution|skill bank evolution|weight edits?|weight editing)\b", re.I
     ),
     "simulation": re.compile(r"\b(?:user simulat\w*|synthetic users?|simulated users?)\b", re.I),
     "memory": re.compile(r"\b(?:memor(?:y|ies)|profile(?:s| update)?|collaborative evidence)\b", re.I),
@@ -101,8 +102,20 @@ def query_for(week_start):
 
 def paper_topic(title, abstract):
     context = f"{title} {abstract}"
+    if (AGENT.search(title) and re.search(r"information discovery", title, re.I)
+            and all(re.search(pattern, abstract, re.I) for pattern in
+                    (r"recommendations?", r"user state", r"retrieval", r"ranking"))):
+        return "planning"
     if REC_CONTEXT.search(context) is None or AGENT.search(context) is None:
         return None
+
+    if re.search(r"candidate[- ]ranking agent", title, re.I) and re.search(r"skill bank", abstract, re.I):
+        return "self-improvement"
+    if (MECHANISMS["self-improvement"].search(title)
+            and re.search(r"LLM agent", abstract, re.I)
+            and re.search(r"evaluat\w* (?:candidate programs|interventions)", abstract, re.I)
+            and re.search(r"(?:feedback|subsequent interactions)", abstract, re.I)):
+        return "self-improvement"
 
     signals = [key for key, pattern in MECHANISMS.items() if pattern.search(context)]
     if not DIRECT.search(title) and not signals:
@@ -258,14 +271,15 @@ def render_week(issue):
         f"# Agentic Rec 周报 · {start}", "",
         "[周报归档](README.md) · [本期 JSON](" + start + ".json)", "",
         f"首次提交时间为 {start} 至 {end}（UTC，含首尾）。",
-        f"从 arXiv 检索得到 **{len(issue['papers'])} 篇自动筛选候选**，待人工核对范围和代码。", "",
+        f"本期 **{len(issue['papers'])} 篇**，包括 arXiv 候选及已核对的正式出版条目。", "",
     ]
     for paper in issue["papers"]:
         authors = ", ".join(markdown_text(author) for author in paper["authors"])
         code = f" · [作者代码]({paper['code']})" if paper.get("code") else ""
+        venue = f" · {markdown_text(paper['venue'])}" if paper.get("venue") else ""
         lines += [
             f"## [{markdown_text(paper['title'])}]({paper['url']})", "",
-            f"{TOPIC_LABELS[paper['topic']]} · {paper['published']} · {authors}{code}", "",
+            f"{TOPIC_LABELS[paper['topic']]} · {paper['published']} · {authors}{venue}{code}", "",
             markdown_text(paper["summary"]), "",
         ]
     if not issue["papers"]:
@@ -315,6 +329,15 @@ def verify_code_links(issue):
             paper.pop("code", None)
 
 
+def add_publisher_papers(issue):
+    entries = loads((ROOT / "papers" / "publisher-papers.json").read_text(encoding="utf-8"))
+    papers = {paper["id"]: paper for paper in issue["papers"]}
+    for paper in entries:
+        if issue["week_start"] <= paper["published"] <= issue["week_end"]:
+            papers[paper["id"]] = paper
+    issue["papers"] = sorted(papers.values(), key=lambda paper: (paper["published"], paper["id"]), reverse=True)
+
+
 def update_readme(path, issue):
     content = path.read_text(encoding="utf-8")
     if content.count(README_START) != 1 or content.count(README_END) != 1:
@@ -327,7 +350,8 @@ def update_readme(path, issue):
     lines = ["", "", f"**{issue['week_start']} 至 {issue['week_end']}（UTC）**", ""]
     for paper in papers:
         code = f" · [作者代码]({paper['code']})" if paper.get("code") else ""
-        lines.append(f"- [{markdown_text(paper['title'])}]({paper['url']}){code}")
+        venue = f" · {markdown_text(paper['venue'])}" if paper.get("venue") else ""
+        lines.append(f"- [{markdown_text(paper['title'])}]({paper['url']}){venue}{code}")
     if not papers:
         lines.append("本周未筛出符合条件的论文。")
     write_if_changed(path, before + README_START + "\n".join(lines) + "\n\n" + README_END + after)
@@ -342,7 +366,7 @@ def save_issue(issue, output_dir):
     weeks = sorted(past | {start}, reverse=True)
     archive = [
         "# Agentic Rec 每周论文", "",
-        "按 arXiv 首次提交时间（UTC）归档。主题标签由规则生成，所有论文均待人工核对。",
+        "按 arXiv 首次提交时间或出版社标注的在线发表日归档。正式出版条目标有出处。",
         "", "## 历史周报", "",
     ] + [f"- [{week}]({week}.md) · [JSON]({week}.json)" for week in weeks]
     serialized = dumps(issue, ensure_ascii=False, indent=2) + "\n"
@@ -387,6 +411,7 @@ def main(argv=None):
     parser.add_argument("--week", type=date.fromisoformat, help="first day of the week, a Monday in UTC")
     parser.add_argument("--output-dir", type=Path, default=ROOT / "outputs" / "weekly-papers")
     parser.add_argument("--readme", type=Path, help="update the marked weekly section in this README")
+    parser.add_argument("--refresh-month", action="store_true", help="recheck all four weeks ending at the selected week")
     args = parser.parse_args(argv)
     if args.readme and args.readme.resolve() == (args.output_dir / "README.md").resolve():
         parser.error("--readme must differ from the archive README")
@@ -400,10 +425,13 @@ def main(argv=None):
             recent = (week_start - timedelta(weeks=offset) for offset in range(7, 0, -1))
             weeks = [week for week in recent
                      if not (args.output_dir / f"{week.isoformat()}.json").is_file()] + weeks
+        if args.refresh_month:
+            weeks = sorted(set(weeks) | {week_start - timedelta(weeks=offset) for offset in range(4)})
         for index, week in enumerate(weeks):
             if index:
                 time.sleep(3)
             issue = collect(week)
+            add_publisher_papers(issue)
             verify_code_links(issue)
             save_issue(issue, args.output_dir)
             print(f"{issue['week_start']} to {issue['week_end']}: {len(issue['papers'])} candidate papers")
