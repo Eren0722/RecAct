@@ -14,7 +14,6 @@ t5-sid = ["torch==2.7.1", "transformers==4.56.1"]
 
 [project.scripts]
 recact = "recact.cli:main"
-recagentlab = "recact.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

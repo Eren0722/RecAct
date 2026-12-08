@@ -42,4 +42,4 @@
 
 [综述全部参考文献](docs/research/survey-bibliography.md) · [综述之后的论文](docs/research/agentic-rec-papers.md#综述之后的论文) · [Agentic Rec / GR 专题](docs/research/agentic-gr-reading.md) · [推荐系统自改进（RSI）](docs/research/recommender-rsi.md) · [论文代码索引](docs/research/agentic-rec-papers.md#论文代码索引)
 
-[课题分工](docs/guides/roadmap.md) · [论文参考成绩](docs/reference/paper-results.md) · [第三方许可](licenses/LATTE-MIT.txt)
+[课题分工](CONTRIBUTING.md#研究分工) · [论文参考成绩](docs/reference/paper-results.md) · [第三方许可](licenses/LATTE-MIT.txt)
