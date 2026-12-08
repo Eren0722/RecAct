@@ -1,5 +1,7 @@
 # 数据与评估约定
 
+[文档首页](../README.md)
+
 RecAct 参照 RecBole 3.0 拆分 Dataset、Model/Agent 和 Evaluator，并用 YAML 注册数据集和实验。模型与训练入口随各课题放在 `projects/`，共享评价独立运行。RecBole 3.0 本身使用 Hydra 和组件注册，经典 RecBole 使用 typed atomic files（.inter/.item）。本仓库目前的接入格式是下面的 JSONL。 [RecBole 3.0 架构](https://github.com/RUCAIBox/RecBole3.0/blob/main/docs/architecture-v2.md) · [Atomic Files](https://recbole.io/docs/user_guide/data/atomic_files.html)
 
 首批三个数据集使用 CoLaGR 冻结的 Amazon Reviews 2023 5-core last-out 缓存。适配器检查原 ID 映射、用户序列、商品文本和三位 SID 的文件哈希。按原用户遍历顺序，尾两件分别用于验证与测试，更早的事件按历史前缀展开为训练请求。输入使用最近 20 件，保持原顺序。ASIN、原内部 ID、SID、`sample_id` 对应的每个 split 行号均保留。`[PAD]` 的 ID 为零，目录只包含真实商品。缓存只提供事件顺序，导出省略时间戳和评分。用到 Trie 或权重的实验应在项目内登记相应版本和哈希。

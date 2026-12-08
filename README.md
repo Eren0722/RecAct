@@ -2,7 +2,11 @@
 
 面向 Agentic Recommendation 的研究框架，为课题组提供共享的数据处理、T5-SID 推理接口和配对评测。
 
-**[选题分类](#选题分类) · [按综述找代码](docs/survey-page7-projects.md) · [开发指南](docs/getting-started.md)**
+**[快速开始](#快速开始) · [选题分类](#选题分类) · [文档导航](docs/README.md) · [贡献指南](CONTRIBUTING.md)**
+
+## 快速开始
+
+在 Python 3.12+ 环境中，从仓库根目录执行 `python tools/setup_env.py`。脚本会创建项目环境并运行测试和合成评测。激活项目环境后，运行 `recact download amazon2023_video_games` 下载官方数据。[环境、模型与 Agent 接入](docs/guides/getting-started.md) · [数据与评测约定](docs/reference/protocol.md)
 
 ## 选题分类
 
@@ -16,11 +20,11 @@
 
 <a href="docs/images/lin-et-al-2026-figure-3.png"><img src="docs/images/lin-et-al-2026-figure-3.png" alt="Lin 等人综述图 3：辅助推荐、Agent 主导推荐、Agent 模拟、评价与基准的完整分类树" width="540"></a>
 
-图 3 原图，截取自 Lin 等人的综述。点击图片可放大。[原文 PDF 第 7 页](https://arxiv.org/pdf/2607.04433v1#page=7) · [按原图分类找公开代码](docs/survey-page7-projects.md)
+图 3 原图，截取自 Lin 等人的综述。点击图片可放大。[原文 PDF 第 7 页](https://arxiv.org/pdf/2607.04433v1#page=7) · [按原图分类找公开代码](docs/research/survey-page7-projects.md)
 
 ### 入门论文与公开代码
 
-首页按[综述的角色与自治程度](https://arxiv.org/html/2607.04433v1#S2.SS3)和表 3–5 整理。每行选列有公开代码的入门论文，全部分类行及代表作见[综述原表分类](docs/survey-taxonomy.md)。
+首页按[综述的角色与自治程度](https://arxiv.org/html/2607.04433v1#S2.SS3)和表 3–5 整理。每行选列有公开代码的入门论文，全部分类行及代表作见[综述原表分类](docs/research/survey-taxonomy.md)。
 
 | 综述出处 | 方向 | 细分方向 | 入门论文与公开代码 |
 |---|---|---|---|
@@ -36,16 +40,6 @@
 | §4.2–4.3 | Agent 主导推荐 | 单 Agent、多 Agent | [InteRecAgent](https://doi.org/10.1145/3731446) · [代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)、[MACRec](https://arxiv.org/abs/2402.15235) · [代码](https://github.com/wzf2000/MACRec) |
 | §5.2 | Agent 模拟 | 数据合成、用户模拟、闭环环境 | [Agent4Rec](https://arxiv.org/abs/2310.10108) · [代码](https://github.com/LehengTHU/Agent4Rec)、[RecInter](https://aclanthology.org/2025.emnlp-main.956/) · [代码](https://github.com/jinsong8/RecInter) |
 
-[综述全部参考文献](docs/survey-bibliography.md) · [综述之后的论文](docs/agentic-rec-papers.md#综述之后的论文) · [Agentic Rec / GR 专题](docs/agentic-gr-reading.md) · [推荐系统自改进（RSI）](docs/recommender-rsi.md) · [论文代码索引](docs/agentic-rec-papers.md#论文代码索引)
+[综述全部参考文献](docs/research/survey-bibliography.md) · [综述之后的论文](docs/research/agentic-rec-papers.md#综述之后的论文) · [Agentic Rec / GR 专题](docs/research/agentic-gr-reading.md) · [推荐系统自改进（RSI）](docs/research/recommender-rsi.md) · [论文代码索引](docs/research/agentic-rec-papers.md#论文代码索引)
 
-## 快速开始
-
-在 Python 3.12+ 环境中，从仓库根目录执行：
-
-~~~bash
-python tools/setup_env.py
-~~~
-
-脚本会创建项目环境并运行测试和合成评测。使用 `recact download amazon2023_video_games` 自动获取官方数据。真实数据准备、T5-SID 和新 Agent 接入见[开发指南](docs/getting-started.md)及[数据协议](docs/protocol.md)。组内协作见[贡献指南](CONTRIBUTING.md)和[课题分工](docs/roadmap.md)。
-
-[论文参考成绩](docs/paper-results.md) · [第三方许可](licenses/LATTE-MIT.txt)
+[课题分工](docs/guides/roadmap.md) · [论文参考成绩](docs/reference/paper-results.md) · [第三方许可](licenses/LATTE-MIT.txt)

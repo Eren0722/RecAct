@@ -1,6 +1,8 @@
 # 研究分工
 
-按 Lin 等人的综述，以 Agent 的角色设三条主线，以 L2 检索增强、L3 工具编排、L4 单 Agent 规划、L5 多 Agent 协作用于描述自治程度。Memory 和 Tool-Using 来自综述 §4.2 的组件拆解，可用作跨主线的课题标签。 [综述 §2.3](https://arxiv.org/html/2607.04433#S2.SS3) · [论文索引](agentic-rec-papers.md)
+[文档首页](../README.md)
+
+按 Lin 等人的综述，以 Agent 的角色设三条主线，以 L2 检索增强、L3 工具编排、L4 单 Agent 规划、L5 多 Agent 协作用于描述自治程度。Memory 和 Tool-Using 来自综述 §4.2 的组件拆解，可用作跨主线的课题标签。 [综述 §2.3](https://arxiv.org/html/2607.04433#S2.SS3) · [论文索引](../research/agentic-rec-papers.md)
 
 | 编号 | 综述主线 | 课题 | 首次验收 | 归属 |
 |---|---|---|---|---|

@@ -1,5 +1,7 @@
 # Agentic Rec 与 Agentic GR 专题阅读
 
+[文档首页](../README.md)
+
 与[综述第 7 页项目索引](survey-page7-projects.md)配套。Agentic GR 条目要求原文展示推理时的模型决策，该决策控制实质工具访问或推荐路径，并参与基于语义 ID（SID）的生成式推荐。代码列链接已核实的公开作者资源。
 
 ## Agentic Rec · 记忆、工具和行动
