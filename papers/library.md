@@ -3,7 +3,7 @@
 
 [网页筛选](https://eren0722.github.io/RecAct/library.html) · [每周新增](README.md) · [综述分类原图](https://arxiv.org/pdf/2607.04433v1#page=7) · [全部 157 条综述参考文献](../docs/research/survey-bibliography.md)
 
-共 **123 篇**，其中 **39 篇**附作者代码。同一论文可以出现在多个方向。年份指已登记的最早公开版本；正式发表信息列在期刊或会议链接中。
+共 **154 篇**，其中 **59 篇**附作者代码。同一论文可以出现在多个方向。年份指已登记的最早公开版本；正式发表信息列在期刊或会议链接中。
 
 分类沿用 Lin 等综述图 3 的 §3–§6。详见[收录与核验规则](README.md#维护论文库)。
 
@@ -15,7 +15,7 @@
 
 - **ARAG** (2025) · [arXiv](https://arxiv.org/abs/2506.21931)
 - **iAgent** (2025) · [Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.928/) · [作者代码](https://github.com/agiresearch/iAgent)
-- **ItemRAG** (2025) · [arXiv](https://arxiv.org/abs/2511.15141) · [作者代码](https://github.com/kswoo97/ItemRAG)
+- **ItemRAG** (2025) · [arXiv](https://arxiv.org/abs/2511.15141) · [SIGIR 2026](https://doi.org/10.1145/3805712.3809942) · [作者代码](https://github.com/kswoo97/ItemRAG)
 - **RAH: RecSys–Assistant–Human** (2023) · [arXiv](https://arxiv.org/abs/2308.09904) · [IEEE Transactions on Computational Social Systems](https://doi.org/10.1109/TCSS.2024.3404039)
 
 <a id="retrieval-content"></a>
@@ -23,8 +23,10 @@
 ### 检索增强 · 内容
 
 - **AtomRec** (2026) · [arXiv](https://arxiv.org/abs/2609.04882)
-- **HARP** (2026) · [arXiv](https://arxiv.org/abs/2611.05319) · [作者代码](https://github.com/Jove-Zhen/HARP)
+- **HARP** (2026) · [arXiv](https://arxiv.org/abs/2611.05319) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/150693) · [作者代码](https://github.com/Jove-Zhen/HARP)
+- **Personalization Matters: Long-Horizon Conversation Agent** (2026) · [arXiv](https://arxiv.org/abs/2610.11375) · [Findings of IJCNLP-AACL 2026](https://aclanthology.org/2026.findings-aacl.199/) · [作者代码](https://github.com/RenaGao/Multimodel_RAG_Indexing)
 - **RRCM** (2026) · [arXiv](https://arxiv.org/abs/2605.07129)
+- **Tasteprint** (2026) · [RecSys 2026](https://doi.org/10.1145/3773078.3841271) · [作者代码](https://github.com/zaodushi/Tasteprint.skill)
 - **AgentCF++** (2025) · [arXiv](https://arxiv.org/abs/2502.13843) · [SIGIR 2025](https://doi.org/10.1145/3726302.3730161) · [作者代码](https://github.com/jhliu0807/AgentCF-plus)
 - **AgentDR** (2025) · [arXiv](https://arxiv.org/abs/2510.05598) · [The Web Conference 2026](https://doi.org/10.1145/3774904.3792304)
 - **ARAG** (2025) · [arXiv](https://arxiv.org/abs/2506.21931)
@@ -36,7 +38,9 @@
 
 ### 检索增强 · 流程
 
-- **MixRAGRec** (2026) · [arXiv](https://arxiv.org/abs/2605.28175) · [KDD 2026](https://doi.org/10.1145/3770855.3817630)
+- **CHARMED** (2026) · [arXiv](https://arxiv.org/abs/2612.17860)
+- **MixRAGRec** (2026) · [arXiv](https://arxiv.org/abs/2605.28175) · [KDD 2026](https://doi.org/10.1145/3770855.3817630) · [作者代码](https://github.com/Sjay-Wang/MixRAGRec)
+- **R3Coach** (2026) · [arXiv](https://arxiv.org/abs/2612.17565)
 - **AgentCF++** (2025) · [arXiv](https://arxiv.org/abs/2502.13843) · [SIGIR 2025](https://doi.org/10.1145/3726302.3730161) · [作者代码](https://github.com/jhliu0807/AgentCF-plus)
 - **ARAG** (2025) · [arXiv](https://arxiv.org/abs/2506.21931)
 - **iAgent** (2025) · [Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.928/) · [作者代码](https://github.com/agiresearch/iAgent)
@@ -50,10 +54,12 @@
 
 - **AgentRecommender** (2026) · [arXiv](https://arxiv.org/abs/2609.31166)
 - **AGR: Agentic Generative Retrieval with Tool-Augmented Search** (2026) · [arXiv](https://arxiv.org/abs/2610.26831)
-- **AdaptJobRec** (2025) · [arXiv](https://arxiv.org/abs/2508.13423)
+- **Callboard** (2026) · [arXiv](https://arxiv.org/abs/2612.11364) · [作者代码](https://github.com/fabian-lu/callboard)
+- **Melo** (2026) · [arXiv](https://arxiv.org/abs/2607.23718) · [RecSys 2026](https://doi.org/10.1145/3773078.3831935)
+- **AdaptJobRec** (2025) · [arXiv](https://arxiv.org/abs/2508.13423) · [AAAI 2026](https://doi.org/10.1609/aaai.v40i47.41491)
 - **AgentDR** (2025) · [arXiv](https://arxiv.org/abs/2510.05598) · [The Web Conference 2026](https://doi.org/10.1145/3774904.3792304)
-- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://kdd2026.kdd.org/papers/)
-- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
+- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://doi.org/10.1145/3770855.3817619)
+- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [KDD 2026](https://doi.org/10.1145/3770854.3780286) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
 - **RecAI** (2024) · [arXiv](https://arxiv.org/abs/2403.06465) · [作者代码](https://github.com/microsoft/RecAI)
 - **ToolRec** (2024) · [arXiv](https://arxiv.org/abs/2405.15114) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657828) · [作者代码](https://github.com/Go0day/ToolRec-Code)
 
@@ -62,8 +68,11 @@
 ### 工具驱动 · 外部信息
 
 - **AgentWebRec** (2026) · [arXiv](https://arxiv.org/abs/2610.01705)
+- **Callboard** (2026) · [arXiv](https://arxiv.org/abs/2612.11364) · [作者代码](https://github.com/fabian-lu/callboard)
+- **LLM-based Personalized Travel Planner** (2026) · [arXiv](https://arxiv.org/abs/2611.25531) · [作者代码](https://github.com/nimashaklaa/TravelPlanner_Research)
 - **AgenticRAG** (2025) · [arXiv](https://arxiv.org/abs/2510.02668)
 - **iAgent** (2025) · [Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.928/) · [作者代码](https://github.com/agiresearch/iAgent)
+- **ChatCRS** (2024) · [arXiv](https://arxiv.org/abs/2405.01868) · [Findings of NAACL 2025](https://aclanthology.org/2025.findings-naacl.17/) · [作者代码](https://github.com/lichuangnus/ChatCRS)
 - **Hybrid-MACRS** (2024) · [RecSys 2024](https://doi.org/10.1145/3640457.3688061)
 - **RecAI** (2024) · [arXiv](https://arxiv.org/abs/2403.06465) · [作者代码](https://github.com/microsoft/RecAI)
 
@@ -72,6 +81,7 @@
 ### 工具驱动 · 属性
 
 - **AgentRecommender** (2026) · [arXiv](https://arxiv.org/abs/2609.31166)
+- **IntentLens** (2026) · [arXiv](https://arxiv.org/abs/2611.11346) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/155365)
 - **ToolRec** (2024) · [arXiv](https://arxiv.org/abs/2405.15114) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657828) · [作者代码](https://github.com/Go0day/ToolRec-Code)
 
 <a id="tools-multimodal"></a>
@@ -80,7 +90,10 @@
 
 - **AgentMMRec** (2026) · [arXiv](https://arxiv.org/abs/2608.29410)
 - **CATH** (2026) · [arXiv](https://arxiv.org/abs/2610.25801)
+- **IntentLens** (2026) · [arXiv](https://arxiv.org/abs/2611.11346) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/155365)
+- **Personalization Matters: Long-Horizon Conversation Agent** (2026) · [arXiv](https://arxiv.org/abs/2610.11375) · [Findings of IJCNLP-AACL 2026](https://aclanthology.org/2026.findings-aacl.199/) · [作者代码](https://github.com/RenaGao/Multimodel_RAG_Indexing)
 - **PMRecBench** (2026) · [arXiv](https://arxiv.org/abs/2611.06349)
+- **R3Coach** (2026) · [arXiv](https://arxiv.org/abs/2612.17565)
 - **ReasonRec** (2026) · [Findings of ACL 2026](https://aclanthology.org/2026.findings-acl.391/)
 - **ReMem** (2026) · [arXiv](https://arxiv.org/abs/2609.37311)
 - **MARC: Multimodal and Multi-task Agentic RAG** (2025) · [arXiv](https://arxiv.org/abs/2511.08181)
@@ -91,10 +104,13 @@
 
 ### 规划辅助 · 交互
 
+- **Callboard** (2026) · [arXiv](https://arxiv.org/abs/2612.11364) · [作者代码](https://github.com/fabian-lu/callboard)
+- **LLM-based Personalized Travel Planner** (2026) · [arXiv](https://arxiv.org/abs/2611.25531) · [作者代码](https://github.com/nimashaklaa/TravelPlanner_Research)
 - **Shape Your Feed** (2026) · [arXiv](https://arxiv.org/abs/2608.06632) · [RecSys 2026](https://doi.org/10.1145/3773078.3831877)
 - **STEPS** (2026) · [arXiv](https://arxiv.org/abs/2608.01949) · [RecSys 2026](https://doi.org/10.1145/3773078.3831932)
-- **AdaptJobRec** (2025) · [arXiv](https://arxiv.org/abs/2508.13423)
+- **AdaptJobRec** (2025) · [arXiv](https://arxiv.org/abs/2508.13423) · [AAAI 2026](https://doi.org/10.1609/aaai.v40i47.41491)
 - **ECPO** (2025) · [Findings of ACL 2025](https://aclanthology.org/2025.findings-acl.307/) · [作者代码](https://github.com/XueyangFeng/ECPO)
+- **ChatCRS** (2024) · [arXiv](https://arxiv.org/abs/2405.01868) · [Findings of NAACL 2025](https://aclanthology.org/2025.findings-naacl.17/) · [作者代码](https://github.com/lichuangnus/ChatCRS)
 - **InteRecAgent** (2023) · [arXiv](https://arxiv.org/abs/2308.16505) · [ACM TOIS](https://doi.org/10.1145/3731446) · [作者代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)
 
 <a id="planning-representation"></a>
@@ -102,7 +118,7 @@
 ### 规划辅助 · 表示
 
 - **AgenticTagger** (2026) · [arXiv](https://arxiv.org/abs/2602.05945) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2069/)
-- **HARP** (2026) · [arXiv](https://arxiv.org/abs/2611.05319) · [作者代码](https://github.com/Jove-Zhen/HARP)
+- **HARP** (2026) · [arXiv](https://arxiv.org/abs/2611.05319) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/150693) · [作者代码](https://github.com/Jove-Zhen/HARP)
 - **AgentCF++** (2025) · [arXiv](https://arxiv.org/abs/2502.13843) · [SIGIR 2025](https://doi.org/10.1145/3726302.3730161) · [作者代码](https://github.com/jhliu0807/AgentCF-plus)
 - **AgentCF** (2023) · [arXiv](https://arxiv.org/abs/2310.09233) · [WWW 2024](https://doi.org/10.1145/3589334.3645537) · [作者代码](https://github.com/leoleojie/AgentCF-WWW)
 
@@ -110,13 +126,14 @@
 
 ### 规划辅助 · 排序与重排
 
+- **Debate4Rec** (2026) · [CIKM 2026](https://doi.org/10.1145/3799682.3839974)
 - **FAIRGate** (2026) · [arXiv](https://arxiv.org/abs/2610.30359)
 - **MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate** (2026) · [arXiv](https://arxiv.org/abs/2611.28604)
 - **TwiSTAR** (2026) · [arXiv](https://arxiv.org/abs/2605.11553)
 - **Intelligent Agents with Adaptive Knowledge Fusion** (2025) · [The Web Conference 2025 Companion](https://doi.org/10.1145/3701716.3719230)
 - **MoRE** (2025) · [RecSys 2025](https://doi.org/10.1145/3705328.3748055) · [作者代码](https://github.com/E-qin/MoRE-Rec)
 - **SRLF: Set-Wise Reflective Learning** (2025) · [arXiv](https://arxiv.org/abs/2511.11370)
-- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
+- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [KDD 2026](https://doi.org/10.1145/3770854.3780286) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
 - **Re2LLM** (2024) · [arXiv](https://arxiv.org/abs/2403.16427) · [作者代码](https://github.com/wang1351/Re2LLM)
 - **DRDT: Dynamic Reflection with Divergent Thinking** (2023) · [arXiv](https://arxiv.org/abs/2312.11336)
 
@@ -128,24 +145,29 @@
 
 - **Agentic Recommender System with Hierarchical Belief-State Memory** (2026) · [arXiv](https://arxiv.org/abs/2605.14401)
 - **Agentic Waterfall** (2026) · [arXiv](https://arxiv.org/abs/2611.34407) · [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall)
-- **HARP** (2026) · [arXiv](https://arxiv.org/abs/2611.05319) · [作者代码](https://github.com/Jove-Zhen/HARP)
+- **HARP** (2026) · [arXiv](https://arxiv.org/abs/2611.05319) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/150693) · [作者代码](https://github.com/Jove-Zhen/HARP)
+- **MARPA** (2026) · [arXiv](https://arxiv.org/abs/2612.04820)
 - **MediateRec / PAMO** (2026) · [arXiv](https://arxiv.org/abs/2610.07588)
 - **Shape Your Feed** (2026) · [arXiv](https://arxiv.org/abs/2608.06632) · [RecSys 2026](https://doi.org/10.1145/3773078.3831877)
+- **Tasteprint** (2026) · [RecSys 2026](https://doi.org/10.1145/3773078.3841271) · [作者代码](https://github.com/zaodushi/Tasteprint.skill)
 - **MADREC: Multi-Aspect Driven LLM Agent** (2025) · [arXiv](https://arxiv.org/abs/2510.13371)
-- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://kdd2026.kdd.org/papers/)
+- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://doi.org/10.1145/3770855.3817619)
 - **InteRecAgent** (2023) · [arXiv](https://arxiv.org/abs/2308.16505) · [ACM TOIS](https://doi.org/10.1145/3731446) · [作者代码](https://github.com/microsoft/RecAI/tree/main/InteRecAgent)
 
 <a id="memory"></a>
 
 ### 单 Agent · Memory（记忆）
 
+- **AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence** (2026) · [arXiv](https://arxiv.org/abs/2612.11277) · [作者代码](https://github.com/llm-ml/AgentCR)
 - **Agentic Recommender System with Hierarchical Belief-State Memory** (2026) · [arXiv](https://arxiv.org/abs/2605.14401)
 - **Agentic Waterfall** (2026) · [arXiv](https://arxiv.org/abs/2611.34407) · [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall)
 - **AgentMMRec** (2026) · [arXiv](https://arxiv.org/abs/2608.29410)
 - **AMEM4Rec** (2026) · [arXiv](https://arxiv.org/abs/2602.08837)
 - **AtomRec** (2026) · [arXiv](https://arxiv.org/abs/2609.04882)
-- **CoVeMem** (2026) · [arXiv](https://arxiv.org/abs/2608.26895)
+- **CoVeMem** (2026) · [arXiv](https://arxiv.org/abs/2608.26895) · [作者代码](https://github.com/chchchchc1023/CoVeMem)
 - **CRAFTS** (2026) · [arXiv](https://arxiv.org/abs/2611.39730) · [作者代码](https://github.com/ooYooYoo/CRAFTS_code)
+- **IntentLens** (2026) · [arXiv](https://arxiv.org/abs/2611.11346) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/155365)
+- **LLM Agents for Recommender Systems: Long-Short Term Interest Modeling** (2026) · [Electronics](https://doi.org/10.3390/electronics15163591)
 - **MediateRec / PAMO** (2026) · [arXiv](https://arxiv.org/abs/2610.07588)
 - **Memory-Aware Multi-Agent Architecture with LLM-Based Orchestration** (2026) · [arXiv](https://arxiv.org/abs/2611.08718)
 - **MemRec** (2026) · [arXiv](https://arxiv.org/abs/2601.08816) · [ACL 2026](https://aclanthology.org/2026.acl-long.2061/) · [作者代码](https://github.com/rutgerswiselab/memrec)
@@ -154,12 +176,13 @@
 - **RecNet: Self-Evolving Preference Propagation** (2026) · [arXiv](https://arxiv.org/abs/2601.21609)
 - **ReMem** (2026) · [arXiv](https://arxiv.org/abs/2609.37311)
 - **SAGER** (2026) · [arXiv](https://arxiv.org/abs/2604.14972) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.872/)
+- **Tasteprint** (2026) · [RecSys 2026](https://doi.org/10.1145/3773078.3841271) · [作者代码](https://github.com/zaodushi/Tasteprint.skill)
 - **AgentCF++** (2025) · [arXiv](https://arxiv.org/abs/2502.13843) · [SIGIR 2025](https://doi.org/10.1145/3726302.3730161) · [作者代码](https://github.com/jhliu0807/AgentCF-plus)
 - **AgentDR** (2025) · [arXiv](https://arxiv.org/abs/2510.05598) · [The Web Conference 2026](https://doi.org/10.1145/3774904.3792304)
 - **AgentRecBench** (2025) · [arXiv](https://arxiv.org/abs/2505.19623) · [NeurIPS 2025 Datasets and Benchmarks](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e2d6f7249add096e26679eade1b4cc6f-Abstract-Datasets_and_Benchmarks_Track.html) · [作者代码](https://github.com/tsinghua-fib-lab/AgentSocietyChallenge/tree/final)
 - **Intelligent Agents with Adaptive Knowledge Fusion** (2025) · [The Web Conference 2025 Companion](https://doi.org/10.1145/3701716.3719230)
 - **RuleAgent** (2025) · [arXiv](https://arxiv.org/abs/2503.23374)
-- **Agentic Feedback Loop (AFL)** (2024) · [arXiv](https://arxiv.org/abs/2410.20027) · [作者代码](https://github.com/Lanyu0303/AFL)
+- **Agentic Feedback Loop (AFL)** (2024) · [arXiv](https://arxiv.org/abs/2410.20027) · [SIGIR 2025](https://doi.org/10.1145/3726302.3729893) · [作者代码](https://github.com/Lanyu0303/AFL)
 - **PUMA: Personalized Web Agents** (2024) · [arXiv](https://arxiv.org/abs/2410.17236) · [作者代码](https://github.com/HongruCai/PersonalWAB)
 - **RecAI** (2024) · [arXiv](https://arxiv.org/abs/2403.06465) · [作者代码](https://github.com/microsoft/RecAI)
 - **ToolRec** (2024) · [arXiv](https://arxiv.org/abs/2405.15114) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657828) · [作者代码](https://github.com/Go0day/ToolRec-Code)
@@ -173,13 +196,18 @@
 
 - **AgenticRec: Progressive Tool-Integrated Reasoning Optimization** (2026) · [arXiv](https://arxiv.org/abs/2603.21613) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.234/) · [作者代码](https://anonymous.4open.science/r/AgenticRec-FB16)
 - **AGR: Agentic Generative Retrieval with Tool-Augmented Search** (2026) · [arXiv](https://arxiv.org/abs/2610.26831)
+- **Bootstrapping Conversational Recommendation Agents at Spotify** (2026) · [arXiv](https://arxiv.org/abs/2609.30297) · [RecSys 2026](https://doi.org/10.1145/3773078.3831910)
 - **ChainRec** (2026) · [arXiv](https://arxiv.org/abs/2602.10490)
+- **CHARMED** (2026) · [arXiv](https://arxiv.org/abs/2612.17860)
 - **DealAgent** (2026) · [Scientific Reports](https://doi.org/10.1038/s41598-026-82871-2)
+- **IntentLens** (2026) · [arXiv](https://arxiv.org/abs/2611.11346) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/155365)
+- **Melo** (2026) · [arXiv](https://arxiv.org/abs/2607.23718) · [RecSys 2026](https://doi.org/10.1145/3773078.3831935)
 - **ReasonRec** (2026) · [Findings of ACL 2026](https://aclanthology.org/2026.findings-acl.391/)
-- **RecThinker** (2026) · [arXiv](https://arxiv.org/abs/2603.09843)
+- **RecThinker** (2026) · [arXiv](https://arxiv.org/abs/2603.09843) · [作者代码](https://github.com/Aska-zhang/RecThinker)
 - **RRCM** (2026) · [arXiv](https://arxiv.org/abs/2605.07129)
 - **ScienceDB AI** (2026) · [arXiv](https://arxiv.org/abs/2601.01118)
 - **AgenticRAG** (2025) · [arXiv](https://arxiv.org/abs/2510.02668)
+- **MACF: Multi-Agent Collaborative Filtering** (2025) · [arXiv](https://arxiv.org/abs/2511.18413) · [The Web Conference 2026](https://doi.org/10.1145/3774904.3792931)
 - **VRAgent-R1** (2025) · [arXiv](https://arxiv.org/abs/2507.02626)
 - **WeMusic-Agent** (2025) · [arXiv](https://arxiv.org/abs/2512.16108)
 - **MACRec** (2024) · [arXiv](https://arxiv.org/abs/2402.15235) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657669) · [作者代码](https://github.com/wzf2000/MACRec)
@@ -192,11 +220,15 @@
 ### 单 Agent · Workflow（工作流）
 
 - **Agentic Waterfall** (2026) · [arXiv](https://arxiv.org/abs/2611.34407) · [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall)
+- **BRAVE: Budgeted Reflection Allocation for Recommendation Agents** (2026) · [arXiv](https://arxiv.org/abs/2611.19847) · [作者代码](https://github.com/Jinfeng-Xu/BRAVE)
 - **ChainRec** (2026) · [arXiv](https://arxiv.org/abs/2602.10490)
+- **CHARMED** (2026) · [arXiv](https://arxiv.org/abs/2612.17860)
 - **DealAgent** (2026) · [Scientific Reports](https://doi.org/10.1038/s41598-026-82871-2)
 - **EvoRec: Dynamic Reflective Tree Planning** (2026) · [arXiv](https://arxiv.org/abs/2611.01977)
 - **HARPO** (2026) · [ACL 2026](https://aclanthology.org/2026.acl-long.1646/) · [作者代码](https://github.com/harpo-bench/harpo-crs)
-- **RecThinker** (2026) · [arXiv](https://arxiv.org/abs/2603.09843)
+- **LLM Agents for Recommender Systems: Long-Short Term Interest Modeling** (2026) · [Electronics](https://doi.org/10.3390/electronics15163591)
+- **Melo** (2026) · [arXiv](https://arxiv.org/abs/2607.23718) · [RecSys 2026](https://doi.org/10.1145/3773078.3831935)
+- **RecThinker** (2026) · [arXiv](https://arxiv.org/abs/2603.09843) · [作者代码](https://github.com/Aska-zhang/RecThinker)
 - **ScienceDB AI** (2026) · [arXiv](https://arxiv.org/abs/2601.01118)
 - **Shape Your Feed** (2026) · [arXiv](https://arxiv.org/abs/2608.06632) · [RecSys 2026](https://doi.org/10.1145/3773078.3831877)
 - **SimRec** (2026) · [arXiv](https://arxiv.org/abs/2611.15426) · [作者代码](https://github.com/ZJU-REAL/SimRec)
@@ -220,8 +252,10 @@
 
 ### 单 Agent · Optimization（优化）
 
-- **AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence** (2026) · [arXiv](https://arxiv.org/abs/2612.11277)
+- **AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence** (2026) · [arXiv](https://arxiv.org/abs/2612.11277) · [作者代码](https://github.com/llm-ml/AgentCR)
 - **AgenticRec: Progressive Tool-Integrated Reasoning Optimization** (2026) · [arXiv](https://arxiv.org/abs/2603.21613) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.234/) · [作者代码](https://anonymous.4open.science/r/AgenticRec-FB16)
+- **Bootstrapping Conversational Recommendation Agents at Spotify** (2026) · [arXiv](https://arxiv.org/abs/2609.30297) · [RecSys 2026](https://doi.org/10.1145/3773078.3831910)
+- **BRAVE: Budgeted Reflection Allocation for Recommendation Agents** (2026) · [arXiv](https://arxiv.org/abs/2611.19847) · [作者代码](https://github.com/Jinfeng-Xu/BRAVE)
 - **CRAFTS** (2026) · [arXiv](https://arxiv.org/abs/2611.39730) · [作者代码](https://github.com/ooYooYoo/CRAFTS_code)
 - **EvoRec: Dynamic Reflective Tree Planning** (2026) · [arXiv](https://arxiv.org/abs/2611.01977)
 - **HARPO** (2026) · [ACL 2026](https://aclanthology.org/2026.acl-long.1646/) · [作者代码](https://github.com/harpo-bench/harpo-crs)
@@ -239,20 +273,32 @@
 ### 多 Agent · 角色与协调
 
 - **Agent-R** (2026) · [arXiv](https://arxiv.org/abs/2612.01134) · [作者代码](https://github.com/llm-ml/Agent-R)
+- **AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence** (2026) · [arXiv](https://arxiv.org/abs/2612.11277) · [作者代码](https://github.com/llm-ml/AgentCR)
+- **BiLPR** (2026) · [RecSys 2026](https://doi.org/10.1145/3773078.3831772)
 - **CATH** (2026) · [arXiv](https://arxiv.org/abs/2610.25801)
+- **CURE: Cross-Domain Recommendation with Non-Overlapping Users** (2026) · [arXiv](https://arxiv.org/abs/2612.04785) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/151750) · [作者代码](https://github.com/cpark88/CURE)
+- **Debate4Rec** (2026) · [CIKM 2026](https://doi.org/10.1145/3799682.3839974)
 - **Decision4Rec** (2026) · [arXiv](https://arxiv.org/abs/2610.26035) · [作者代码](https://github.com/marcopoli/decision4rec)
 - **HARPO** (2026) · [ACL 2026](https://aclanthology.org/2026.acl-long.1646/) · [作者代码](https://github.com/harpo-bench/harpo-crs)
+- **LLM Agents for Recommender Systems: Long-Short Term Interest Modeling** (2026) · [Electronics](https://doi.org/10.3390/electronics15163591)
+- **LLM-based Personalized Travel Planner** (2026) · [arXiv](https://arxiv.org/abs/2611.25531) · [作者代码](https://github.com/nimashaklaa/TravelPlanner_Research)
 - **LLMs as Orchestrators for Recommendation Systems** (2026) · [arXiv](https://arxiv.org/abs/2601.19121)
 - **MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate** (2026) · [arXiv](https://arxiv.org/abs/2611.28604)
+- **MARPA** (2026) · [arXiv](https://arxiv.org/abs/2612.04820)
 - **Memory-Aware Multi-Agent Architecture with LLM-Based Orchestration** (2026) · [arXiv](https://arxiv.org/abs/2611.08718)
-- **MixRAGRec** (2026) · [arXiv](https://arxiv.org/abs/2605.28175) · [KDD 2026](https://doi.org/10.1145/3770855.3817630)
+- **MixRAGRec** (2026) · [arXiv](https://arxiv.org/abs/2605.28175) · [KDD 2026](https://doi.org/10.1145/3770855.3817630) · [作者代码](https://github.com/Sjay-Wang/MixRAGRec)
 - **MUSER** (2026) · [CIKM 2026](https://doi.org/10.1145/3799682.3841142)
+- **NOVA: A Self-Evolving Swarm of AI Researchers** (2026) · [arXiv](https://arxiv.org/abs/2612.08441)
 - **PCN-Rec** (2026) · [arXiv](https://arxiv.org/abs/2601.09771)
+- **Personalization Matters: Long-Horizon Conversation Agent** (2026) · [arXiv](https://arxiv.org/abs/2610.11375) · [Findings of IJCNLP-AACL 2026](https://aclanthology.org/2026.findings-aacl.199/) · [作者代码](https://github.com/RenaGao/Multimodel_RAG_Indexing)
+- **R3Coach** (2026) · [arXiv](https://arxiv.org/abs/2612.17565)
 - **ARAG** (2025) · [arXiv](https://arxiv.org/abs/2506.21931)
 - **Collab-REC** (2025) · [arXiv](https://arxiv.org/abs/2508.15030)
-- **MATCHA** (2025) · [arXiv](https://arxiv.org/abs/2504.20094)
+- **MACF: Multi-Agent Collaborative Filtering** (2025) · [arXiv](https://arxiv.org/abs/2511.18413) · [The Web Conference 2026](https://doi.org/10.1145/3774904.3792931)
+- **MATCHA** (2025) · [arXiv](https://arxiv.org/abs/2504.20094) · [Findings of EACL 2026](https://aclanthology.org/2026.findings-eacl.238/)
 - **Retrieval Augmented Multi-agent Recommender** (2025) · [The Web Conference 2025 Companion](https://doi.org/10.1145/3701716.3719231)
-- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
+- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [KDD 2026](https://doi.org/10.1145/3770854.3780286) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
+- **ChatCRS** (2024) · [arXiv](https://arxiv.org/abs/2405.01868) · [Findings of NAACL 2025](https://aclanthology.org/2025.findings-naacl.17/) · [作者代码](https://github.com/lichuangnus/ChatCRS)
 - **Hybrid-MACRS** (2024) · [RecSys 2024](https://doi.org/10.1145/3640457.3688061)
 - **MACRec** (2024) · [arXiv](https://arxiv.org/abs/2402.15235) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657669) · [作者代码](https://github.com/wzf2000/MACRec)
 - **MACRS** (2024) · [arXiv](https://arxiv.org/abs/2402.01135)
@@ -265,14 +311,17 @@
 - **AgentCom** (2026) · [arXiv](https://arxiv.org/abs/2608.08417)
 - **AgenticTagger** (2026) · [arXiv](https://arxiv.org/abs/2602.05945) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2069/)
 - **AgentWebRec** (2026) · [arXiv](https://arxiv.org/abs/2610.01705)
+- **Debate4Rec** (2026) · [CIKM 2026](https://doi.org/10.1145/3799682.3839974)
 - **MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate** (2026) · [arXiv](https://arxiv.org/abs/2611.28604)
+- **Not All Information Brings Benefits: Personalization-Driven Agent Debate for Conversational Recommendation** (2026) · [The Web Conference 2026](https://doi.org/10.1145/3774904.3792152)
 - **PCN-Rec** (2026) · [arXiv](https://arxiv.org/abs/2601.09771)
 - **ARAG** (2025) · [arXiv](https://arxiv.org/abs/2506.21931)
 - **CARTS: Collaborative Agents for Recommendation Textual Summarization** (2025) · [arXiv](https://arxiv.org/abs/2506.17765)
 - **Collab-REC** (2025) · [arXiv](https://arxiv.org/abs/2508.15030)
-- **MATCHA** (2025) · [arXiv](https://arxiv.org/abs/2504.20094)
-- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://kdd2026.kdd.org/papers/)
-- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
+- **MACF: Multi-Agent Collaborative Filtering** (2025) · [arXiv](https://arxiv.org/abs/2511.18413) · [The Web Conference 2026](https://doi.org/10.1145/3774904.3792931)
+- **MATCHA** (2025) · [arXiv](https://arxiv.org/abs/2504.20094) · [Findings of EACL 2026](https://aclanthology.org/2026.findings-eacl.238/)
+- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://doi.org/10.1145/3770855.3817619)
+- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [KDD 2026](https://doi.org/10.1145/3770854.3780286) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
 - **MACRec** (2024) · [arXiv](https://arxiv.org/abs/2402.15235) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657669) · [作者代码](https://github.com/wzf2000/MACRec)
 - **MACRS** (2024) · [arXiv](https://arxiv.org/abs/2402.01135)
 
@@ -280,13 +329,14 @@
 
 ### 多 Agent · 优化
 
-- **Internalizing Multi-Agent Reasoning for Recommendation** (2026) · [arXiv](https://arxiv.org/abs/2602.09829)
+- **AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence** (2026) · [arXiv](https://arxiv.org/abs/2612.11277) · [作者代码](https://github.com/llm-ml/AgentCR)
+- **Internalizing Multi-Agent Reasoning for Recommendation** (2026) · [arXiv](https://arxiv.org/abs/2602.09829) · [Findings of ACL 2026](https://aclanthology.org/2026.findings-acl.2134/)
 - **LLMs as Orchestrators for Recommendation Systems** (2026) · [arXiv](https://arxiv.org/abs/2601.19121)
 - **RecNet: Self-Evolving Preference Propagation** (2026) · [arXiv](https://arxiv.org/abs/2601.21609)
 - **Collab-REC** (2025) · [arXiv](https://arxiv.org/abs/2508.15030)
-- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://kdd2026.kdd.org/papers/)
-- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
-- **Agentic Feedback Loop (AFL)** (2024) · [arXiv](https://arxiv.org/abs/2410.20027) · [作者代码](https://github.com/Lanyu0303/AFL)
+- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://doi.org/10.1145/3770855.3817619)
+- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [KDD 2026](https://doi.org/10.1145/3770854.3780286) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
+- **Agentic Feedback Loop (AFL)** (2024) · [arXiv](https://arxiv.org/abs/2410.20027) · [SIGIR 2025](https://doi.org/10.1145/3726302.3729893) · [作者代码](https://github.com/Lanyu0303/AFL)
 - **MACRS** (2024) · [arXiv](https://arxiv.org/abs/2402.01135)
 
 ## §5 · Agent 模拟
@@ -295,6 +345,9 @@
 
 ### 数据合成
 
+- **Bootstrapping Conversational Recommendation Agents at Spotify** (2026) · [arXiv](https://arxiv.org/abs/2609.30297) · [RecSys 2026](https://doi.org/10.1145/3773078.3831910)
+- **CURE: Cross-Domain Recommendation with Non-Overlapping Users** (2026) · [arXiv](https://arxiv.org/abs/2612.04785) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/151750) · [作者代码](https://github.com/cpark88/CURE)
+- **EvoUSR** (2026) · [arXiv](https://arxiv.org/abs/2612.13269) · [作者代码](https://github.com/chenghaoYang/evousr)
 - **TalkPlayData 2** (2025) · [arXiv](https://arxiv.org/abs/2509.09685) · [作者数据](https://huggingface.co/datasets/talkpl-ai/TalkPlayData-2)
 - **ColdLLM** (2024) · [arXiv](https://arxiv.org/abs/2402.09176) · [WSDM 2025](https://doi.org/10.1145/3701551.3703546)
 
@@ -302,19 +355,26 @@
 
 ### 用户模拟
 
-- **AlignUSER** (2026) · [arXiv](https://arxiv.org/abs/2601.00930)
+- **AlignUSER** (2026) · [arXiv](https://arxiv.org/abs/2601.00930) · [ACL 2026](https://aclanthology.org/2026.acl-long.747/)
+- **AuditAgent** (2026) · [AAAI 2026](https://doi.org/10.1609/aaai.v40i48.42382)
+- **BiLPR** (2026) · [RecSys 2026](https://doi.org/10.1145/3773078.3831772)
+- **EvoUSR** (2026) · [arXiv](https://arxiv.org/abs/2612.13269) · [作者代码](https://github.com/chenghaoYang/evousr)
+- **Hesitator** (2026) · [arXiv](https://arxiv.org/abs/2605.05250) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.77/) · [作者代码](https://github.com/energybubu/Hesitator)
 - **OEAR** (2026) · [arXiv](https://arxiv.org/abs/2611.36008)
-- **PsyBer-Agent** (2026) · [arXiv](https://arxiv.org/abs/2610.13989)
+- **PsyBer-Agent** (2026) · [arXiv](https://arxiv.org/abs/2610.13989) · [作者代码](https://anonymous.4open.science/r/CC66F/)
 - **SimRec** (2026) · [arXiv](https://arxiv.org/abs/2611.15426) · [作者代码](https://github.com/ZJU-REAL/SimRec)
+- **Simulating Diverse User Behavioral Stereotypes for Evaluating Agentic Conversational Recommenders** (2026) · [RecSys 2026](https://doi.org/10.1145/3773078.3831840) · [作者代码](https://github.com/swapUniba/Simulating-Diverse-User-Behavioral-Stereotypes)
+- **Simulating Users to Evaluate LLM-Generated Explanations in Recommender Systems** (2026) · [Electronics](https://doi.org/10.3390/electronics15204640) · [作者代码](https://github.com/Neri-kun/Simulating-Users-to-Evaluate-LLM-Generated-Explanations-in-Recommender-Systems)
 - **TMemAgent** (2026) · [CIKM 2026](https://doi.org/10.1145/3799682.3840738)
 - **Lasso** (2025) · [RecSys 2025](https://doi.org/10.1145/3705328.3748048)
-- **Mirroring Users: Preference-Aligned User Simulator** (2025) · [arXiv](https://arxiv.org/abs/2508.18142)
-- **RecUserSim** (2025) · [arXiv](https://arxiv.org/abs/2507.22897)
+- **Mirroring Users: Preference-Aligned User Simulator** (2025) · [arXiv](https://arxiv.org/abs/2508.18142) · [ACL 2026](https://aclanthology.org/2026.acl-long.273/) · [作者代码](https://github.com/Joinn99/UserMirrorer)
+- **RecUserSim** (2025) · [arXiv](https://arxiv.org/abs/2507.22897) · [The Web Conference 2025 Companion](https://doi.org/10.1145/3701716.3715258)
 - **ColdLLM** (2024) · [arXiv](https://arxiv.org/abs/2402.09176) · [WSDM 2025](https://doi.org/10.1145/3701551.3703546)
 - **CSHI** (2024) · [arXiv](https://arxiv.org/abs/2405.08035) · [The Web Conference 2025](https://doi.org/10.1145/3696410.3714858) · [作者代码](https://github.com/zlxxlz1026/CSHI)
 - **Evaluating LLMs as Generative User Simulators for Conversational Recommendation** (2024) · [NAACL 2024](https://aclanthology.org/2024.naacl-long.83/)
+- **LLM-Powered User Simulator for Recommender System** (2024) · [arXiv](https://arxiv.org/abs/2412.16984) · [AAAI 2025](https://doi.org/10.1609/aaai.v39i12.33456) · [作者代码](https://github.com/Applied-Machine-Learning-Lab/LLM_User_Simulator)
 - **Agent4Rec** (2023) · [arXiv](https://arxiv.org/abs/2310.10108) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657844) · [作者代码](https://github.com/LehengTHU/Agent4Rec)
-- **RecAgent** (2023) · [arXiv](https://arxiv.org/abs/2306.02552) · [作者代码](https://github.com/RUC-GSAI/YuLan-Rec)
+- **RecAgent** (2023) · [arXiv](https://arxiv.org/abs/2306.02552) · [ACM TOIS](https://doi.org/10.1145/3708985) · [作者代码](https://github.com/RUC-GSAI/YuLan-Rec)
 
 <a id="simulation-environment"></a>
 
@@ -327,7 +387,7 @@
 - **RecInter** (2025) · [arXiv](https://arxiv.org/abs/2505.16429) · [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.956/) · [作者代码](https://github.com/jinsong8/RecInter)
 - **RecoWorld** (2025) · [arXiv](https://arxiv.org/abs/2509.10397) · [The Web Conference 2026 Companion](https://doi.org/10.1145/3774905.3794661)
 - **Simulating Filter Bubble on Short-video Recommender System with LLM Agents** (2025) · [arXiv](https://arxiv.org/abs/2504.08742)
-- **Agentic Feedback Loop (AFL)** (2024) · [arXiv](https://arxiv.org/abs/2410.20027) · [作者代码](https://github.com/Lanyu0303/AFL)
+- **Agentic Feedback Loop (AFL)** (2024) · [arXiv](https://arxiv.org/abs/2410.20027) · [SIGIR 2025](https://doi.org/10.1145/3726302.3729893) · [作者代码](https://github.com/Lanyu0303/AFL)
 
 ## §6 · 评价与基准
 
@@ -335,7 +395,9 @@
 
 ### 推荐 Agent · 推荐效果
 
+- **BiasRecBench** (2026) · [arXiv](https://arxiv.org/abs/2603.17417) · [NeurIPS 2026 Evaluations and Datasets](https://neurips.cc/virtual/2026/poster/139736) · [作者代码](https://github.com/trl730109/BiasRecBench-NeurIPS2026)
 - **RealWorldShop** (2026) · [arXiv](https://arxiv.org/abs/2609.38974)
+- **Straight to the Product: What Online Retailers Miss When Shoppers Ask AI First** (2026) · [arXiv](https://arxiv.org/abs/2611.20378)
 - **UserArena** (2026) · [arXiv](https://arxiv.org/abs/2610.30932) · [作者代码](https://github.com/RecGPT-Team/UserArena)
 - **τ-Rec** (2026) · [arXiv](https://arxiv.org/abs/2606.10156) · [RecSys 2026](https://doi.org/10.1145/3773078.3831847) · [作者代码](https://github.com/nbharaths/tau-rec)
 - **τ-Rec-Books** (2026) · [arXiv](https://arxiv.org/abs/2611.04459) · [基准资产](https://github.com/nbharaths/tau-rec/tree/main/data/tracks/books-wikidata-v2)
@@ -352,8 +414,10 @@
 ### 推荐 Agent · 输出质量
 
 - **ANTIDOTE** (2026) · [arXiv](https://arxiv.org/abs/2611.40294)
+- **BiasRecBench** (2026) · [arXiv](https://arxiv.org/abs/2603.17417) · [NeurIPS 2026 Evaluations and Datasets](https://neurips.cc/virtual/2026/poster/139736) · [作者代码](https://github.com/trl730109/BiasRecBench-NeurIPS2026)
 - **MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate** (2026) · [arXiv](https://arxiv.org/abs/2611.28604)
 - **RecToolBench** (2026) · [arXiv](https://arxiv.org/abs/2609.30717) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.1132/) · [作者代码](https://github.com/ShawnChenn/RecToolBench)
+- **Simulating Users to Evaluate LLM-Generated Explanations in Recommender Systems** (2026) · [Electronics](https://doi.org/10.3390/electronics15204640) · [作者代码](https://github.com/Neri-kun/Simulating-Users-to-Evaluate-LLM-Generated-Explanations-in-Recommender-Systems)
 - **τ-Rec** (2026) · [arXiv](https://arxiv.org/abs/2606.10156) · [RecSys 2026](https://doi.org/10.1145/3773078.3831847) · [作者代码](https://github.com/nbharaths/tau-rec)
 - **AgenticRAG** (2025) · [arXiv](https://arxiv.org/abs/2510.02668)
 - **ARAG** (2025) · [arXiv](https://arxiv.org/abs/2506.21931)
@@ -370,14 +434,16 @@
 - **GuardAgent** (2026) · [arXiv](https://arxiv.org/abs/2611.22274)
 - **PMRecBench** (2026) · [arXiv](https://arxiv.org/abs/2611.06349)
 - **RecToolBench** (2026) · [arXiv](https://arxiv.org/abs/2609.30717) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.1132/) · [作者代码](https://github.com/ShawnChenn/RecToolBench)
+- **Simulating Diverse User Behavioral Stereotypes for Evaluating Agentic Conversational Recommenders** (2026) · [RecSys 2026](https://doi.org/10.1145/3773078.3831840) · [作者代码](https://github.com/swapUniba/Simulating-Diverse-User-Behavioral-Stereotypes)
+- **Straight to the Product: What Online Retailers Miss When Shoppers Ask AI First** (2026) · [arXiv](https://arxiv.org/abs/2611.20378)
 - **τ-Rec** (2026) · [arXiv](https://arxiv.org/abs/2606.10156) · [RecSys 2026](https://doi.org/10.1145/3773078.3831847) · [作者代码](https://github.com/nbharaths/tau-rec)
 - **τ-Rec-Books** (2026) · [arXiv](https://arxiv.org/abs/2611.04459) · [基准资产](https://github.com/nbharaths/tau-rec/tree/main/data/tracks/books-wikidata-v2)
 - **AgentRecBench** (2025) · [arXiv](https://arxiv.org/abs/2505.19623) · [NeurIPS 2025 Datasets and Benchmarks](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e2d6f7249add096e26679eade1b4cc6f-Abstract-Datasets_and_Benchmarks_Track.html) · [作者代码](https://github.com/tsinghua-fib-lab/AgentSocietyChallenge/tree/final)
 - **Aligning Conversational Recommendation Agents with Users’ Privacy Preferences** (2025) · [arXiv](https://arxiv.org/abs/2508.07672)
 - **Collab-REC** (2025) · [arXiv](https://arxiv.org/abs/2508.15030)
-- **MATCHA** (2025) · [arXiv](https://arxiv.org/abs/2504.20094)
-- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://kdd2026.kdd.org/papers/)
-- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
+- **MATCHA** (2025) · [arXiv](https://arxiv.org/abs/2504.20094) · [Findings of EACL 2026](https://aclanthology.org/2026.findings-eacl.238/)
+- **RecBot / IRF: Interactive Recommendation Agent with Active User Commands** (2025) · [arXiv](https://arxiv.org/abs/2509.21317) · [KDD 2026](https://doi.org/10.1145/3770855.3817619)
+- **TAIRA** (2025) · [arXiv](https://arxiv.org/abs/2506.23485) · [KDD 2026](https://doi.org/10.1145/3770854.3780286) · [作者代码](https://github.com/USTC-StarTeam/TAIRA)
 - **MACRec** (2024) · [arXiv](https://arxiv.org/abs/2402.15235) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657669) · [作者代码](https://github.com/wzf2000/MACRec)
 - **ToolRec** (2024) · [arXiv](https://arxiv.org/abs/2405.15114) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657828) · [作者代码](https://github.com/Go0day/ToolRec-Code)
 - **RecMind** (2023) · [arXiv](https://arxiv.org/abs/2308.14296) · [Findings of NAACL 2024](https://aclanthology.org/2024.findings-naacl.271/)
@@ -386,28 +452,38 @@
 
 ### 模拟 Agent · 模拟有效性
 
-- **AlignUSER** (2026) · [arXiv](https://arxiv.org/abs/2601.00930)
-- **PsyBer-Agent** (2026) · [arXiv](https://arxiv.org/abs/2610.13989)
+- **AlignUSER** (2026) · [arXiv](https://arxiv.org/abs/2601.00930) · [ACL 2026](https://aclanthology.org/2026.acl-long.747/)
+- **ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?** (2026) · [NeurIPS 2026 Evaluations and Datasets](https://neurips.cc/virtual/2026/poster/139784) · [作者代码](https://github.com/neurips2026-ares-authors/ARES-Bench)
+- **EvoUSR** (2026) · [arXiv](https://arxiv.org/abs/2612.13269) · [作者代码](https://github.com/chenghaoYang/evousr)
+- **Hesitator** (2026) · [arXiv](https://arxiv.org/abs/2605.05250) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.77/) · [作者代码](https://github.com/energybubu/Hesitator)
+- **PsyBer-Agent** (2026) · [arXiv](https://arxiv.org/abs/2610.13989) · [作者代码](https://anonymous.4open.science/r/CC66F/)
+- **Simulating Diverse User Behavioral Stereotypes for Evaluating Agentic Conversational Recommenders** (2026) · [RecSys 2026](https://doi.org/10.1145/3773078.3831840) · [作者代码](https://github.com/swapUniba/Simulating-Diverse-User-Behavioral-Stereotypes)
 - **UserArena** (2026) · [arXiv](https://arxiv.org/abs/2610.30932) · [作者代码](https://github.com/RecGPT-Team/UserArena)
 - **AgentRecBench** (2025) · [arXiv](https://arxiv.org/abs/2505.19623) · [NeurIPS 2025 Datasets and Benchmarks](https://proceedings.neurips.cc/paper_files/paper/2025/hash/e2d6f7249add096e26679eade1b4cc6f-Abstract-Datasets_and_Benchmarks_Track.html) · [作者代码](https://github.com/tsinghua-fib-lab/AgentSocietyChallenge/tree/final)
-- **Mirroring Users: Preference-Aligned User Simulator** (2025) · [arXiv](https://arxiv.org/abs/2508.18142)
-- **RecUserSim** (2025) · [arXiv](https://arxiv.org/abs/2507.22897)
+- **Mirroring Users: Preference-Aligned User Simulator** (2025) · [arXiv](https://arxiv.org/abs/2508.18142) · [ACL 2026](https://aclanthology.org/2026.acl-long.273/) · [作者代码](https://github.com/Joinn99/UserMirrorer)
+- **RecUserSim** (2025) · [arXiv](https://arxiv.org/abs/2507.22897) · [The Web Conference 2025 Companion](https://doi.org/10.1145/3701716.3715258)
 - **Simulating Filter Bubble on Short-video Recommender System with LLM Agents** (2025) · [arXiv](https://arxiv.org/abs/2504.08742)
 - **CSHI** (2024) · [arXiv](https://arxiv.org/abs/2405.08035) · [The Web Conference 2025](https://doi.org/10.1145/3696410.3714858) · [作者代码](https://github.com/zlxxlz1026/CSHI)
 - **Evaluating LLMs as Generative User Simulators for Conversational Recommendation** (2024) · [NAACL 2024](https://aclanthology.org/2024.naacl-long.83/)
+- **LLM-Powered User Simulator for Recommender System** (2024) · [arXiv](https://arxiv.org/abs/2412.16984) · [AAAI 2025](https://doi.org/10.1609/aaai.v39i12.33456) · [作者代码](https://github.com/Applied-Machine-Learning-Lab/LLM_User_Simulator)
 - **Agent4Rec** (2023) · [arXiv](https://arxiv.org/abs/2310.10108) · [SIGIR 2024](https://doi.org/10.1145/3626772.3657844) · [作者代码](https://github.com/LehengTHU/Agent4Rec)
-- **RecAgent** (2023) · [arXiv](https://arxiv.org/abs/2306.02552) · [作者代码](https://github.com/RUC-GSAI/YuLan-Rec)
+- **RecAgent** (2023) · [arXiv](https://arxiv.org/abs/2306.02552) · [ACM TOIS](https://doi.org/10.1145/3708985) · [作者代码](https://github.com/RUC-GSAI/YuLan-Rec)
 
 <a id="simulation-utility"></a>
 
 ### 模拟 Agent · 下游效用
 
+- **ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?** (2026) · [NeurIPS 2026 Evaluations and Datasets](https://neurips.cc/virtual/2026/poster/139784) · [作者代码](https://github.com/neurips2026-ares-authors/ARES-Bench)
+- **AuditAgent** (2026) · [AAAI 2026](https://doi.org/10.1609/aaai.v40i48.42382)
+- **Hesitator** (2026) · [arXiv](https://arxiv.org/abs/2605.05250) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.77/) · [作者代码](https://github.com/energybubu/Hesitator)
 - **SimRec** (2026) · [arXiv](https://arxiv.org/abs/2611.15426) · [作者代码](https://github.com/ZJU-REAL/SimRec)
+- **Simulating Users to Evaluate LLM-Generated Explanations in Recommender Systems** (2026) · [Electronics](https://doi.org/10.3390/electronics15204640) · [作者代码](https://github.com/Neri-kun/Simulating-Users-to-Evaluate-LLM-Generated-Explanations-in-Recommender-Systems)
 - **Lasso** (2025) · [RecSys 2025](https://doi.org/10.1145/3705328.3748048)
 - **RecoWorld** (2025) · [arXiv](https://arxiv.org/abs/2509.10397) · [The Web Conference 2026 Companion](https://doi.org/10.1145/3774905.3794661)
 - **USB-Rec** (2025) · [RecSys 2025](https://doi.org/10.1145/3705328.3748089)
-- **Agentic Feedback Loop (AFL)** (2024) · [arXiv](https://arxiv.org/abs/2410.20027) · [作者代码](https://github.com/Lanyu0303/AFL)
+- **Agentic Feedback Loop (AFL)** (2024) · [arXiv](https://arxiv.org/abs/2410.20027) · [SIGIR 2025](https://doi.org/10.1145/3726302.3729893) · [作者代码](https://github.com/Lanyu0303/AFL)
 - **ColdLLM** (2024) · [arXiv](https://arxiv.org/abs/2402.09176) · [WSDM 2025](https://doi.org/10.1145/3701551.3703546)
+- **LLM-Powered User Simulator for Recommender System** (2024) · [arXiv](https://arxiv.org/abs/2412.16984) · [AAAI 2025](https://doi.org/10.1609/aaai.v39i12.33456) · [作者代码](https://github.com/Applied-Machine-Learning-Lab/LLM_User_Simulator)
 
 ## 扩展专题
 
@@ -417,15 +493,20 @@
 
 - **AgentX** (2026) · [arXiv](https://arxiv.org/abs/2606.26859)
 - **AutoRSE** (2026) · [arXiv](https://arxiv.org/abs/2610.37228) · [作者代码](https://github.com/Ray-Tiann/AutoRSE)
+- **Bootstrapping Conversational Recommendation Agents at Spotify** (2026) · [arXiv](https://arxiv.org/abs/2609.30297) · [RecSys 2026](https://doi.org/10.1145/3773078.3831910)
 - **DualEvolve** (2026) · [arXiv](https://arxiv.org/abs/2611.04439)
 - **EvoRec: Self-Evolving Agentic Recommender Systems** (2026) · [arXiv](https://arxiv.org/abs/2606.28368)
 - **EvoSkillRec** (2026) · [arXiv](https://arxiv.org/abs/2609.34552) · [作者代码](https://github.com/Xiaopengli1/EvoSkill-Rec)
-- **RecEvolve** (2026) · [arXiv](https://arxiv.org/abs/2609.01622)
+- **MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems** (2026) · [arXiv](https://arxiv.org/abs/2611.23910) · [NeurIPS 2026 AutoMLR Workshop](https://openreview.net/forum?id=b2UcmSJTPK)
+- **NOVA: A Self-Evolving Swarm of AI Researchers** (2026) · [arXiv](https://arxiv.org/abs/2612.08441)
+- **RecEvolve** (2026) · [arXiv](https://arxiv.org/abs/2609.01622) · [RecSys 2026](https://doi.org/10.1145/3773078.3831898)
 - **RecHarness** (2026) · [arXiv](https://arxiv.org/abs/2607.29241) · [作者代码](https://github.com/6lyc/RecHarness)
 - **RecRSI / Try Before You Evolve** (2026) · [arXiv](https://arxiv.org/abs/2610.39352)
-- **Self-EvolveRec** (2026) · [arXiv](https://arxiv.org/abs/2602.12612) · [ICLR 2026](https://openreview.net/forum?id=KCcpSuocz0) · [作者代码](https://github.com/Sein-Kim/self_evolverec)
-- **Self-Evolving Recommendation System (Google / YouTube)** (2026) · [arXiv](https://arxiv.org/abs/2602.10226)
+- **RECTHRY: Open-Ended Autonomous Model Research for Recommendation Systems** (2026) · [arXiv](https://arxiv.org/abs/2612.16576) · [NeurIPS 2026 AutoMLR Workshop](https://openreview.net/forum?id=91mjHN3kDp)
+- **Self-EvolveRec** (2026) · [arXiv](https://arxiv.org/abs/2602.12612) · [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/153076) · [作者代码](https://github.com/Sein-Kim/self_evolverec)
+- **Self-Evolving Recommendation System (Google / YouTube)** (2026) · [arXiv](https://arxiv.org/abs/2602.10226) · [RecSys 2026](https://doi.org/10.1145/3773078.3831919)
 - **TGR-EvoDAG** (2026) · [arXiv](https://arxiv.org/abs/2610.32326)
+- **Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits** (2026) · [arXiv](https://arxiv.org/abs/2611.29613)
 - **WeightRec** (2026) · [arXiv](https://arxiv.org/abs/2611.36398)
 
 <a id="agentic-gr"></a>

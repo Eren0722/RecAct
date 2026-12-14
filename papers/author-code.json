@@ -1,5 +1,26 @@
 {
+  "2306.02552": "https://github.com/RUC-GSAI/YuLan-Rec",
+  "2405.01868": "https://github.com/lichuangnus/ChatCRS",
+  "2410.20027": "https://github.com/Lanyu0303/AFL",
+  "2412.16984": "https://github.com/Applied-Machine-Learning-Lab/LLM_User_Simulator",
+  "2506.23485": "https://github.com/USTC-StarTeam/TAIRA",
+  "2508.18142": "https://github.com/Joinn99/UserMirrorer",
+  "2511.15141": "https://github.com/kswoo97/ItemRAG",
+  "2603.09843": "https://github.com/Aska-zhang/RecThinker",
+  "2603.17417": "https://github.com/trl730109/BiasRecBench-NeurIPS2026",
+  "2605.05250": "https://github.com/energybubu/Hesitator",
+  "2605.28175": "https://github.com/Sjay-Wang/MixRAGRec",
+  "2608.26895": "https://github.com/chchchchc1023/CoVeMem",
+  "2610.11375": "https://github.com/RenaGao/Multimodel_RAG_Indexing",
+  "2611.05319": "https://github.com/Jove-Zhen/HARP",
+  "2611.19847": "https://github.com/Jinfeng-Xu/BRAVE",
+  "2611.25531": "https://github.com/nimashaklaa/TravelPlanner_Research",
   "2611.34407": "https://github.com/XiaoLuoLYG/Agentic-Waterfall",
   "2611.39730": "https://github.com/ooYooYoo/CRAFTS_code",
-  "2612.01134": "https://github.com/llm-ml/Agent-R"
+  "2612.01134": "https://github.com/llm-ml/Agent-R",
+  "2612.04785": "https://github.com/cpark88/CURE",
+  "2612.11277": "https://github.com/llm-ml/AgentCR",
+  "2612.11364": "https://github.com/fabian-lu/callboard",
+  "2612.13269": "https://github.com/chenghaoYang/evousr",
+  "neurips:2026:139784": "https://github.com/neurips2026-ares-authors/ARES-Bench"
 }

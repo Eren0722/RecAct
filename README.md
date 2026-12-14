@@ -25,8 +25,15 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 <!-- weekly-papers:start -->
 
-**2026-11-09 至 2026-12-06（UTC）**
+**2026-11-16 至 2026-12-13（UTC）**
 
+- [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](https://arxiv.org/abs/2612.17860)
+- [R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training](https://arxiv.org/abs/2612.17565)
+- [EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems](https://arxiv.org/abs/2612.13269) · [作者代码](https://github.com/chenghaoYang/evousr)
+- [Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking](https://arxiv.org/abs/2612.11364) · [作者代码](https://github.com/fabian-lu/callboard)
+- [AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence](https://arxiv.org/abs/2612.11277) · [作者代码](https://github.com/llm-ml/AgentCR)
+- [A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization](https://arxiv.org/abs/2612.08441)
+- [MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data](https://arxiv.org/abs/2612.04820)
 - [DealAgent: an agentic AI framework for deal optimization in recommender systems](https://doi.org/10.1038/s41598-026-82871-2) · Scientific Reports · 在线发表
 - [Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation](https://arxiv.org/abs/2612.01134) · [作者代码](https://github.com/llm-ml/Agent-R)
 - [ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems](https://arxiv.org/abs/2611.40294)
@@ -36,14 +43,17 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 - [Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy](https://arxiv.org/abs/2611.34407) · [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall)
 - [Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents](https://arxiv.org/abs/2611.29613)
 - [MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation](https://arxiv.org/abs/2611.28604)
-- [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910)
+- [ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?](https://neurips.cc/virtual/2026/poster/139784) · NeurIPS 2026 Evaluations and Datasets · OpenReview 首次公开 · [作者代码](https://github.com/neurips2026-ares-authors/ARES-Bench)
+- [LLM-based Personalized Travel Planner](https://arxiv.org/abs/2611.25531) · [作者代码](https://github.com/nimashaklaa/TravelPlanner_Research)
+- [Open-Ended Autonomous Model Research for Recommendation Systems](https://arxiv.org/abs/2612.16576) · NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开
+- [CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users](https://arxiv.org/abs/2612.04785) · NeurIPS 2026 · OpenReview 首次公开 · [作者代码](https://github.com/cpark88/CURE)
+- [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910) · NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开
 - [GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation](https://arxiv.org/abs/2611.22274)
-- [Reflection Is Not Always Worth It: Budgeted Reflection Allocation for Recommendation Agents](https://arxiv.org/abs/2611.19847)
-- [SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction](https://arxiv.org/abs/2611.15426) · [作者代码](https://github.com/ZJU-REAL/SimRec)
+- [Straight to the Product: What Online Retailers Miss When Shoppers Ask AI First](https://arxiv.org/abs/2611.20378)
 
 <!-- weekly-papers:end -->
 
-这里列出最近四个完整周的 arXiv 候选和已核对的正式出版论文。每周一自动归档并生成 README 更新供审核。 [按周翻阅](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
+这里列出最近四个完整周首次公开的作品。已有预印本的正式版本和新增代码更新到[论文库](papers/library.md)，不重复计入周报。 [按周翻阅](https://eren0722.github.io/RecAct/#weekly) · [历史归档](https://github.com/Eren0722/RecAct/tree/weekly-papers/papers/weekly)
 
 ## 快速开始
 

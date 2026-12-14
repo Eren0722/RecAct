@@ -1,6 +1,7 @@
 """Collect a completed week of Agentic Rec candidates from the arXiv Atom API."""
 
 import argparse
+import csv
 import os
 import re
 import sys
@@ -230,6 +231,27 @@ def fetch_page(query, start):
             time.sleep(3 * 2**attempt)
 
 
+def reviewed_topics():
+    """Recover reviewed preprints that the abstract-only screen misses."""
+    labels = {
+        "rsi": "self-improvement", "simulation-user": "simulation",
+        "simulation-data": "simulation", "simulation-environment": "simulation",
+        "rec-quality": "evaluation", "output-quality": "evaluation",
+        "action-quality": "evaluation", "simulation-validity": "evaluation",
+        "simulation-utility": "evaluation", "memory": "memory",
+        "tool-use": "tools", "retrieval-process": "tools",
+    }
+    with (ROOT / "papers" / "catalog.tsv").open(encoding="utf-8", newline="") as stream:
+        return {
+            row["preprint"]: next(
+                (labels.get(t, "tools") for t in row["topics"].split(",")
+                 if t in labels or t.startswith("tools-")), "planning"
+            )
+            for row in csv.DictReader(stream, delimiter="\t", restval="")
+            if row["preprint"]
+        }
+
+
 def collect(week_start, fetch=fetch_page):
     start = week_start.isoformat()
     end = (week_start + timedelta(days=6)).isoformat()
@@ -256,7 +278,13 @@ def collect(week_start, fetch=fetch_page):
     else:
         raise ValueError("arXiv pagination did not complete")
 
-    papers = [paper for _, paper in by_id.values() if start <= paper["published"] <= end and paper["topic"]]
+    reviewed = reviewed_topics()
+    papers = []
+    for _, paper in by_id.values():
+        if start <= paper["published"] <= end:
+            paper["topic"] = paper["topic"] or reviewed.get(paper["id"])
+            if paper["topic"]:
+                papers.append(paper)
     papers.sort(key=lambda paper: (paper["published"], paper["id"]), reverse=True)
     return {"week_start": start, "week_end": end, "papers": papers}
 
@@ -270,8 +298,8 @@ def render_week(issue):
     lines = [
         f"# Agentic Rec 周报 · {start}", "",
         "[周报归档](README.md) · [本期 JSON](" + start + ".json)", "",
-        f"首次提交时间为 {start} 至 {end}（UTC，含首尾）。",
-        f"本期 **{len(issue['papers'])} 篇**，包括 arXiv 候选及已核对的正式出版条目。", "",
+        f"首次公开时间为 {start} 至 {end}（UTC，含首尾）。",
+        f"本期 **{len(issue['papers'])} 篇**，包括 arXiv 候选及已核对的会议和期刊条目。", "",
     ]
     for paper in issue["papers"]:
         authors = ", ".join(markdown_text(author) for author in paper["authors"])
@@ -329,12 +357,19 @@ def verify_code_links(issue):
             paper.pop("code", None)
 
 
-def add_publisher_papers(issue):
-    entries = loads((ROOT / "papers" / "publisher-papers.json").read_text(encoding="utf-8"))
+def add_publisher_papers(issue, entries=None):
+    if entries is None:
+        entries = loads((ROOT / "papers" / "publisher-papers.json").read_text(encoding="utf-8"))
     papers = {paper["id"]: paper for paper in issue["papers"]}
     for paper in entries:
+        # A reviewed record uses the work's earliest public date and the same
+        # ID as a subsequent preprint. Do not count the later deposit again.
+        current = papers.get(paper["id"])
+        if current and current["published"] < paper["published"]:
+            continue
+        papers.pop(paper["id"], None)
         if issue["week_start"] <= paper["published"] <= issue["week_end"]:
-            papers[paper["id"]] = paper
+            papers[paper["id"]] = paper.copy()
     issue["papers"] = sorted(papers.values(), key=lambda paper: (paper["published"], paper["id"]), reverse=True)
 
 
@@ -366,7 +401,7 @@ def save_issue(issue, output_dir):
     weeks = sorted(past | {start}, reverse=True)
     archive = [
         "# Agentic Rec 每周论文", "",
-        "按 arXiv 首次提交时间或出版社标注的在线发表日归档。正式出版条目标有出处。",
+        "同一作品按最早核实的公开日期归档，会议和期刊条目标有出处。",
         "", "## 历史周报", "",
     ] + [f"- [{week}]({week}.md) · [JSON]({week}.json)" for week in weeks]
     serialized = dumps(issue, ensure_ascii=False, indent=2) + "\n"

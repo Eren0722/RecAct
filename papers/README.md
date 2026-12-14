@@ -19,7 +19,11 @@ python tools/build_paper_library.py --check
 
 ## 周报与归档
 
-每周一 09:16（北京时间），[GitHub Actions](../.github/workflows/weekly-papers.yml) 从 arXiv 的公开元数据中筛选上一完整周首次提交的论文，并合并[已核对的正式出版条目](publisher-papers.json)。预印本按 UTC 提交日归档，正式论文按出版方标注的在线发表日归档。推荐任务与 Agent 机制都匹配才进入候选。会议信息、窗口外的相关工作和作者代码核验见[论文索引](../docs/research/agentic-rec-papers.md)。
+每周一 09:16（北京时间），[GitHub Actions](../.github/workflows/weekly-papers.yml) 筛选上一完整 UTC 周的 arXiv 记录，合并[已核实的会议和期刊条目](publisher-papers.json)。标题和摘要须同时匹配推荐任务与 Agent 机制。人工核对后已入库的预印本也可按相同 arXiv ID 匹配，避免摘要用词不同造成遗漏。
+
+按作品最早可核实的公开日归档。比较 arXiv v1、OpenReview [首次公开日 odate](https://docs.openreview.net/getting-started/frequently-asked-questions/how-do-i-locate-the-date-a-submission-is-made-public) 和出版方的在线发表日。公开评审记录与正式录用分别核实。后续版本和新增作者代码只更新[长期论文库](library.md)。
+
+如果会议先公开、随后才有预印本，在 `publisher-papers.json` 中沿用无版本号的 arXiv ID，并填入较早的公开日期。仅有 DOI 的作品使用 DOI，只有 NeurIPS 官方海报的作品使用 `neurips:年份:海报号`。补录后用 `--refresh-month` 检查跨周去重。核验记录见[论文索引](../docs/research/agentic-rec-papers.md)。
 
 周报以 Markdown 和 JSON 保存到 `weekly-papers` 分支的 `papers/weekly/`。门户默认显示上一完整周，可切换到四周汇总或更早归档。程序检查最近八周，补齐缺失的周报。Actions 生成 README 更新分支，仓库允许工作流创建 PR 时会自动提交，否则在运行摘要提供创建 PR 的链接。失败的检索不会覆盖线上报告。
 
