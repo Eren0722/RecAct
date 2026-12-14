@@ -1,64 +1,88 @@
 {
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
   "papers": [
     {
-      "id": "10.1038/s41598-026-82871-2",
-      "title": "DealAgent: an agentic AI framework for deal optimization in recommender systems",
-      "published": "2026-12-03",
-      "venue": "Scientific Reports · 在线发表",
-      "url": "https://doi.org/10.1038/s41598-026-82871-2",
+      "id": "2612.17860",
+      "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+      "url": "https://arxiv.org/abs/2612.17860",
       "authors": [
-        "Waqar Ali",
-        "May Altulyan",
-        "Rajesh Kumar",
-        "Belal Abuhaija",
-        "Shahid Yousaf"
+        "Kyungkeon Chung",
+        "Hyejin Lee",
+        "Junyoung Park"
       ],
-      "topic": "planning",
-      "summary": "通过需求解析、动作规划和多属性比较，为用户筛选具体交易方案。"
+      "published": "2026-12-11",
+      "summary": "Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline…",
+      "topic": "tools"
     },
     {
-      "id": "2612.01134",
-      "title": "Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation",
-      "url": "https://arxiv.org/abs/2612.01134",
+      "id": "2612.17565",
+      "title": "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training",
+      "url": "https://arxiv.org/abs/2612.17565",
+      "authors": [
+        "Xulong Tang",
+        "Kaixing Yang",
+        "Difan Jia",
+        "Baoming Zhang",
+        "Yuxiao Wang",
+        "Omeed E. Ashtiani",
+        "Ruiyu Mao",
+        "Chandramallika Basak",
+        "Xiaohu Guo",
+        "Balakrishnan Prabhakaran",
+        "Rawan Alghofaili"
+      ],
+      "published": "2026-12-10",
+      "summary": "Low-intensity exercise has become a common choice for at-home fitness. Despite advances in immersive fitness training, existing systems still lack a unified in-situ training…",
+      "topic": "tools"
+    },
+    {
+      "id": "2612.13269",
+      "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
+      "url": "https://arxiv.org/abs/2612.13269",
+      "authors": [
+        "Chenghao Yang",
+        "Junyi Bian",
+        "Haipang Wu",
+        "Qiang Wang",
+        "Jitao Sang"
+      ],
+      "published": "2026-12-08",
+      "summary": "Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled choices…",
+      "topic": "simulation",
+      "code": "https://github.com/chenghaoYang/evousr"
+    },
+    {
+      "id": "2612.11364",
+      "title": "Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking",
+      "url": "https://arxiv.org/abs/2612.11364",
+      "authors": [
+        "Fabian Lukassen",
+        "Christoph Weisser"
+      ],
+      "published": "2026-12-07",
+      "summary": "Researchers choose publication venues, plan fallback options and track submission deadlines by hand, often before the dates of the next edition are announced. Callboard…",
+      "topic": "tools",
+      "code": "https://github.com/fabian-lu/callboard"
+    },
+    {
+      "id": "2612.11277",
+      "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+      "url": "https://arxiv.org/abs/2612.11277",
       "authors": [
         "Wei Yang",
         "Zihan Lin",
-        "Zhishan Jiang",
         "Yiqun Chen",
-        "Yu Xia",
+        "Xiao Zhang",
         "Rui Zhong",
         "Jiaxin Mao",
         "Cheng Chen",
         "Huan Ren"
       ],
-      "published": "2026-12-01",
-      "summary": "Modern recommender systems leverage heterogeneous recommendation pathways to capture different aspects of user preferences, while large language models (LLMs) offer new opportunities for contextual…",
-      "topic": "memory",
-      "code": "https://github.com/llm-ml/Agent-R"
-    },
-    {
-      "id": "2611.40294",
-      "title": "ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems",
-      "url": "https://arxiv.org/abs/2611.40294",
-      "authors": [
-        "Hongru Hou",
-        "Denghui Geng",
-        "Jinhui Huang",
-        "Zixi Liu",
-        "Zhitao Yin",
-        "Tiehua Mei",
-        "Weiyuan Li",
-        "Ao Xu",
-        "Hengrui Chen",
-        "Ganlin Xu",
-        "Jiaqing Liang",
-        "Deqing Yang"
-      ],
-      "published": "2026-11-30",
-      "summary": "Agentic recommender systems operate as proxies to bridge users with platforms. They receive requests and construct recommendations by actively querying external tools to retrieve…",
-      "topic": "tools"
+      "published": "2026-12-07",
+      "summary": "Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems. However, richer user understanding does not necessarily translate into effective…",
+      "topic": "self-improvement",
+      "code": "https://github.com/llm-ml/AgentCR"
     }
   ]
 }

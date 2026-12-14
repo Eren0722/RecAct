@@ -1,7 +1,154 @@
 {
-  "week_start": "2026-11-09",
-  "week_end": "2026-12-06",
+  "week_start": "2026-11-16",
+  "week_end": "2026-12-13",
   "papers": [
+    {
+      "id": "2612.17860",
+      "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+      "url": "https://arxiv.org/abs/2612.17860",
+      "authors": [
+        "Kyungkeon Chung",
+        "Hyejin Lee",
+        "Junyoung Park"
+      ],
+      "published": "2026-12-11",
+      "summary": "Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline…",
+      "topic": "tools"
+    },
+    {
+      "id": "2612.17565",
+      "title": "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training",
+      "url": "https://arxiv.org/abs/2612.17565",
+      "authors": [
+        "Xulong Tang",
+        "Kaixing Yang",
+        "Difan Jia",
+        "Baoming Zhang",
+        "Yuxiao Wang",
+        "Omeed E. Ashtiani",
+        "Ruiyu Mao",
+        "Chandramallika Basak",
+        "Xiaohu Guo",
+        "Balakrishnan Prabhakaran",
+        "Rawan Alghofaili"
+      ],
+      "published": "2026-12-10",
+      "summary": "Low-intensity exercise has become a common choice for at-home fitness. Despite advances in immersive fitness training, existing systems still lack a unified in-situ training…",
+      "topic": "tools"
+    },
+    {
+      "id": "2612.13269",
+      "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
+      "url": "https://arxiv.org/abs/2612.13269",
+      "authors": [
+        "Chenghao Yang",
+        "Junyi Bian",
+        "Haipang Wu",
+        "Qiang Wang",
+        "Jitao Sang"
+      ],
+      "published": "2026-12-08",
+      "summary": "Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled choices…",
+      "topic": "simulation",
+      "code": "https://github.com/chenghaoYang/evousr"
+    },
+    {
+      "id": "2612.11364",
+      "title": "Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking",
+      "url": "https://arxiv.org/abs/2612.11364",
+      "authors": [
+        "Fabian Lukassen",
+        "Christoph Weisser"
+      ],
+      "published": "2026-12-07",
+      "summary": "Researchers choose publication venues, plan fallback options and track submission deadlines by hand, often before the dates of the next edition are announced. Callboard…",
+      "topic": "tools",
+      "code": "https://github.com/fabian-lu/callboard"
+    },
+    {
+      "id": "2612.11277",
+      "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
+      "url": "https://arxiv.org/abs/2612.11277",
+      "authors": [
+        "Wei Yang",
+        "Zihan Lin",
+        "Yiqun Chen",
+        "Xiao Zhang",
+        "Rui Zhong",
+        "Jiaxin Mao",
+        "Cheng Chen",
+        "Huan Ren"
+      ],
+      "published": "2026-12-07",
+      "summary": "Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems. However, richer user understanding does not necessarily translate into effective…",
+      "topic": "self-improvement",
+      "code": "https://github.com/llm-ml/AgentCR"
+    },
+    {
+      "id": "2612.08441",
+      "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+      "url": "https://arxiv.org/abs/2612.08441",
+      "authors": [
+        "Jiawei Sun",
+        "Ruijie Ye",
+        "Zhennan Pang",
+        "Yihao Song",
+        "Zijun Chen",
+        "Chaoyang Ouyang",
+        "Siru Chen",
+        "Xianting Huang",
+        "Xiyu Wang",
+        "Yuling Xiong",
+        "Jiahe Yu",
+        "Kaihui Wu",
+        "Chao Zhou",
+        "Junwei Pan",
+        "Chengguo Yin",
+        "Haijie Gu",
+        "Irwin King",
+        "Shaohua Liu",
+        "Shudong Huang",
+        "Qingsong Luo",
+        "Shaoxin Liu",
+        "Changyuan Cui",
+        "Hanbin Wang",
+        "Zhigang Jiang",
+        "Xi Chen",
+        "Lingling Li",
+        "Xing Zhou",
+        "Liang Fang",
+        "Yilong Sun",
+        "Liwen Xiao",
+        "Ze'en Xu",
+        "Zhenzhen Chai",
+        "Henghuan Wang",
+        "Shijie Quan",
+        "Bo Fu",
+        "Zhangbin Zhu",
+        "Lei Xiao",
+        "Qin Xie",
+        "Anduin Jiang"
+      ],
+      "published": "2026-12-05",
+      "summary": "As AI systems evolve into tool-using agents, open-ended optimization can proceed through repeated intervention and reliable evaluation. Yet many existing systems remain workflow-centric, with…",
+      "topic": "self-improvement"
+    },
+    {
+      "id": "2612.04820",
+      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+      "url": "https://arxiv.org/abs/2612.04820",
+      "authors": [
+        "Xiaotong Yu",
+        "Joshua Y. Kim",
+        "HaeJin Lee",
+        "Xumou Zhang",
+        "Corinne Caillaud",
+        "Kalina Yacef"
+      ],
+      "published": "2026-12-03",
+      "summary": "Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. Most…",
+      "topic": "planning"
+    },
     {
       "id": "10.1038/s41598-026-82871-2",
       "title": "DealAgent: an agentic AI framework for deal optimization in recommender systems",
@@ -154,17 +301,87 @@
       "topic": "planning"
     },
     {
+      "id": "neurips:2026:139784",
+      "title": "ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?",
+      "published": "2026-11-19",
+      "venue": "NeurIPS 2026 Evaluations and Datasets · OpenReview 首次公开",
+      "url": "https://neurips.cc/virtual/2026/poster/139784",
+      "authors": [
+        "Hongyang Su",
+        "Beibei Kong",
+        "Lei Cheng",
+        "Chengxiang Zhuo",
+        "Zang Li",
+        "Chenyun Yu"
+      ],
+      "topic": "evaluation",
+      "summary": "用多种模拟器骨干重复比较推荐策略，检验更换用户模拟器是否改变 A/B 结论。",
+      "code": "https://github.com/neurips2026-ares-authors/ARES-Bench"
+    },
+    {
+      "id": "2611.25531",
+      "title": "LLM-based Personalized Travel Planner",
+      "url": "https://arxiv.org/abs/2611.25531",
+      "authors": [
+        "Amandi Nimasha",
+        "Oshadha Wijerathne",
+        "Dushan Fernando",
+        "Nisansa de Silva",
+        "Srinath Perera"
+      ],
+      "published": "2026-11-19",
+      "summary": "Effective travel planning requires handling multiple information sources, managing constraints, and tailoring recommendations to user preferences. While LLMs have introduced dynamic, context-aware decision-making, single-agent…",
+      "topic": "tools",
+      "code": "https://github.com/nimashaklaa/TravelPlanner_Research"
+    },
+    {
+      "id": "2612.16576",
+      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "published": "2026-11-18",
+      "venue": "NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开",
+      "url": "https://arxiv.org/abs/2612.16576",
+      "authors": [
+        "Ziqi Chen",
+        "Mohamed Hammad"
+      ],
+      "topic": "self-improvement",
+      "summary": "把推荐模型的瓶颈假设、修改思路和可执行实验分开管理，依据试验结果更新假设。"
+    },
+    {
+      "id": "2612.04785",
+      "title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+      "published": "2026-11-18",
+      "venue": "NeurIPS 2026 · OpenReview 首次公开",
+      "url": "https://arxiv.org/abs/2612.04785",
+      "authors": [
+        "Hyeongjun Yun",
+        "Taesan Kim",
+        "Dongjoon Hong",
+        "Junui Hong",
+        "Jihoon Oh",
+        "Kijung Park",
+        "MinCheol Cho",
+        "Kihyuk Song",
+        "Jaegul Choo",
+        "Chung Park"
+      ],
+      "topic": "simulation",
+      "summary": "多智能体从源域历史合成目标域推荐监督，用于没有重叠用户的跨域推荐。",
+      "code": "https://github.com/cpark88/CURE"
+    },
+    {
       "id": "2611.23910",
       "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+      "published": "2026-11-18",
+      "venue": "NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开",
       "url": "https://arxiv.org/abs/2611.23910",
       "authors": [
         "Matthew Li",
         "Albert Jiongqian Liang",
         "Dilip Raj"
       ],
-      "published": "2026-11-18",
-      "summary": "The typical workflow for improving large-scale ranking and recommendation models is slow and tedious: an engineer forms a hypothesis, implements it as a code…",
-      "topic": "planning"
+      "topic": "self-improvement",
+      "summary": "工程智能体提出并实现排序模型改动，用并行训练与评估结果指导下一轮实验。"
     },
     {
       "id": "2611.22274",
@@ -183,46 +400,20 @@
       "topic": "memory"
     },
     {
-      "id": "2611.19847",
-      "title": "Reflection Is Not Always Worth It: Budgeted Reflection Allocation for Recommendation Agents",
-      "url": "https://arxiv.org/abs/2611.19847",
+      "id": "2611.20378",
+      "title": "Straight to the Product: What Online Retailers Miss When Shoppers Ask AI First",
+      "url": "https://arxiv.org/abs/2611.20378",
       "authors": [
-        "Jinfeng Xu",
-        "Zheyu Chen",
-        "Ziyue Peng",
-        "Jianheng Tang",
-        "Zheng Lin",
-        "Wenhao Yuan",
-        "Jian Chen",
-        "Shujie Li",
-        "Victor Leung"
+        "Michael Iannelli",
+        "Alan Ai"
       ],
-      "published": "2026-11-15",
-      "summary": "This work aims to make recommendation agents more efficient by reducing unnecessary LLM reflection while preserving full-catalog ranking and inference reranking. Since BRAVE changes…",
-      "topic": "planning"
-    },
-    {
-      "id": "2611.15426",
-      "title": "SimRec: Learning to Search, Ask, and Recommend from Simulated Interaction",
-      "url": "https://arxiv.org/abs/2611.15426",
-      "authors": [
-        "Yaxin Zhang",
-        "Xingyu Wu",
-        "Yuchen Yan",
-        "Yuqin Dai",
-        "Hong Zhao",
-        "Lixing Shen",
-        "Zhan Chen",
-        "Jian Shao",
-        "Yongliang Shen"
-      ],
-      "published": "2026-11-11",
-      "summary": "LLM-based recommendation agents can search catalogs, inspect products, ask users, and revise rejected recommendations. However, these behaviors are often governed by hand-designed workflows, while…",
-      "topic": "simulation",
-      "code": "https://github.com/ZJU-REAL/SimRec"
+      "published": "2026-11-16",
+      "summary": "When people ask an AI assistant what to buy, what happens next at the store? We link the same people's assistant conversations to their…",
+      "topic": "evaluation"
     }
   ],
   "weeks": [
+    "2026-12-07",
     "2026-11-30",
     "2026-11-23",
     "2026-11-16",
