@@ -86,12 +86,43 @@ class WeeklyPaperTests(unittest.TestCase):
             with self.subTest(title=title):
                 self.assertEqual(weekly.paper_topic(title, abstract), expected)
 
+    def test_reviewed_work_survives_filter_without_promoting_similar_titles(self):
+        title = "User simulation for recommender systems"
+        abstract = "We study the choices made by simulated users."
+        records = [
+            (paper_id + "v1", "2026-12-03T02:00:00Z", title, abstract)
+            for paper_id in ("2612.00001", "2612.00002")
+        ]
+        with patch.object(weekly, "reviewed_topics", return_value={"2612.00001": "simulation"}):
+            issue = weekly.collect(START, fetch=lambda *_: atom_page(records))
+        self.assertEqual([(p["id"], p["topic"]) for p in issue["papers"]], [("2612.00001", "simulation")])
+
+    def test_earlier_public_version_displaces_later_preprint_across_weeks(self):
+        record = {"id": "2612.00001", "published": "2026-11-25", "venue": "Workshop"}
+        earlier = {"week_start": "2026-11-23", "week_end": "2026-11-29", "papers": []}
+        later = {"week_start": "2026-11-30", "week_end": "2026-12-06", "papers": [
+            {"id": "2612.00001", "published": "2026-12-03"},
+            {"id": "2612.00002", "published": "2026-12-04"},
+        ]}
+        for issue in (earlier, later):
+            weekly.add_publisher_papers(issue, [record])
+            weekly.add_publisher_papers(issue, [record])
+        self.assertEqual(earlier["papers"], [record])
+        self.assertEqual([p["id"] for p in later["papers"]], ["2612.00002"])
+
+    def test_later_venue_date_does_not_replace_first_submission(self):
+        first = {"id": "2612.00001", "published": "2026-12-03"}
+        issue = {"week_start": "2026-11-30", "week_end": "2026-12-06", "papers": [first]}
+        weekly.add_publisher_papers(issue, [dict(first, published="2026-12-04")])
+        self.assertEqual(issue["papers"], [first])
+
     def test_formal_publication_appears_only_in_its_own_week(self):
         current = {"week_start": "2026-11-30", "week_end": "2026-12-06", "papers": []}
         earlier = {"week_start": "2026-11-23", "week_end": "2026-11-29", "papers": []}
-        weekly.add_publisher_papers(current)
-        weekly.add_publisher_papers(current)
-        weekly.add_publisher_papers(earlier)
+        records = [{"id": "10.1038/s41598-026-82871-2", "published": "2026-12-03"}]
+        weekly.add_publisher_papers(current, records)
+        weekly.add_publisher_papers(current, records)
+        weekly.add_publisher_papers(earlier, records)
         self.assertEqual(len(current["papers"]), 1)
         self.assertEqual(current["papers"][0]["id"], "10.1038/s41598-026-82871-2")
         self.assertEqual(earlier["papers"], [])

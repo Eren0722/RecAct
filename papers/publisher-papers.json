@@ -8,5 +8,45 @@
     "authors": ["Waqar Ali", "May Altulyan", "Rajesh Kumar", "Belal Abuhaija", "Shahid Yousaf"],
     "topic": "planning",
     "summary": "通过需求解析、动作规划和多属性比较，为用户筛选具体交易方案。"
+  },
+  {
+    "id": "2612.04785",
+    "title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+    "published": "2026-11-18",
+    "venue": "NeurIPS 2026 · OpenReview 首次公开",
+    "url": "https://arxiv.org/abs/2612.04785",
+    "authors": ["Hyeongjun Yun", "Taesan Kim", "Dongjoon Hong", "Junui Hong", "Jihoon Oh", "Kijung Park", "MinCheol Cho", "Kihyuk Song", "Jaegul Choo", "Chung Park"],
+    "topic": "simulation",
+    "summary": "多智能体从源域历史合成目标域推荐监督，用于没有重叠用户的跨域推荐。"
+  },
+  {
+    "id": "2612.16576",
+    "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+    "published": "2026-11-18",
+    "venue": "NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开",
+    "url": "https://arxiv.org/abs/2612.16576",
+    "authors": ["Ziqi Chen", "Mohamed Hammad"],
+    "topic": "self-improvement",
+    "summary": "把推荐模型的瓶颈假设、修改思路和可执行实验分开管理，依据试验结果更新假设。"
+  },
+  {
+    "id": "2611.23910",
+    "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+    "published": "2026-11-18",
+    "venue": "NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开",
+    "url": "https://arxiv.org/abs/2611.23910",
+    "authors": ["Matthew Li", "Albert Jiongqian Liang", "Dilip Raj"],
+    "topic": "self-improvement",
+    "summary": "工程智能体提出并实现排序模型改动，用并行训练与评估结果指导下一轮实验。"
+  },
+  {
+    "id": "neurips:2026:139784",
+    "title": "ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?",
+    "published": "2026-11-19",
+    "venue": "NeurIPS 2026 Evaluations and Datasets · OpenReview 首次公开",
+    "url": "https://neurips.cc/virtual/2026/poster/139784",
+    "authors": ["Hongyang Su", "Beibei Kong", "Lei Cheng", "Chengxiang Zhuo", "Zang Li", "Chenyun Yu"],
+    "topic": "evaluation",
+    "summary": "用多种模拟器骨干重复比较推荐策略，检验更换用户模拟器是否改变 A/B 结论。"
   }
 ]
