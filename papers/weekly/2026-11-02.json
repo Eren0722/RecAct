@@ -3,35 +3,18 @@
   "week_end": "2026-11-08",
   "papers": [
     {
-      "id": "2611.08718",
-      "title": "Memory-Aware Multi-Agent Architecture with LLM-based Orchestration for Conversational Recommendation",
-      "url": "https://arxiv.org/abs/2611.08718",
-      "authors": [
-        "Emilly Pitman de Castro",
-        "Vanessa Silva",
-        "Gustavo Kanno",
-        "Marcus Santos",
-        "Bruno Ferraz do Amaral",
-        "Marcelo Nogueira",
-        "Lucas Francisco Pellicer",
-        "Lucas Lanaro",
-        "Pedro Augusto Luiz",
-        "João Renato Ribeiro Manesco",
-        "Giovanni Carbinatti",
-        "Isabela de Lima Santos",
-        "Lucas Oliveira Jeronymo",
-        "Jeison Fappi",
-        "Raul Rotilli Aguirre",
-        "Fabio André Frantz",
-        "Renata De Paris",
-        "Fabiana Marucci",
-        "Lohan Silva",
-        "Vinicius Diniz Reolon",
-        "Wandemberg Gibaut"
-      ],
+      "id": "2612.03215",
+      "title": "Visa Agentic Commerce Benchmark",
       "published": "2026-11-05",
-      "summary": "Conversational recommender systems often treat user sessions in isolation, limiting their ability to capture how user intent evolves over time. While large language models…",
-      "topic": "memory"
+      "venue": "Visa · 基准发布",
+      "url": "https://arxiv.org/abs/2612.03215",
+      "authors": [
+        "Rahul Rachuri",
+        "Shimaa Ahmed",
+        "Mohsen Minaei"
+      ],
+      "topic": "evaluation",
+      "summary": "考查购物助手能否主动澄清需求、检索合适的商品，并在没有合格选项时拒绝推荐。"
     },
     {
       "id": "2611.06349",
@@ -61,7 +44,8 @@
       ],
       "published": "2026-11-03",
       "summary": "In LLM-based recommendation, memory acts as a user-level agent in a memory-augmented backbone. Yet users and items remain asymmetric: only the user is given…",
-      "topic": "memory"
+      "topic": "memory",
+      "code": "https://github.com/Jove-Zhen/HARP"
     },
     {
       "id": "2611.04459",
@@ -74,6 +58,23 @@
       "published": "2026-11-03",
       "summary": "While conversational recommendation systems provide a more natural user interface, they face the challenge of progressively discovering a user's needs before they can recommend…",
       "topic": "evaluation"
+    },
+    {
+      "id": "2611.04439",
+      "title": "DualEvolve: Dual-Level Self-Evolution of Mechanism and Orchestration for Recommendation",
+      "url": "https://arxiv.org/abs/2611.04439",
+      "authors": [
+        "Tianqi Gao",
+        "Chenxu Wang",
+        "Wenxuan Yang",
+        "Yueqi Mou",
+        "Biao Tang",
+        "Ming Liu",
+        "Peng Yan"
+      ],
+      "published": "2026-11-03",
+      "summary": "Recommender systems are widely used in e-commerce and content platforms, where improvement requires repeated model design, training optimization, and experimental validation. Large language model…",
+      "topic": "self-improvement"
     },
     {
       "id": "2611.04203",
