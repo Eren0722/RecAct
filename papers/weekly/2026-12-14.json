@@ -1,0 +1,57 @@
+{
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "papers": [
+    {
+      "id": "2612.24603",
+      "title": "EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback",
+      "url": "https://arxiv.org/abs/2612.24603",
+      "authors": [
+        "Junyi Bian",
+        "Chenghao Yang",
+        "Haipang Wu",
+        "Qiang Wang",
+        "Jitao Sang"
+      ],
+      "published": "2026-12-15",
+      "summary": "Adapting large language models (LLMs) to contextual decision tasks such as recommendation faces two bottlenecks: scarce real user feedback (~1,000 labeled instances) and high…",
+      "topic": "self-improvement"
+    },
+    {
+      "id": "2612.22478",
+      "title": "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation",
+      "url": "https://arxiv.org/abs/2612.22478",
+      "authors": [
+        "Yue He",
+        "Huangwei Chen",
+        "Zuyi Long",
+        "Tianyu Lin",
+        "Yumeng Guo",
+        "Feiwei Qin",
+        "Zhu Zhu"
+      ],
+      "published": "2026-12-14",
+      "summary": "Medication recommendation is an important task in clinical decision support, aiming to identify a safe medication set for the target visit. Existing methods have…",
+      "topic": "tools"
+    },
+    {
+      "id": "2612.21573",
+      "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+      "published": "2026-12-14",
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.21573",
+      "authors": [
+        "Zhipeng Yi",
+        "Ruizi Wang",
+        "Chen Xu",
+        "Chuyuan Wang",
+        "Xiaoshuang Chen",
+        "Kaiqiao Zhan",
+        "Yongqi Liu",
+        "Wenjie Wang"
+      ],
+      "topic": "simulation",
+      "summary": "用跨会话的观看习惯模拟短视频用户，比较模拟反馈和真实日志对不同推荐策略的评价。"
+    }
+  ]
+}

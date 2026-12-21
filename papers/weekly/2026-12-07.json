@@ -13,7 +13,25 @@
       ],
       "published": "2026-12-11",
       "summary": "Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline…",
-      "topic": "tools"
+      "topic": "tools",
+      "code": "https://anonymous.4open.science/r/CHARMED-532A/"
+    },
+    {
+      "id": "2612.17625",
+      "title": "Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17625",
+      "authors": [
+        "Brihi Joshi",
+        "Yanchen Liu",
+        "Rik Koncel Kedziorski",
+        "Xiang Ren",
+        "Swabha Swayamdipta"
+      ],
+      "topic": "planning",
+      "summary": "在图书推荐中，访谈模型学习哪些偏好值得追问，以及何时停止提问并给出候选。",
+      "code": "https://github.com/brihijoshi/bluepen"
     },
     {
       "id": "2612.17565",
@@ -35,6 +53,21 @@
       "published": "2026-12-10",
       "summary": "Low-intensity exercise has become a common choice for at-home fitness. Despite advances in immersive fitness training, existing systems still lack a unified in-situ training…",
       "topic": "tools"
+    },
+    {
+      "id": "2612.29581",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "published": "2026-12-08",
+      "venue": "NeurIPS WMHS · 邀请报告摘要",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "authors": [
+        "Keertana Chidambaram",
+        "Myungha Jang",
+        "Adith Swaminathan",
+        "Nathan Kallus"
+      ],
+      "topic": "simulation",
+      "summary": "在流媒体平台实际曝光的片单内，检验从不同情境中提炼的偏好能否预测用户选择。"
     },
     {
       "id": "2612.13269",

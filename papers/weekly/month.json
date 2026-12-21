@@ -1,7 +1,58 @@
 {
-  "week_start": "2026-11-16",
-  "week_end": "2026-12-13",
+  "week_start": "2026-11-23",
+  "week_end": "2026-12-20",
   "papers": [
+    {
+      "id": "2612.24603",
+      "title": "EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback",
+      "url": "https://arxiv.org/abs/2612.24603",
+      "authors": [
+        "Junyi Bian",
+        "Chenghao Yang",
+        "Haipang Wu",
+        "Qiang Wang",
+        "Jitao Sang"
+      ],
+      "published": "2026-12-15",
+      "summary": "Adapting large language models (LLMs) to contextual decision tasks such as recommendation faces two bottlenecks: scarce real user feedback (~1,000 labeled instances) and high…",
+      "topic": "self-improvement"
+    },
+    {
+      "id": "2612.22478",
+      "title": "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation",
+      "url": "https://arxiv.org/abs/2612.22478",
+      "authors": [
+        "Yue He",
+        "Huangwei Chen",
+        "Zuyi Long",
+        "Tianyu Lin",
+        "Yumeng Guo",
+        "Feiwei Qin",
+        "Zhu Zhu"
+      ],
+      "published": "2026-12-14",
+      "summary": "Medication recommendation is an important task in clinical decision support, aiming to identify a safe medication set for the target visit. Existing methods have…",
+      "topic": "tools"
+    },
+    {
+      "id": "2612.21573",
+      "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+      "published": "2026-12-14",
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.21573",
+      "authors": [
+        "Zhipeng Yi",
+        "Ruizi Wang",
+        "Chen Xu",
+        "Chuyuan Wang",
+        "Xiaoshuang Chen",
+        "Kaiqiao Zhan",
+        "Yongqi Liu",
+        "Wenjie Wang"
+      ],
+      "topic": "simulation",
+      "summary": "用跨会话的观看习惯模拟短视频用户，比较模拟反馈和真实日志对不同推荐策略的评价。"
+    },
     {
       "id": "2612.17860",
       "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
@@ -13,7 +64,25 @@
       ],
       "published": "2026-12-11",
       "summary": "Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline…",
-      "topic": "tools"
+      "topic": "tools",
+      "code": "https://anonymous.4open.science/r/CHARMED-532A/"
+    },
+    {
+      "id": "2612.17625",
+      "title": "Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions",
+      "published": "2026-12-10",
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17625",
+      "authors": [
+        "Brihi Joshi",
+        "Yanchen Liu",
+        "Rik Koncel Kedziorski",
+        "Xiang Ren",
+        "Swabha Swayamdipta"
+      ],
+      "topic": "planning",
+      "summary": "在图书推荐中，访谈模型学习哪些偏好值得追问，以及何时停止提问并给出候选。",
+      "code": "https://github.com/brihijoshi/bluepen"
     },
     {
       "id": "2612.17565",
@@ -35,6 +104,21 @@
       "published": "2026-12-10",
       "summary": "Low-intensity exercise has become a common choice for at-home fitness. Despite advances in immersive fitness training, existing systems still lack a unified in-situ training…",
       "topic": "tools"
+    },
+    {
+      "id": "2612.29581",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "published": "2026-12-08",
+      "venue": "NeurIPS WMHS · 邀请报告摘要",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "authors": [
+        "Keertana Chidambaram",
+        "Myungha Jang",
+        "Adith Swaminathan",
+        "Nathan Kallus"
+      ],
+      "topic": "simulation",
+      "summary": "在流媒体平台实际曝光的片单内，检验从不同情境中提炼的偏好能否预测用户选择。"
     },
     {
       "id": "2612.13269",
@@ -83,6 +167,18 @@
       "summary": "Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems. However, richer user understanding does not necessarily translate into effective…",
       "topic": "self-improvement",
       "code": "https://github.com/llm-ml/AgentCR"
+    },
+    {
+      "id": "2612.09228",
+      "title": "Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia",
+      "published": "2026-12-05",
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09228",
+      "authors": [
+        "Dmitrij Żatuchin"
+      ],
+      "topic": "tools",
+      "summary": "比较开放和关闭搜索工具时的汽车品牌推荐，追踪查询、来源和品牌选择。"
     },
     {
       "id": "2612.08441",
@@ -269,150 +365,20 @@
       "code": "https://github.com/XiaoLuoLYG/Agentic-Waterfall"
     },
     {
-      "id": "2611.29613",
-      "title": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents",
-      "url": "https://arxiv.org/abs/2611.29613",
+      "id": "10.1007/s44443-026-01537-1",
+      "title": "Dynamic desire guidance model for personalized tourism marketing: design of intelligent agent system based on multi-agent reinforcement learning",
+      "published": "2026-11-23",
+      "venue": "Journal of King Saud University Computer and Information Sciences · 在线发表",
+      "url": "https://doi.org/10.1007/s44443-026-01537-1",
       "authors": [
-        "Junpeng Hou",
-        "Jiaxing Qu",
-        "Derek Cheng",
-        "Jaewon Yang",
-        "Abhinav Naikawadi",
-        "Karthik Subbian"
+        "Yan Sun"
       ],
-      "published": "2026-11-22",
-      "summary": "Web-scale recommender models evolve primarily through retraining or fine-tuning. We propose \\emph{weight coding}, a methodology for model evolution through direct, executable weight edits. A…",
-      "topic": "self-improvement"
-    },
-    {
-      "id": "2611.28604",
-      "title": "MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation",
-      "url": "https://arxiv.org/abs/2611.28604",
-      "authors": [
-        "Zunlong Liu",
-        "Weijie Feng",
-        "Jingzhi Li",
-        "Lei Zhu",
-        "Zhiyong Cheng",
-        "Meng Wang"
-      ],
-      "published": "2026-11-21",
-      "summary": "Large Language Models (LLMs) are transforming recommender systems from conventional preference matching toward reasoning-driven and explainable decision-making. Multi-agent collaboration further advances this paradigm by…",
-      "topic": "planning"
-    },
-    {
-      "id": "neurips:2026:139784",
-      "title": "ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?",
-      "published": "2026-11-19",
-      "venue": "NeurIPS 2026 Evaluations and Datasets · OpenReview 首次公开",
-      "url": "https://neurips.cc/virtual/2026/poster/139784",
-      "authors": [
-        "Hongyang Su",
-        "Beibei Kong",
-        "Lei Cheng",
-        "Chengxiang Zhuo",
-        "Zang Li",
-        "Chenyun Yu"
-      ],
-      "topic": "evaluation",
-      "summary": "用多种模拟器骨干重复比较推荐策略，检验更换用户模拟器是否改变 A/B 结论。",
-      "code": "https://github.com/neurips2026-ares-authors/ARES-Bench"
-    },
-    {
-      "id": "2611.25531",
-      "title": "LLM-based Personalized Travel Planner",
-      "url": "https://arxiv.org/abs/2611.25531",
-      "authors": [
-        "Amandi Nimasha",
-        "Oshadha Wijerathne",
-        "Dushan Fernando",
-        "Nisansa de Silva",
-        "Srinath Perera"
-      ],
-      "published": "2026-11-19",
-      "summary": "Effective travel planning requires handling multiple information sources, managing constraints, and tailoring recommendations to user preferences. While LLMs have introduced dynamic, context-aware decision-making, single-agent…",
-      "topic": "tools",
-      "code": "https://github.com/nimashaklaa/TravelPlanner_Research"
-    },
-    {
-      "id": "2612.16576",
-      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
-      "published": "2026-11-18",
-      "venue": "NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开",
-      "url": "https://arxiv.org/abs/2612.16576",
-      "authors": [
-        "Ziqi Chen",
-        "Mohamed Hammad"
-      ],
-      "topic": "self-improvement",
-      "summary": "把推荐模型的瓶颈假设、修改思路和可执行实验分开管理，依据试验结果更新假设。"
-    },
-    {
-      "id": "2612.04785",
-      "title": "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
-      "published": "2026-11-18",
-      "venue": "NeurIPS 2026 · OpenReview 首次公开",
-      "url": "https://arxiv.org/abs/2612.04785",
-      "authors": [
-        "Hyeongjun Yun",
-        "Taesan Kim",
-        "Dongjoon Hong",
-        "Junui Hong",
-        "Jihoon Oh",
-        "Kijung Park",
-        "MinCheol Cho",
-        "Kihyuk Song",
-        "Jaegul Choo",
-        "Chung Park"
-      ],
-      "topic": "simulation",
-      "summary": "多智能体从源域历史合成目标域推荐监督，用于没有重叠用户的跨域推荐。",
-      "code": "https://github.com/cpark88/CURE"
-    },
-    {
-      "id": "2611.23910",
-      "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
-      "published": "2026-11-18",
-      "venue": "NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开",
-      "url": "https://arxiv.org/abs/2611.23910",
-      "authors": [
-        "Matthew Li",
-        "Albert Jiongqian Liang",
-        "Dilip Raj"
-      ],
-      "topic": "self-improvement",
-      "summary": "工程智能体提出并实现排序模型改动，用并行训练与评估结果指导下一轮实验。"
-    },
-    {
-      "id": "2611.22274",
-      "title": "GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation",
-      "url": "https://arxiv.org/abs/2611.22274",
-      "authors": [
-        "Shiyi Yang",
-        "Xinshu Li",
-        "Chen Wang",
-        "Xiwei Xu",
-        "Liming Zhu",
-        "Lina Yao"
-      ],
-      "published": "2026-11-17",
-      "summary": "In traditional recommender systems (RSs), textual information typically serves as auxiliary signals for representation learning. In contrast, in LLM-based RSs, textual information becomes the…",
-      "topic": "memory"
-    },
-    {
-      "id": "2611.20378",
-      "title": "Straight to the Product: What Online Retailers Miss When Shoppers Ask AI First",
-      "url": "https://arxiv.org/abs/2611.20378",
-      "authors": [
-        "Michael Iannelli",
-        "Alan Ai"
-      ],
-      "published": "2026-11-16",
-      "summary": "When people ask an AI assistant what to buy, what happens next at the store? We link the same people's assistant conversations to their…",
-      "topic": "evaluation"
+      "topic": "planning",
+      "summary": "四个智能体分别学习旅行者的不同诉求，通过协商决定推荐内容。"
     }
   ],
   "weeks": [
+    "2026-12-14",
     "2026-12-07",
     "2026-11-30",
     "2026-11-23",

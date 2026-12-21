@@ -3,6 +3,18 @@
   "week_end": "2026-12-06",
   "papers": [
     {
+      "id": "2612.09228",
+      "title": "Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia",
+      "published": "2026-12-05",
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.09228",
+      "authors": [
+        "Dmitrij Żatuchin"
+      ],
+      "topic": "tools",
+      "summary": "比较开放和关闭搜索工具时的汽车品牌推荐，追踪查询、来源和品牌选择。"
+    },
+    {
       "id": "2612.08441",
       "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
       "url": "https://arxiv.org/abs/2612.08441",

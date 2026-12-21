@@ -1,88 +1,57 @@
 {
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
   "papers": [
     {
-      "id": "2612.17860",
-      "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
-      "url": "https://arxiv.org/abs/2612.17860",
+      "id": "2612.24603",
+      "title": "EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback",
+      "url": "https://arxiv.org/abs/2612.24603",
       "authors": [
-        "Kyungkeon Chung",
-        "Hyejin Lee",
-        "Junyoung Park"
-      ],
-      "published": "2026-12-11",
-      "summary": "Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline…",
-      "topic": "tools"
-    },
-    {
-      "id": "2612.17565",
-      "title": "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training",
-      "url": "https://arxiv.org/abs/2612.17565",
-      "authors": [
-        "Xulong Tang",
-        "Kaixing Yang",
-        "Difan Jia",
-        "Baoming Zhang",
-        "Yuxiao Wang",
-        "Omeed E. Ashtiani",
-        "Ruiyu Mao",
-        "Chandramallika Basak",
-        "Xiaohu Guo",
-        "Balakrishnan Prabhakaran",
-        "Rawan Alghofaili"
-      ],
-      "published": "2026-12-10",
-      "summary": "Low-intensity exercise has become a common choice for at-home fitness. Despite advances in immersive fitness training, existing systems still lack a unified in-situ training…",
-      "topic": "tools"
-    },
-    {
-      "id": "2612.13269",
-      "title": "EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems",
-      "url": "https://arxiv.org/abs/2612.13269",
-      "authors": [
-        "Chenghao Yang",
         "Junyi Bian",
+        "Chenghao Yang",
         "Haipang Wu",
         "Qiang Wang",
         "Jitao Sang"
       ],
-      "published": "2026-12-08",
-      "summary": "Simulated users let Web platforms test recommendation changes before real users see them, but only if their choices match real choices. Because labeled choices…",
+      "published": "2026-12-15",
+      "summary": "Adapting large language models (LLMs) to contextual decision tasks such as recommendation faces two bottlenecks: scarce real user feedback (~1,000 labeled instances) and high…",
+      "topic": "self-improvement"
+    },
+    {
+      "id": "2612.22478",
+      "title": "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation",
+      "url": "https://arxiv.org/abs/2612.22478",
+      "authors": [
+        "Yue He",
+        "Huangwei Chen",
+        "Zuyi Long",
+        "Tianyu Lin",
+        "Yumeng Guo",
+        "Feiwei Qin",
+        "Zhu Zhu"
+      ],
+      "published": "2026-12-14",
+      "summary": "Medication recommendation is an important task in clinical decision support, aiming to identify a safe medication set for the target visit. Existing methods have…",
+      "topic": "tools"
+    },
+    {
+      "id": "2612.21573",
+      "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+      "published": "2026-12-14",
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.21573",
+      "authors": [
+        "Zhipeng Yi",
+        "Ruizi Wang",
+        "Chen Xu",
+        "Chuyuan Wang",
+        "Xiaoshuang Chen",
+        "Kaiqiao Zhan",
+        "Yongqi Liu",
+        "Wenjie Wang"
+      ],
       "topic": "simulation",
-      "code": "https://github.com/chenghaoYang/evousr"
-    },
-    {
-      "id": "2612.11364",
-      "title": "Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking",
-      "url": "https://arxiv.org/abs/2612.11364",
-      "authors": [
-        "Fabian Lukassen",
-        "Christoph Weisser"
-      ],
-      "published": "2026-12-07",
-      "summary": "Researchers choose publication venues, plan fallback options and track submission deadlines by hand, often before the dates of the next edition are announced. Callboard…",
-      "topic": "tools",
-      "code": "https://github.com/fabian-lu/callboard"
-    },
-    {
-      "id": "2612.11277",
-      "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
-      "url": "https://arxiv.org/abs/2612.11277",
-      "authors": [
-        "Wei Yang",
-        "Zihan Lin",
-        "Yiqun Chen",
-        "Xiao Zhang",
-        "Rui Zhong",
-        "Jiaxin Mao",
-        "Cheng Chen",
-        "Huan Ren"
-      ],
-      "published": "2026-12-07",
-      "summary": "Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems. However, richer user understanding does not necessarily translate into effective…",
-      "topic": "self-improvement",
-      "code": "https://github.com/llm-ml/AgentCR"
+      "summary": "用跨会话的观看习惯模拟短视频用户，比较模拟反馈和真实日志对不同推荐策略的评价。"
     }
   ]
 }
