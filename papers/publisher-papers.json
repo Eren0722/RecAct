@@ -1,5 +1,45 @@
 [
   {
+    "id": "2612.21573",
+    "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+    "published": "2026-12-14",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2612.21573",
+    "authors": ["Zhipeng Yi", "Ruizi Wang", "Chen Xu", "Chuyuan Wang", "Xiaoshuang Chen", "Kaiqiao Zhan", "Yongqi Liu", "Wenjie Wang"],
+    "topic": "simulation",
+    "summary": "用跨会话的观看习惯模拟短视频用户，比较模拟反馈和真实日志对不同推荐策略的评价。"
+  },
+  {
+    "id": "2612.17625",
+    "title": "Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions",
+    "published": "2026-12-10",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2612.17625",
+    "authors": ["Brihi Joshi", "Yanchen Liu", "Rik Koncel Kedziorski", "Xiang Ren", "Swabha Swayamdipta"],
+    "topic": "planning",
+    "summary": "在图书推荐中，访谈模型学习哪些偏好值得追问，以及何时停止提问并给出候选。"
+  },
+  {
+    "id": "2612.29581",
+    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "published": "2026-12-08",
+    "venue": "NeurIPS WMHS · 邀请报告摘要",
+    "url": "https://arxiv.org/abs/2612.29581",
+    "authors": ["Keertana Chidambaram", "Myungha Jang", "Adith Swaminathan", "Nathan Kallus"],
+    "topic": "simulation",
+    "summary": "在流媒体平台实际曝光的片单内，检验从不同情境中提炼的偏好能否预测用户选择。"
+  },
+  {
+    "id": "2612.09228",
+    "title": "Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia",
+    "published": "2026-12-05",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2612.09228",
+    "authors": ["Dmitrij Żatuchin"],
+    "topic": "tools",
+    "summary": "比较开放和关闭搜索工具时的汽车品牌推荐，追踪查询、来源和品牌选择。"
+  },
+  {
     "id": "10.1038/s41598-026-82871-2",
     "title": "DealAgent: an agentic AI framework for deal optimization in recommender systems",
     "published": "2026-12-03",
@@ -8,6 +48,26 @@
     "authors": ["Waqar Ali", "May Altulyan", "Rajesh Kumar", "Belal Abuhaija", "Shahid Yousaf"],
     "topic": "planning",
     "summary": "通过需求解析、动作规划和多属性比较，为用户筛选具体交易方案。"
+  },
+  {
+    "id": "10.1007/s44443-026-01537-1",
+    "title": "Dynamic desire guidance model for personalized tourism marketing: design of intelligent agent system based on multi-agent reinforcement learning",
+    "published": "2026-11-23",
+    "venue": "Journal of King Saud University Computer and Information Sciences · 在线发表",
+    "url": "https://doi.org/10.1007/s44443-026-01537-1",
+    "authors": ["Yan Sun"],
+    "topic": "planning",
+    "summary": "四个智能体分别学习旅行者的不同诉求，通过协商决定推荐内容。"
+  },
+  {
+    "id": "neurips:2026:139784",
+    "title": "ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?",
+    "published": "2026-11-19",
+    "venue": "NeurIPS 2026 Evaluations and Datasets · OpenReview 首次公开",
+    "url": "https://neurips.cc/virtual/2026/poster/139784",
+    "authors": ["Hongyang Su", "Beibei Kong", "Lei Cheng", "Chengxiang Zhuo", "Zang Li", "Chenyun Yu"],
+    "topic": "evaluation",
+    "summary": "用多种模拟器骨干重复比较推荐策略，检验更换用户模拟器是否改变 A/B 结论。"
   },
   {
     "id": "2612.04785",
@@ -40,13 +100,23 @@
     "summary": "工程智能体提出并实现排序模型改动，用并行训练与评估结果指导下一轮实验。"
   },
   {
-    "id": "neurips:2026:139784",
-    "title": "ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?",
-    "published": "2026-11-19",
-    "venue": "NeurIPS 2026 Evaluations and Datasets · OpenReview 首次公开",
-    "url": "https://neurips.cc/virtual/2026/poster/139784",
-    "authors": ["Hongyang Su", "Beibei Kong", "Lei Cheng", "Chengxiang Zhuo", "Zang Li", "Chenyun Yu"],
+    "id": "2612.03215",
+    "title": "Visa Agentic Commerce Benchmark",
+    "published": "2026-11-05",
+    "venue": "Visa · 基准发布",
+    "url": "https://arxiv.org/abs/2612.03215",
+    "authors": ["Rahul Rachuri", "Shimaa Ahmed", "Mohsen Minaei"],
     "topic": "evaluation",
-    "summary": "用多种模拟器骨干重复比较推荐策略，检验更换用户模拟器是否改变 A/B 结论。"
+    "summary": "考查购物助手能否主动澄清需求、检索合适的商品，并在没有合格选项时拒绝推荐。"
+  },
+  {
+    "id": "2611.08718",
+    "title": "Memory-Aware Multi-Agent Architecture with LLM-based Orchestration for Conversational Recommendation",
+    "published": "2026-10-02",
+    "venue": "BRACIS 2026 · 在线发表",
+    "url": "https://arxiv.org/abs/2611.08718",
+    "authors": ["Emilly Pitman de Castro", "Vanessa Silva", "Gustavo Kanno", "Marcus Santos", "Bruno Ferraz do Amaral", "Marcelo Nogueira", "Lucas Francisco Pellicer", "Lucas Lanaro", "Pedro Augusto Luiz", "João Renato Ribeiro Manesco", "Giovanni Carbinatti", "Isabela de Lima Santos", "Lucas Oliveira Jeronymo", "Jeison Fappi", "Raul Rotilli Aguirre", "Fabio André Frantz", "Renata De Paris", "Fabiana Marucci", "Lohan Silva", "Vinicius Diniz Reolon", "Wandemberg Gibaut"],
+    "topic": "memory",
+    "summary": "多智能体从跨会话记忆中找出用户偏好，协调后续的查询和对话。"
   }
 ]

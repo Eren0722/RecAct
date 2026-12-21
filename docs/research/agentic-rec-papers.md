@@ -2,7 +2,7 @@
 
 [文档首页](../README.md) · [长期论文库](../../papers/library.md) · [每周论文简报](../../papers/README.md)
 
-更新于 2026 年 12 月 14 日。面向组会和课题入门，收录公开论文、作者仓库和评测资源。首发取最早核实的公开日期，正式版本单独标注。
+更新于 2026 年 12 月 21 日。面向组会和课题入门，收录公开论文、作者仓库和评测资源。首发取最早核实的公开日期，正式版本单独标注。
 
 - [先读综述](#先读综述)
 - [综述之后的论文](#综述之后的论文)
@@ -29,17 +29,23 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 
 ## 综述之后的论文
 
-以综述 v1 首次公开日 **2026-07-05** 为界，完整周检索截至 **2026-12-13 UTC**。对照 arXiv、OpenReview、会议日程、ACL Anthology、出版方和论文参考文献。表中按首发日期选列代表作，完整条目见[长期论文库](../../papers/library.md)。
+以综述 v1 首次公开日 **2026-07-05** 为界，完整周检索截至 **2026-12-20 UTC**。对照 arXiv、OpenReview、会议日程、ACL Anthology、出版方和论文参考文献。表中按首发日期选列代表作，完整条目见[长期论文库](../../papers/library.md)。
 
 作者代码列中的“未核实”表示本轮没有确认到对应的公开作者实现。专题中的 [Agentic GR](agentic-gr-reading.md#agentic-gr) 按推理时的工具调用或推荐路径决策单独筛选。
 
 | 首发 | 工作 | 方向 | 读什么 | 作者代码或基准 |
 |---|---|---|---|---|
-| 2026-12-11 | [CHARMED](https://arxiv.org/abs/2612.17860) | 工具 · 证据检索 | 分开看规划器找回了哪些用药候选、压缩时丢掉了什么，以及选择器最终采用了哪些证据。 | 未核实 |
+| 2026-12-15 | [EvoDRL](https://arxiv.org/abs/2612.24603) | RSI · 决策策略 | 只看推荐实验。用稀疏反馈迭代策略，再把多个策略的判断蒸馏给小模型。 | 未核实 |
+| 2026-12-14 | [RxMAS](https://arxiv.org/abs/2612.22478) | 多 Agent · 证据检索 | 分开处理续用和新增用药候选，再结合处方记录与医学知识审查整组建议。 | 未核实 |
+| 2026-12-14 | [HabitSim](https://arxiv.org/abs/2612.21573) | 模拟 · 跨会话习惯 | 在短视频推荐中模拟观看和离开行为，检验模拟用户与真实日志对不同策略的评价是否一致。 | 未核实 |
+| 2026-12-11 | [CHARMED](https://arxiv.org/abs/2612.17860) | 工具 · 证据检索 | 分开看规划器找回了哪些用药候选、压缩时丢掉了什么，以及选择器最终采用了哪些证据。 | [论文所附匿名代码](https://anonymous.4open.science/r/CHARMED-532A/) |
+| 2026-12-10 | [BluePen](https://arxiv.org/abs/2612.17625) · [项目](https://brihijoshi.github.io/bluepen/) | 交互 · 偏好澄清 | 只看图书推荐任务。访谈模型学习哪些偏好值得追问，以及何时停止提问。 | [作者代码](https://github.com/brihijoshi/bluepen) |
 | 2026-12-10 | [R³Coach](https://arxiv.org/abs/2612.17565) | 多模态 · 动作推荐 | 推荐 Agent 结合练习意图和当前姿态检索可预览动作。动作纠正由另一角色负责。 | 仓库仅预告 |
+| 2026-12-08 | [Consilient persona induction](https://arxiv.org/abs/2612.29581) · [WMHS 邀请报告摘要](https://github.com/wmhs-neurips/WMHS/commit/7a3c1e811577eab046915b146e2e3d51e7322184) | 模拟 · 选择预测 | 用不同情境下的行为归纳偏好，在实际曝光的片单中预测选择。12 月 17 日的预印本与报告摘要合并计一次。 | 未核实 |
 | 2026-12-08 | [EvoUSR](https://arxiv.org/abs/2612.13269) | 模拟 · 用户决策 | 用少量真实选择修订教师的判断规则，再让教师为小型用户模拟器生成训练信号。 | [作者代码](https://github.com/chenghaoYang/evousr) |
 | 2026-12-07 | [Callboard](https://arxiv.org/abs/2612.11364) | 工具 · 投稿场所推荐 | 查询相似论文的发表去向，依据检索结果推荐期刊或会议。只看推荐环节。 | [作者代码](https://github.com/fabian-lu/callboard) |
 | 2026-12-07 | [AgentCR](https://arxiv.org/abs/2612.11277) | 记忆 · 多 Agent 优化 | 同一段推荐经历可以提炼为可复用的偏好，也可以用来训练排序策略。比较两条路径的作用。 | [作者代码](https://github.com/llm-ml/AgentCR) |
+| 2026-12-05 | [Search, Sources and Facts](https://arxiv.org/abs/2612.09228) | 工具 · 外部检索 | 比较开放和关闭搜索工具时的汽车品牌推荐，追踪实际查询、引用来源与选择变化。 | [仅数据](https://doi.org/10.5281/zenodo.24817524) |
 | 2026-12-05 | [NOVA](https://arxiv.org/abs/2612.08441) | RSI · 推荐模型优化 | 限推荐实验。看多个研究 Agent 怎样共享实验记录，分别探索模型改动。 | 未核实 |
 | 2026-12-03 | [MARPA](https://arxiv.org/abs/2612.04820) | 多 Agent · 个性化推荐 | 结合可穿戴设备的时序数据和生活约束，判断哪些时段适合推荐活动。 | 未核实 |
 | 2026-12-03 | [DealAgent](https://doi.org/10.1038/s41598-026-82871-2) · Scientific Reports | Agent 主导 · 交易决策 | 把推荐转成带价格、配送和商品约束的动作规划，并保留人工确认环节。 | 未核实 |
@@ -48,6 +54,7 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 2026-11-26 | [WeightRec](https://arxiv.org/abs/2611.36398) | Agent 辅助 · RSI | Agent 诊断推荐器、提出权重编辑，再用后续交互验证是否采用。 | 未核实 |
 | 2026-11-26 | [OEAR](https://arxiv.org/abs/2611.36008) | 优化 · 在线学习 | 从运行轨迹提炼经验，再将经验蒸馏给推荐 Agent 和用户模拟器。 | 未核实 |
 | 2026-11-25 | [Agentic Waterfall](https://arxiv.org/abs/2611.34407) | 需求与状态 | 浏览行为和显式意图写入持续状态，再驱动后续信息发现与排序。 | [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall) |
+| 2026-11-23 | [PoSE-MARL](https://doi.org/10.1007/s44443-026-01537-1) · 期刊在线发表 | 多 Agent · 协调 | 采用多智能体强化学习，考察不同旅行诉求的协商如何改变个性化旅游推荐。 | 未核实 |
 | 2026-11-22 | [Weight Coding](https://arxiv.org/abs/2611.29613) | RSI · 权重编辑 | Agent 提出局部权重修改，用缓存的前向评估决定哪些改动值得组合。 | 未核实 |
 | 2026-11-19 | [ARES](https://neurips.cc/virtual/2026/poster/139784) · [公开记录](https://openreview.net/forum?id=4zC2OLTIPd) | 模拟 · 评测 | 换一个用户模拟器，两种推荐策略的优劣结论还成立吗？ | [作者代码](https://github.com/neurips2026-ares-authors/ARES-Bench) |
 | 2026-11-19 | [个性化行程规划](https://arxiv.org/abs/2611.25531) | 工具 · 协同规划 | 日程检查和实时查询如何约束行程推荐，方案评分如何触发修订。 | [作者代码](https://github.com/nimashaklaa/TravelPlanner_Research) |
@@ -57,19 +64,20 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 | 2026-11-17 | [GuardAgent](https://arxiv.org/abs/2611.22274) | 可靠性 · 防护 | 用可更新的检测规则评估推荐系统对操纵性宣传文本的鲁棒性。 | 未核实 |
 | 2026-11-16 | [Straight to the Product](https://arxiv.org/abs/2611.20378) | 评测 · 推荐后行为 | 把助手推荐的商品和后续到店访问对应起来，检查只统计直接点击会漏掉的行为。 | 未核实 |
 | 2026-11-11 | [SimRec](https://arxiv.org/abs/2611.15426) | 模拟 · 交互 | 比较模拟反馈如何帮助推荐 Agent 决定搜索、追问或直接推荐。 | [入口](https://github.com/ZJU-REAL/SimRec) |
-| 2026-11-05 | [Memory-Aware Multi-Agent Architecture](https://arxiv.org/abs/2611.08718) | 记忆 · 多会话 | 把跨会话记忆接到查询与对话编排，关注持久信息如何影响推荐。 | 未核实 |
+| 2026-11-05 | [Visa Agentic Commerce Benchmark](https://arxiv.org/abs/2612.03215) · [基准发布](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22936.html) | 评测 · 购物助手 | 看购物助手如何澄清需求和筛选商品。按基准公开日归档，12 月 2 日的预印本不重复计入。 | 未核实 |
 | 2026-11-03 | [τ-Rec-Books](https://arxiv.org/abs/2611.04459) | 评测 · 需求澄清 | 以规则模拟用户控制需求披露，用图书目录元数据自动判分。 | [入口](https://github.com/nbharaths/tau-rec/tree/main/data/tracks/books-wikidata-v2) |
 | 2026-11-03 | [Toward User-Centered Agentic Recommendation](https://arxiv.org/abs/2611.04203) | 理论 · 平台竞争 | 建模用户 Agent 消费后验证商品事实及平台竞争的影响。 | 未核实 |
 | 2026-11-03 | [HARP](https://arxiv.org/abs/2611.05319) · [NeurIPS](https://neurips.cc/virtual/2026/poster/150693) | 画像 · 检索 | 在冻结模型下，用用户和商品双画像做检索，并检查单轮反思更新的作用。 | [作者代码](https://github.com/Jove-Zhen/HARP) |
 | 2026-11-01 | [EvoRec](https://arxiv.org/abs/2611.01977) | 规划 · 反思 | 分析需求识别、预算分配和执行记录如何进入动态反思树。 | 未核实 |
-| 2026-10-22 | [UserArena](https://arxiv.org/abs/2610.30932) | 评测 · 长程模拟 | 检查会话轨迹级评价及模拟结果与线上 A/B 的一致性。 | 未核实 |
+| 2026-10-22 | [UserArena](https://arxiv.org/abs/2610.30932) | 评测 · 长程模拟 | 检查会话轨迹级评价及模拟结果与线上 A/B 的一致性。 | [作者代码](https://github.com/RecGPT-Team/UserArena) |
 | 2026-10-21 | [FAIRGate](https://arxiv.org/abs/2610.30359) | 规划 · 公平 | 按当前候选与曝光约束，从预定义策略库选择重排策略。 | 未核实 |
 | 2026-10-19 | [Decision4Rec](https://arxiv.org/abs/2610.26035) | 多 Agent · 决策 | 将知识图谱事实、候选 Agent 和概率型决策模型接到统一决策流程。 | [入口](https://github.com/marcopoli/decision4rec) |
 | 2026-10-19 | [CATH](https://arxiv.org/abs/2610.25801) | 工具 · 缺失模态 | 根据可用的文本与图像证据，为下一地点推荐选择互补角色。 | 未核实 |
 | 2026-10-19 | [AGR](https://arxiv.org/abs/2610.26831) | 工具 · 生成式检索 | 观察异质特征在什么时点被调用，以及怎样进入生成式检索。 | 未核实 |
 | 2026-10-06 | [MediateRec / PAMO](https://arxiv.org/abs/2610.07588) | 记忆 · 跨平台 | 用授权的跨平台历史改写平台排序，配对统计找回与误覆盖。 | 未核实 |
+| 2026-10-02 | [Memory-Aware Multi-Agent Architecture](https://arxiv.org/abs/2611.08718) · [BRACIS 2026](https://doi.org/10.1007/978-3-032-39892-5_25) | 记忆 · 多会话 | 把跨会话记忆接到查询与对话编排，关注持久信息如何影响推荐。 | 未核实 |
 | 2026-10-01 | [AgentWebRec](https://arxiv.org/abs/2610.01705) | 工具 · 多来源寻证 | 在查询预算下，融合分散于多个用户侧 Agent 的证据。 | 未核实 |
-| 2026-09-30 | [RealWorldShop](https://arxiv.org/abs/2609.38974) | 评测 · 购物对话 | 用商品目录和用户模拟评价多目标、会变化约束的购物过程。 | 未核实 |
+| 2026-09-30 | [RealWorldShop](https://arxiv.org/abs/2609.38974) · [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.740/) | 评测 · 购物对话 | 用商品目录和用户模拟评价多目标、会变化约束的购物过程。 | 未核实 |
 | 2026-09-29 | [ReMem](https://arxiv.org/abs/2609.37311) | 记忆 · 多模态 | 用 OCR 从商品截图提取事实，再结合动态记忆处理长上下文。 | 未核实 |
 | 2026-09-26 | [PsyBer-Agent](https://arxiv.org/abs/2610.13989) | 模拟 · 用户状态 | 将疲劳、情绪和偏好变化纳入长程模拟，并用真实日志进行校准。 | [论文所附匿名代码](https://anonymous.4open.science/r/CC66F/) |
 | 2026-09-25 | [RecToolBench](https://arxiv.org/abs/2609.30717) | 评测 · 工具编排 | 在模糊请求下分别考察单次、并行、串行和混合工具调用。 | [入口](https://github.com/ShawnChenn/RecToolBench) |
@@ -84,6 +92,8 @@ Memory 和 Tool-Using 是综述作者在 [§4.2 单 Agent 推荐器](https://arx
 - **SAGER** 按用户更新推荐策略技能，可与 CRAFTS 的跨用户技能迁移对读。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.872/) · [CRAFTS 相关工作](https://arxiv.org/html/2611.39730v1#S2)
 - **RecToolBench** 检查意图模糊时的工具编排。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.1132/) · [作者代码](https://github.com/ShawnChenn/RecToolBench)
 
+- [RSO](https://arxiv.org/abs/2509.26093) 首发于 2025-09-30，[ACM TOIS](https://doi.org/10.1145/3874557) 于 2026-12-15 在线发表。它研究对话推荐中如何选择交互策略，只记版本更新。
+- [Collab-REC](https://doi.org/10.1145/3837862) 首发于 2025-08-20，ACM TORS 于 2026-08-03 在线发表。[作者代码](https://github.com/ashmibanerjee/collab-rec)
 - **AgenticRec** 的预印本首发于 2026-03，正式版本发表于综述之后。关注工具轨迹训练和细粒度偏好区分。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.234/) · [首版预印本](https://arxiv.org/abs/2603.21613)
 - **AgenticTagger** 的预印本首发于 2026-02，正式版本发表于综述之后。关注商品标签词表如何由多 Agent 提议、标注和验证。 [Findings of EMNLP 2026](https://aclanthology.org/2026.findings-emnlp.2069/) · [首版预印本](https://arxiv.org/abs/2602.05945)
 - **τ-Rec** 的预印本首发于 2026-06，正式版本发表于综述之后。其后续 Books track 的首次公开日期列在上表。 [RecSys 2026](https://doi.org/10.1145/3773078.3831847) · [代码](https://github.com/nbharaths/tau-rec)

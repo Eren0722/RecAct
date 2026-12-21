@@ -70,6 +70,7 @@ MECHANISMS = {
     "evaluation": re.compile(r"\b(?:benchmarks?|bake[- ]off|evaluation frameworks?)\b", re.I),
 }
 CODE_REPO = re.compile(r"https://github\.com/([a-zA-Z0-9][a-zA-Z0-9-]*/[a-zA-Z0-9_.-]+[a-zA-Z0-9_-])")
+ANON_REPO = re.compile(r"https://anonymous\.4open\.science/r/([A-Za-z0-9][A-Za-z0-9_-]*)/")
 CODE_MENTION = re.compile(
     r"\b(?:code|implementation|source)\s*(?:(?:is\s+)?(?:publicly\s+)?available\s+at\s*)?[:：]?\s*"
     r"(" + CODE_REPO.pattern + r")(?=[/\s.)]|$)", re.I,
@@ -347,14 +348,31 @@ def code_available(url):
         return False
 
 
+def anonymous_code_available(url, path):
+    # Only probe a maintained source file. The landing page can be an empty JS shell.
+    repo = ANON_REPO.fullmatch(url)
+    if not repo or not re.fullmatch(r"(?:[\w-]+/)*[\w-]+\.(?:py|js|ts|ipynb|rs|java|cpp|R)", path):
+        return False
+    api = f"https://anonymous.4open.science/api/repo/{repo.group(1)}/file/{path}"
+    request = Request(api, headers={"User-Agent": "RecAct weekly papers"})
+    try:
+        with urlopen(request, timeout=8) as response:
+            content = response.read(2048).strip()
+            return bool(content) and not content.startswith((b"<", b'{"error"'))
+    except OSError:
+        return False
+
+
 def verify_code_links(issue):
     known = loads((ROOT / "papers" / "author-code.json").read_text(encoding="utf-8"))
     for paper in issue["papers"]:
-        candidate = known.get(paper["id"]) or paper.pop("code", None)
-        if candidate and code_available(candidate):
+        extracted = paper.pop("code", None)
+        candidate = known.get(paper["id"]) or extracted
+        if isinstance(candidate, dict) and paper["id"] in known:
+            if anonymous_code_available(candidate["url"], candidate["file"]):
+                paper["code"] = candidate["url"]
+        elif isinstance(candidate, str) and code_available(candidate):
             paper["code"] = candidate
-        else:
-            paper.pop("code", None)
 
 
 def add_publisher_papers(issue, entries=None):

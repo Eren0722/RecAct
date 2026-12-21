@@ -242,6 +242,28 @@ class WeeklyPaperTests(unittest.TestCase):
             self.assertEqual([paper["id"] for paper in month["papers"]], ["2612.00001", "2611.00002"])
             self.assertEqual(month["weeks"][-1], "2026-11-02")
 
+    def test_reviewed_anonymous_source_is_checked_without_github_credentials(self):
+        url = "https://anonymous.4open.science/r/CHARMED-532A/"
+        issue = {"papers": [{"id": "2612.17860"}, {"id": "other", "code": url}]}
+        with patch.dict(weekly.os.environ, {"GH_TOKEN": "test"}), patch.object(weekly, "urlopen") as fetch:
+            fetch.return_value.__enter__.return_value.read.return_value = b"def run(): pass"
+            weekly.verify_code_links(issue)
+            fetch.assert_called_once()
+            request = fetch.call_args.args[0]
+            self.assertEqual(request.full_url, "https://anonymous.4open.science/api/repo/CHARMED-532A/file/medreview/pipeline.py")
+            self.assertFalse(request.has_header("Authorization"))
+        self.assertEqual(issue["papers"][0]["code"], url)
+        self.assertNotIn("code", issue["papers"][1])
+        with patch.object(weekly, "urlopen") as fetch:
+            self.assertFalse(weekly.anonymous_code_available(url, "../file.py"))
+            self.assertFalse(weekly.anonymous_code_available(url.replace("science", "science.invalid"), "a.py"))
+            fetch.assert_not_called()
+            fetch.return_value.__enter__.return_value.read.return_value = b"<html>not available</html>"
+            self.assertFalse(weekly.anonymous_code_available(url, "a.py"))
+            fetch.side_effect = OSError("expired")
+            weekly.verify_code_links(issue)
+            self.assertNotIn("code", issue["papers"][0])
+
     def test_code_links_require_author_evidence_and_public_implementation(self):
         self.assertIsNone(weekly.CODE_MENTION.search("Baseline https://github.com/example/other"))
         match = weekly.CODE_MENTION.search("Code is available at https://github.com/example/paper.")

@@ -43,7 +43,8 @@ function paperRow(paper) {
   meta.textContent = [paper.published, paper.venue, topics.get(paper.topic) || "Agentic Rec", ...paper.authors].filter(Boolean).join(" · ");
   item.append(heading, meta);
 
-  if (/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(paper.code)) {
+  if (/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(paper.code) ||
+      /^https:\/\/anonymous\.4open\.science\/r\/[A-Za-z0-9][A-Za-z0-9_-]*\/$/.test(paper.code)) {
     const code = document.createElement("a");
     code.className = "paper-code";
     code.href = paper.code;

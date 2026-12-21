@@ -25,13 +25,19 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 <!-- weekly-papers:start -->
 
-**2026-11-16 至 2026-12-13（UTC）**
+**2026-11-23 至 2026-12-20（UTC）**
 
-- [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](https://arxiv.org/abs/2612.17860)
+- [EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback](https://arxiv.org/abs/2612.24603)
+- [RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation](https://arxiv.org/abs/2612.22478)
+- [HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation](https://arxiv.org/abs/2612.21573) · arXiv
+- [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](https://arxiv.org/abs/2612.17860) · [作者代码](https://anonymous.4open.science/r/CHARMED-532A/)
+- [Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions](https://arxiv.org/abs/2612.17625) · arXiv · [作者代码](https://github.com/brihijoshi/bluepen)
 - [R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training](https://arxiv.org/abs/2612.17565)
+- [Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581) · NeurIPS WMHS · 邀请报告摘要
 - [EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems](https://arxiv.org/abs/2612.13269) · [作者代码](https://github.com/chenghaoYang/evousr)
 - [Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking](https://arxiv.org/abs/2612.11364) · [作者代码](https://github.com/fabian-lu/callboard)
 - [AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence](https://arxiv.org/abs/2612.11277) · [作者代码](https://github.com/llm-ml/AgentCR)
+- [Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia](https://arxiv.org/abs/2612.09228) · arXiv
 - [A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization](https://arxiv.org/abs/2612.08441)
 - [MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data](https://arxiv.org/abs/2612.04820)
 - [DealAgent: an agentic AI framework for deal optimization in recommender systems](https://doi.org/10.1038/s41598-026-82871-2) · Scientific Reports · 在线发表
@@ -41,15 +47,7 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 - [WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits](https://arxiv.org/abs/2611.36398)
 - [Experience-Driven Online Learning for Agentic Recommender Systems](https://arxiv.org/abs/2611.36008)
 - [Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy](https://arxiv.org/abs/2611.34407) · [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall)
-- [Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents](https://arxiv.org/abs/2611.29613)
-- [MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Debate for Recommendation](https://arxiv.org/abs/2611.28604)
-- [ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?](https://neurips.cc/virtual/2026/poster/139784) · NeurIPS 2026 Evaluations and Datasets · OpenReview 首次公开 · [作者代码](https://github.com/neurips2026-ares-authors/ARES-Bench)
-- [LLM-based Personalized Travel Planner](https://arxiv.org/abs/2611.25531) · [作者代码](https://github.com/nimashaklaa/TravelPlanner_Research)
-- [Open-Ended Autonomous Model Research for Recommendation Systems](https://arxiv.org/abs/2612.16576) · NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开
-- [CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users](https://arxiv.org/abs/2612.04785) · NeurIPS 2026 · OpenReview 首次公开 · [作者代码](https://github.com/cpark88/CURE)
-- [MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems](https://arxiv.org/abs/2611.23910) · NeurIPS 2026 AutoMLR Workshop · OpenReview 首次公开
-- [GuardAgent: A Memory-Augmented Agentic Framework for Adaptive Detection of Adversarial Promotions in LLM-Based Recommendation](https://arxiv.org/abs/2611.22274)
-- [Straight to the Product: What Online Retailers Miss When Shoppers Ask AI First](https://arxiv.org/abs/2611.20378)
+- [Dynamic desire guidance model for personalized tourism marketing: design of intelligent agent system based on multi-agent reinforcement learning](https://doi.org/10.1007/s44443-026-01537-1) · Journal of King Saud University Computer and Information Sciences · 在线发表
 
 <!-- weekly-papers:end -->
 
