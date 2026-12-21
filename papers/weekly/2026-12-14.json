@@ -3,6 +3,27 @@
   "week_end": "2026-12-20",
   "papers": [
     {
+      "id": "2612.31020",
+      "title": "MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents",
+      "url": "https://arxiv.org/abs/2612.31020",
+      "authors": [
+        "Zhiyi Shi",
+        "Xi Zhu",
+        "Kwan Kin Chan",
+        "Weijing Cheng",
+        "Ze Chen",
+        "Colin Zhuge-Mao",
+        "Bingxuan Li",
+        "Yuyang Ye",
+        "Shichao Zhu",
+        "Jimeng Sun",
+        "Quanzheng Li"
+      ],
+      "published": "2026-12-18",
+      "summary": "Recommendation agents can draw on user histories, item catalogs, and external tools to satisfy complex user requests. Their task is not merely to rank…",
+      "topic": "tools"
+    },
+    {
       "id": "2612.24603",
       "title": "EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback",
       "url": "https://arxiv.org/abs/2612.24603",
