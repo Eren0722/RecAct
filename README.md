@@ -27,6 +27,7 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 **2026-11-23 至 2026-12-20（UTC）**
 
+- [MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents](https://arxiv.org/abs/2612.31020)
 - [EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback](https://arxiv.org/abs/2612.24603)
 - [RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation](https://arxiv.org/abs/2612.22478)
 - [HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation](https://arxiv.org/abs/2612.21573) · arXiv
