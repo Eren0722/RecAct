@@ -16,7 +16,7 @@
     },
     {
       "id": "2612.08441",
-      "title": "A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+      "title": "NOVA-AutoResearch: A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
       "url": "https://arxiv.org/abs/2612.08441",
       "authors": [
         "Jiawei Sun",
@@ -94,6 +94,26 @@
       ],
       "topic": "planning",
       "summary": "通过需求解析、动作规划和多属性比较，为用户筛选具体交易方案。"
+    },
+    {
+      "id": "2612.32030",
+      "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
+      "published": "2026-12-01",
+      "venue": "作者公开摘要",
+      "url": "https://arxiv.org/abs/2612.32030",
+      "authors": [
+        "Xiaoyan Zhao",
+        "Xiang Li",
+        "Zipeng Zhan",
+        "Chunyuan Zheng",
+        "Yang Zhang",
+        "Weihao Liu",
+        "Haoxuan Li",
+        "Tat-Seng Chua"
+      ],
+      "topic": "tools",
+      "summary": "把检索目标限定在有助于区分候选用药的证据上，逐步判断每次提问对推荐决策的贡献。",
+      "code": "https://github.com/lixiang-222/MedDR"
     },
     {
       "id": "2612.01134",

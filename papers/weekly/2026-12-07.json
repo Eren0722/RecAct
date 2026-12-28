@@ -55,6 +55,17 @@
       "topic": "tools"
     },
     {
+      "id": "2612.38177",
+      "title": "PAIR: A Private Agentic Ideation Recommender",
+      "url": "https://arxiv.org/abs/2612.38177",
+      "authors": [
+        "Rafet Sifa"
+      ],
+      "published": "2026-12-08",
+      "summary": "Researchers face numerous choices as to which direction to pursue once a study is completed. Among these, the choice of the next research question…",
+      "topic": "agentic-recommendation"
+    },
+    {
       "id": "2612.29581",
       "title": "Consilient persona induction from observed behaviour for user simulation by language models",
       "published": "2026-12-08",

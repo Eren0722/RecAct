@@ -3,25 +3,40 @@
   "week_end": "2026-12-20",
   "papers": [
     {
-      "id": "2612.31020",
-      "title": "MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents",
-      "url": "https://arxiv.org/abs/2612.31020",
+      "id": "2612.31572",
+      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "url": "https://arxiv.org/abs/2612.31572",
       "authors": [
-        "Zhiyi Shi",
-        "Xi Zhu",
-        "Kwan Kin Chan",
-        "Weijing Cheng",
-        "Ze Chen",
-        "Colin Zhuge-Mao",
-        "Bingxuan Li",
-        "Yuyang Ye",
-        "Shichao Zhu",
-        "Jimeng Sun",
-        "Quanzheng Li"
+        "Zhimei Chen",
+        "Mu Chen"
       ],
       "published": "2026-12-18",
-      "summary": "Recommendation agents can draw on user histories, item catalogs, and external tools to satisfy complex user requests. Their task is not merely to rank…",
-      "topic": "tools"
+      "summary": "AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and report its gain over…",
+      "topic": "self-improvement"
+    },
+    {
+      "id": "2612.30146",
+      "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+      "url": "https://arxiv.org/abs/2612.30146",
+      "authors": [
+        "Yi Wu",
+        "Klemen Kloboves",
+        "Ruixiao Sun",
+        "Daokun Jiang",
+        "Mengyu Fu",
+        "Yujie Zhou",
+        "Libo Wang",
+        "Yincheng Mao",
+        "Zhenrui Yue",
+        "Bhaswati Das Gupta",
+        "Sagar Savla",
+        "Xiaojie Dai",
+        "Liang Liu",
+        "Hong Yan"
+      ],
+      "published": "2026-12-18",
+      "summary": "LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation, where verifying a…",
+      "topic": "self-improvement"
     },
     {
       "id": "2612.24603",
