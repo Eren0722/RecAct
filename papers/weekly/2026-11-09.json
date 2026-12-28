@@ -19,7 +19,8 @@
       ],
       "published": "2026-11-15",
       "summary": "This work aims to make recommendation agents more efficient by reducing unnecessary LLM reflection while preserving full-catalog ranking and inference reranking. Since BRAVE changes…",
-      "topic": "planning"
+      "topic": "planning",
+      "code": "https://github.com/Jinfeng-Xu/BRAVE"
     },
     {
       "id": "2611.15426",
@@ -40,6 +41,23 @@
       "summary": "LLM-based recommendation agents can search catalogs, inspect products, ask users, and revise rejected recommendations. However, these behaviors are often governed by hand-designed workflows, while…",
       "topic": "simulation",
       "code": "https://github.com/ZJU-REAL/SimRec"
+    },
+    {
+      "id": "10.1002/pra2.70278",
+      "title": "ForeseeAgent: A Research-Structured Agentic Workflow for Multi-Dimensional Scholarly Recommendation",
+      "published": "2026-11-09",
+      "venue": "ASIS&T 2026 · 海报摘要",
+      "url": "https://doi.org/10.1002/pra2.70278",
+      "authors": [
+        "Manshu Yan",
+        "Zhaohui Liu",
+        "Xiaolan Yang",
+        "Wenkui Wu",
+        "Yanran Hu",
+        "Chaoguang Huo"
+      ],
+      "topic": "planning",
+      "summary": "从研究问题、理论、方法和数据等维度检索与重排文献，并依据全文说明推荐理由。"
     }
   ]
 }
