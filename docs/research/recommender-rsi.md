@@ -2,7 +2,7 @@
 
 [文档首页](../README.md)
 
-更新于 2026 年 12 月 21 日。专题收录 Agent 根据实验反馈迭代推荐代码、训练方案或改进流程的研究，以及用于评价这些闭环的基准。沿用 [Lin 等人综述 §3.3](https://arxiv.org/html/2607.04433v1#S3.SS3) 中 Agent 辅助推荐的视角。这里关注跨轮开发，推理阶段的寻证和工具调用见 [Agentic Rec / GR 专题](agentic-gr-reading.md)。
+更新于 2026 年 12 月 28 日。专题收录 Agent 根据实验反馈迭代推荐代码、训练方案或改进流程的研究，以及用于评价这些闭环的基准。沿用 [Lin 等人综述 §3.3](https://arxiv.org/html/2607.04433v1#S3.SS3) 中 Agent 辅助推荐的视角。这里关注跨轮开发，推理阶段的寻证和工具调用见 [Agentic Rec / GR 专题](agentic-gr-reading.md)。
 
 [Self-Evolving Recommender Systems: A Survey and an Evaluation Audit](https://shangliy.github.io/recforge/survey/) 专门审查了 27 个配置、代码和组件层面的自演化闭环。其[作者维护的论文与代码清单](https://github.com/shangliy/Awesome-Self-Evolving-RecSys)适合继续追踪。下面的代码状态以本次核查为准，公开仓库的存在只代表能查阅实现。
 
@@ -20,8 +20,9 @@
 | 2026-10 | [RecRSI / Try Before You Evolve](https://arxiv.org/abs/2610.39352) | 对同一轮多项代码改动做短训，用探针用户的全量排名 NDCG@10 决定哪项值得完整重训，再用另一组用户决定是否保留。 | 未核实 |
 | 2026-11 | [DualEvolve](https://arxiv.org/abs/2611.04439) | 内层用推荐指标改模型和训练代码，外层用执行轨迹与实验过程分数修订 Agent 的编排规则和技能。 | 论文列出的 GitHub 地址当前无法公开访问 |
 | 2026-11 | [RECTHRY](https://arxiv.org/abs/2612.16576) · [AutoMLR Workshop](https://openreview.net/forum?id=91mjHN3kDp) | 保存瓶颈假设、修改思路和具体实现。实验失败时，区分假设有误和某次实现效果差。 | 未核实 |
-| 2026-12 | [NOVA](https://arxiv.org/abs/2612.08441) | 只看推荐模型优化实验。多个 Agent 共享实验记录，依据成败修订研究策略，考察固定预算下并行探索和深入验证的取舍。 | 未核实 |
+| 2026-12 | [NOVA-AutoResearch](https://arxiv.org/abs/2612.08441) | 只看推荐模型优化实验。多个 Agent 共享实验记录，依据成败修订研究策略，考察固定预算下并行探索和深入验证的取舍。 | 未核实 |
 | 2026-12 | [EvoDRL](https://arxiv.org/abs/2612.24603) | 只收录推荐实验中的策略迭代。外层根据稀疏反馈改写和筛选决策策略，后续蒸馏与强化学习负责训练部署模型。比较时需分开考察策略改进和学生模型训练的贡献。 | 未核实 |
+| 2026-12 | [Tare](https://arxiv.org/abs/2612.31572) · [AutoR² 录用名单](https://autor2-workshop.github.io/WSDM2027/papers.html) | 把 Agent 搜索的试验次数和基线的调参次数放在一起核算，用参考曲线估计搜索投入不等对指标差距的影响。 | 未核实 |
 
 11 月的 [EvoRec: Dynamic Reflection Trees](https://arxiv.org/abs/2611.01977) 与上表 6 月的 EvoRec 是不同工作。它研究推荐 Agent 的反思修复和策略积累，参见 [主索引](agentic-rec-papers.md#综述之后的论文)。
 
@@ -34,6 +35,8 @@
 | [RecEvolve](https://arxiv.org/html/2609.01622v1#S5.SS2) · [RecSys 2026](https://doi.org/10.1145/3773078.3831898) | 双塔召回的真实迭代案例。作者还记录了缩小 batch 减少批内负例、抬高代理指标的失败案例，说明为什么要固定评价协议。 |
 | [MLE Agents](https://arxiv.org/abs/2611.23910) · [AutoMLR Workshop](https://openreview.net/forum?id=b2UcmSJTPK) | 将排序模型改动转成可并行的训练实验，按实验反馈决定下一轮要改的组件。 |
 | [Weight Coding](https://arxiv.org/abs/2611.29613) | 直接提出局部权重修改，用缓存加快前向评估，验证组合改动能否改善工业推荐效果。 |
+| [Auto-RecSys](https://arxiv.org/abs/2609.10922) | 追踪长训练任务中的并行探索，区分研究假设、训练失败和可复用的执行经验。 |
+| [Regional Sandbox](https://arxiv.org/abs/2612.30146) | 在相同数据量下比较整地区取样与随机采样，检查低成本试验能否预测生产环境中的改进方向。 |
 
 ## 组会选题与实验对照
 

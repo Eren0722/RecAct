@@ -312,7 +312,7 @@ def render_week(issue):
             markdown_text(paper["summary"]), "",
         ]
     if not issue["papers"]:
-        lines += ["本周没有找到符合自动筛选条件的论文。", ""]
+        lines += ["按作品首次公开时间去重后，本周暂无新增论文。", ""]
     return "\n".join(lines)
 
 

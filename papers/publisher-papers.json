@@ -50,6 +50,16 @@
     "summary": "通过需求解析、动作规划和多属性比较，为用户筛选具体交易方案。"
   },
   {
+    "id": "2612.32030",
+    "title": "Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
+    "published": "2026-12-01",
+    "venue": "作者公开摘要",
+    "url": "https://arxiv.org/abs/2612.32030",
+    "authors": ["Xiaoyan Zhao", "Xiang Li", "Zipeng Zhan", "Chunyuan Zheng", "Yang Zhang", "Weihao Liu", "Haoxuan Li", "Tat-Seng Chua"],
+    "topic": "tools",
+    "summary": "把检索目标限定在有助于区分候选用药的证据上，逐步判断每次提问对推荐决策的贡献。"
+  },
+  {
     "id": "10.1007/s44443-026-01537-1",
     "title": "Dynamic desire guidance model for personalized tourism marketing: design of intelligent agent system based on multi-agent reinforcement learning",
     "published": "2026-11-23",
@@ -100,6 +110,16 @@
     "summary": "工程智能体提出并实现排序模型改动，用并行训练与评估结果指导下一轮实验。"
   },
   {
+    "id": "10.1002/pra2.70278",
+    "title": "ForeseeAgent: A Research-Structured Agentic Workflow for Multi-Dimensional Scholarly Recommendation",
+    "published": "2026-11-09",
+    "venue": "ASIS&T 2026 · 海报摘要",
+    "url": "https://doi.org/10.1002/pra2.70278",
+    "authors": ["Manshu Yan", "Zhaohui Liu", "Xiaolan Yang", "Wenkui Wu", "Yanran Hu", "Chaoguang Huo"],
+    "topic": "planning",
+    "summary": "从研究问题、理论、方法和数据等维度检索与重排文献，并依据全文说明推荐理由。"
+  },
+  {
     "id": "2612.03215",
     "title": "Visa Agentic Commerce Benchmark",
     "published": "2026-11-05",
@@ -110,6 +130,26 @@
     "summary": "考查购物助手能否主动澄清需求、检索合适的商品，并在没有合格选项时拒绝推荐。"
   },
   {
+    "id": "2612.34311",
+    "title": "MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents",
+    "published": "2026-10-03",
+    "venue": "OpenReview · 首次公开",
+    "url": "https://arxiv.org/abs/2612.34311",
+    "authors": ["Ziyi Ni", "Wangzi Yao", "Zhiyu Pan", "Zhiwei Fang", "Changping Peng", "Ching Law"],
+    "topic": "memory",
+    "summary": "按领域分析推荐错误，更新记忆提取规则，检验在相同画像长度下哪些历史差异值得保留。"
+  },
+  {
+    "id": "2612.31020",
+    "title": "MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents",
+    "published": "2026-10-03",
+    "venue": "OpenReview · 首次公开",
+    "url": "https://arxiv.org/abs/2612.31020",
+    "authors": ["Zhiyi Shi", "Xi Zhu", "Kwan Kin Chan", "Weijing Cheng", "Ze Chen", "Colin Zhuge-Mao", "Bingxuan Li", "Yuyang Ye", "Shichao Zhu", "Jimeng Sun", "Quanzheng Li"],
+    "topic": "evaluation",
+    "summary": "把理解需求约束和构造合规推荐集合分开评估，定位遗漏证据或组合失败的环节。"
+  },
+  {
     "id": "2611.08718",
     "title": "Memory-Aware Multi-Agent Architecture with LLM-based Orchestration for Conversational Recommendation",
     "published": "2026-10-02",
@@ -118,5 +158,15 @@
     "authors": ["Emilly Pitman de Castro", "Vanessa Silva", "Gustavo Kanno", "Marcus Santos", "Bruno Ferraz do Amaral", "Marcelo Nogueira", "Lucas Francisco Pellicer", "Lucas Lanaro", "Pedro Augusto Luiz", "João Renato Ribeiro Manesco", "Giovanni Carbinatti", "Isabela de Lima Santos", "Lucas Oliveira Jeronymo", "Jeison Fappi", "Raul Rotilli Aguirre", "Fabio André Frantz", "Renata De Paris", "Fabiana Marucci", "Lohan Silva", "Vinicius Diniz Reolon", "Wandemberg Gibaut"],
     "topic": "memory",
     "summary": "多智能体从跨会话记忆中找出用户偏好，协调后续的查询和对话。"
+  },
+  {
+    "id": "2612.34647",
+    "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+    "published": "2026-08-08",
+    "venue": "作者公开复现包",
+    "url": "https://arxiv.org/abs/2612.34647",
+    "authors": ["Kwan Hui Lim", "Aldy Gunawan", "Carmen Kar Hang Lee"],
+    "topic": "planning",
+    "summary": "在旅游途中用环境变化触发重新规划。语言模型给候选打分，确定性算法负责路线与约束。"
   }
 ]

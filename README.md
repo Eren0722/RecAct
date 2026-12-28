@@ -25,29 +25,28 @@ RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检�
 
 <!-- weekly-papers:start -->
 
-**2026-11-23 至 2026-12-20（UTC）**
+**2026-11-30 至 2026-12-27（UTC）**
 
+- [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](https://arxiv.org/abs/2612.31572)
+- [Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research](https://arxiv.org/abs/2612.30146)
 - [EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback](https://arxiv.org/abs/2612.24603)
 - [RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation](https://arxiv.org/abs/2612.22478)
 - [HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation](https://arxiv.org/abs/2612.21573) · arXiv
 - [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](https://arxiv.org/abs/2612.17860) · [作者代码](https://anonymous.4open.science/r/CHARMED-532A/)
 - [Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions](https://arxiv.org/abs/2612.17625) · arXiv · [作者代码](https://github.com/brihijoshi/bluepen)
 - [R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training](https://arxiv.org/abs/2612.17565)
+- [PAIR: A Private Agentic Ideation Recommender](https://arxiv.org/abs/2612.38177)
 - [Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581) · NeurIPS WMHS · 邀请报告摘要
 - [EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems](https://arxiv.org/abs/2612.13269) · [作者代码](https://github.com/chenghaoYang/evousr)
 - [Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking](https://arxiv.org/abs/2612.11364) · [作者代码](https://github.com/fabian-lu/callboard)
 - [AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence](https://arxiv.org/abs/2612.11277) · [作者代码](https://github.com/llm-ml/AgentCR)
 - [Search, Sources and Facts: What Drives an LLM's Car-Brand Recommendations in Poland and Estonia](https://arxiv.org/abs/2612.09228) · arXiv
-- [A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization](https://arxiv.org/abs/2612.08441)
+- [NOVA-AutoResearch: A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization](https://arxiv.org/abs/2612.08441)
 - [MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data](https://arxiv.org/abs/2612.04820)
 - [DealAgent: an agentic AI framework for deal optimization in recommender systems](https://doi.org/10.1038/s41598-026-82871-2) · Scientific Reports · 在线发表
+- [Causality-Guided Proactive Research Agents for Personalized Medication Recommendation](https://arxiv.org/abs/2612.32030) · 作者公开摘要 · [作者代码](https://github.com/lixiang-222/MedDR)
 - [Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation](https://arxiv.org/abs/2612.01134) · [作者代码](https://github.com/llm-ml/Agent-R)
 - [ANTIDOTE: A Defense Harness for Retrieval Diversification and Evidence Consolidation in Agentic Recommender Systems](https://arxiv.org/abs/2611.40294)
-- [CRAFTS: Candidate-Ranking Agent with Feedback-Refined Transferable Skills](https://arxiv.org/abs/2611.39730) · [作者代码](https://github.com/ooYooYoo/CRAFTS_code)
-- [WeightRec: Evolving Sequential Recommenders with LLM-Guided Weight Edits](https://arxiv.org/abs/2611.36398)
-- [Experience-Driven Online Learning for Agentic Recommender Systems](https://arxiv.org/abs/2611.36008)
-- [Agentic Waterfall: An Intent-Driven Information Discovery Framework for Reclaiming User Control in the Attention Economy](https://arxiv.org/abs/2611.34407) · [作者代码](https://github.com/XiaoLuoLYG/Agentic-Waterfall)
-- [Dynamic desire guidance model for personalized tourism marketing: design of intelligent agent system based on multi-agent reinforcement learning](https://doi.org/10.1007/s44443-026-01537-1) · Journal of King Saud University Computer and Information Sciences · 在线发表
 
 <!-- weekly-papers:end -->
 

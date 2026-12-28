@@ -60,6 +60,10 @@ function render() {
   const matches = report.papers.filter(paper =>
     [paper.title, ...paper.authors].some(value => value.toLowerCase().includes(query)));
   list.replaceChildren(...matches.map(paperRow));
+  if (!report.papers.length) {
+    status.textContent = selection === 0 ? "最近四周暂无新增论文。" : "本周暂无新增论文，可切换到「最近四周」查看。";
+    return;
+  }
   status.textContent = query ? `匹配 ${matches.length} / ${report.papers.length} 篇` : `${matches.length} 篇候选论文`;
 }
 
