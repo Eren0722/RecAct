@@ -110,6 +110,14 @@ class WeeklyPaperTests(unittest.TestCase):
         self.assertEqual(earlier["papers"], [record])
         self.assertEqual([p["id"] for p in later["papers"]], ["2612.00002"])
 
+    def test_all_candidates_can_be_earlier_releases(self):
+        issue = {"week_start": "2026-12-21", "week_end": "2026-12-27", "papers": [
+            {"id": "2612.00001", "published": "2026-12-21"},
+        ]}
+        weekly.add_publisher_papers(issue, [{"id": "2612.00001", "published": "2026-10-03"}])
+        self.assertEqual(issue["papers"], [])
+        self.assertIn("本周暂无新增论文", weekly.render_week(issue))
+
     def test_later_venue_date_does_not_replace_first_submission(self):
         first = {"id": "2612.00001", "published": "2026-12-03"}
         issue = {"week_start": "2026-11-30", "week_end": "2026-12-06", "papers": [first]}

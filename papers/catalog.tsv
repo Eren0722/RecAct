@@ -1,11 +1,13 @@
 id	name	year	topics	preprint	venue	publication	resource	resource_url
+ab-agent	A/B Agent: Exploring Recommender System Evaluation	2026	simulation-user,simulation-environment,simulation-utility	2601.04554	KDD 2026	doi:10.1145/3770854.3785688	code	gh:Applied-Machine-Learning-Lab/ABAgent
 adaptjobrec	AdaptJobRec	2025	tools-rec,planning-interaction	2508.13423	AAAI 2026	doi:10.1609/aaai.v40i47.41491
-adapttour	AdaptTour: Real-Time Adaptive Tour Recommendation with Agentic AI	2026	tools-external,planning-interaction,workflow		CIKM 2026 Demo	doi:10.1145/3799682.3840259	code	gh:kwanhui/public-adaptiveTourAgent-CIKM2026
+adapttour	AdaptTour: Real-Time Adaptive Tour Recommendation with Agentic AI	2026	tools-external,planning-interaction,workflow	2612.34647	CIKM 2026 Demo	doi:10.1145/3799682.3840259	code	gh:kwanhui/public-adaptiveTourAgent-CIKM2026
 afl	Agentic Feedback Loop (AFL)	2024	memory,multi-optimization,simulation-environment,simulation-utility	2410.20027	SIGIR 2025	doi:10.1145/3726302.3729893	code	gh:Lanyu0303/AFL
 agent-r	Agent-R	2026	multi-coordination,multi-communication	2612.01134			code	gh:llm-ml/Agent-R
 agent-recommender	AgentRecommender	2026	tools-rec,tools-attribute	2609.31166
 agent-society-challenge	AgentSociety Challenge	2025	simulation-environment,rec-quality	2502.18754	The Web Conference 2025 Companion	doi:10.1145/3701716.3719233	code	gh:tsinghua-fib-lab/AgentSocietyChallenge
 agent4exprec	Agent4ExpRec	2026	simulation-user,output-quality,workflow		Findings of EMNLP 2026	acl:2026.findings-emnlp.1694	code	gh:yy-Hou/Agent4ExpRec
+agent4poi	Agent4POI	2026	tools-multimodal,planning-representation,planning-ranking	2605.15203	ACM Multimedia 2026	doi:10.1145/3767308.3835679
 agent4rec	Agent4Rec	2023	simulation-user,simulation-validity	2310.10108	SIGIR 2024	doi:10.1145/3626772.3657844	code	gh:LehengTHU/Agent4Rec
 agentcf	AgentCF	2023	retrieval-content,retrieval-process,planning-representation,memory	2310.09233	WWW 2024	doi:10.1145/3589334.3645537	code	gh:leoleojie/AgentCF-WWW
 agentcf-plus	AgentCF++	2025	retrieval-content,retrieval-process,planning-representation,memory	2502.13843	SIGIR 2025	doi:10.1145/3726302.3730161	code	gh:jhliu0807/AgentCF-plus
@@ -30,6 +32,7 @@ arag	ARAG	2025	retrieval-purpose,retrieval-content,retrieval-process,multi-coord
 ares	ARES: How Reliable Are LLM User Simulators for Recommender A/B Testing?	2026	simulation-validity,simulation-utility		NeurIPS 2026 Evaluations and Datasets	https://neurips.cc/virtual/2026/poster/139784	code	gh:neurips2026-ares-authors/ARES-Bench
 atomrec	AtomRec	2026	retrieval-content,memory	2609.04882
 auditagent	AuditAgent	2026	simulation-user,simulation-utility		AAAI 2026	doi:10.1609/aaai.v40i48.42382
+auto-recsys	Auto-RecSys: Harnessing Autonomous Research Agents for Industry-Scale Recommender System	2026	rsi,workflow	2609.10922
 autorse	AutoRSE	2026	rsi,action-quality	2610.37228			code	gh:Ray-Tiann/AutoRSE
 belief-state	Agentic Recommender System with Hierarchical Belief-State Memory	2026	profile,memory	2605.14401
 biasrecbench	BiasRecBench	2026	rec-quality,output-quality	2603.17417	NeurIPS 2026 Evaluations and Datasets	https://neurips.cc/virtual/2026/poster/139736	code	gh:trl730109/BiasRecBench-NeurIPS2026
@@ -47,17 +50,23 @@ coars	CoARS: Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recom
 cogrec	CogRec	2025	workflow,output-quality	2512.24113
 coldllm	ColdLLM	2024	simulation-data,simulation-user,rec-quality,simulation-utility	2402.09176	WSDM 2025	doi:10.1145/3701551.3703546
 collab-rec	Collab-REC	2025	multi-coordination,multi-communication,multi-optimization,action-quality	2508.15030	ACM TORS	doi:10.1145/3837862	code	gh:ashmibanerjee/collab-rec
+connacf	ConnACF: Attacking and Defending Multi-Agent Collaborative Filtering Systems Through Connectivity	2026	multi-communication,action-quality,rec-quality	2608.03272	RecSys 2026	doi:10.1145/3773078.3831748	code	gh:anjunhu/ConnACF
 consilient-persona	Consilient persona induction from observed behaviour for user simulation by language models	2026	simulation-user,simulation-validity	2612.29581
+constraint-movie	Agentic AI for Recommender Systems: A Multi-Agent Framework for Grounded, Explainable, and Constraint-Aware Movie Recommendation	2026	tools-rec,planning-ranking,multi-coordination		International Journal of Engineering and Computer Science	doi:10.18535/ijecs.v15i10.5761
 contextsim	ContextSim: Beyond Offline A/B Testing	2026	simulation-user,simulation-validity,simulation-utility	2604.09549	EMNLP 2026 Industry	acl:2026.emnlp-industry.2
+convapparel	ConvApparel	2026	simulation-user,simulation-validity,simulation-utility	2602.16938	EACL 2026	acl:2026.eacl-long.244	data	https://huggingface.co/datasets/google/ConvApparel
 covemem	CoVeMem	2026	memory	2608.26895			code	gh:chchchchc1023/CoVeMem
 crafts	CRAFTS	2026	memory,optimization	2611.39730			code	gh:ooYooYoo/CRAFTS_code
+crave	CRAVE: LLM-based Conversational Recommendation Agents with Collaborative Verbalized Experience	2025	memory,retrieval-content,planning-interaction		Findings of EMNLP 2025	acl:2025.findings-emnlp.119	code	gh:yaochenzhu/CRAVE
 creagent	CreAgent	2025	simulation-environment	2502.07307			code	gh:shawnye2000/CreAgent
 cshi	CSHI	2024	simulation-user,simulation-validity	2405.08035	The Web Conference 2025	doi:10.1145/3696410.3714858	code	gh:zlxxlz1026/CSHI
+csi	CSI / CSUSER: Towards Personalized Conversational Sales Agents	2025	profile,planning-interaction,simulation-user	2504.08754	Findings of EMNLP 2025	acl:2025.findings-emnlp.275	code	gh:kimtongyoung/CSI
 cure	CURE: Cross-Domain Recommendation with Non-Overlapping Users	2026	simulation-data,multi-coordination	2612.04785	NeurIPS 2026	https://neurips.cc/virtual/2026/poster/151750	code	gh:cpark88/CURE
 dealagent	DealAgent	2026	tool-use,workflow		Scientific Reports	doi:10.1038/s41598-026-82871-2
 debate4rec	Debate4Rec	2026	planning-ranking,multi-coordination,multi-communication		CIKM 2026	doi:10.1145/3799682.3839974
 decision4rec	Decision4Rec	2026	multi-coordination	2610.26035			code	gh:marcopoli/decision4rec
 drdt	DRDT: Dynamic Reflection with Divergent Thinking	2023	planning-ranking,workflow	2312.11336
+dreams	DREAMS: Dual-node Monte Carlo Tree Search for Conversational Recommendation	2026	planning-interaction,retrieval-process,workflow	2609.00618	EMNLP 2026	acl:2026.emnlp-main.1257	code	gh:SCUNLP/DREAMS
 dualevolve	DualEvolve	2026	rsi	2611.04439
 dyta4rec	DyTA4Rec	2025	simulation-user,simulation-validity	2509.16895	CIKM 2025	doi:10.1145/3746252.3760878	code	gh:WennyXY/DyTA4Rec
 ecomagentbench	EComAgentBench	2026	tools-attribute,planning-interaction,rec-quality,action-quality	2606.17698	EMNLP 2026 Industry	acl:2026.emnlp-industry.61	code	gh:Morizeyao/EComAgentBench_
@@ -68,7 +77,8 @@ evorec-tree	EvoRec: Dynamic Reflective Tree Planning	2026	workflow,optimization	
 evoskillrec	EvoSkillRec	2026	rsi	2609.34552			code	gh:Xiaopengli1/EvoSkill-Rec
 evousr	EvoUSR	2026	simulation-user,simulation-validity,simulation-data	2612.13269			code	gh:chenghaoYang/evousr
 fairgate	FAIRGate	2026	planning-ranking	2610.30359
-generative-user-sim	Evaluating LLMs as Generative User Simulators for Conversational Recommendation	2024	simulation-user,simulation-validity		NAACL 2024	acl:2024.naacl-long.83
+foreseeagent	ForeseeAgent: A Research-Structured Agentic Workflow for Multi-Dimensional Scholarly Recommendation	2026	profile,retrieval-process,workflow		ASIS&T 2026 Poster	doi:10.1002/pra2.70278
+generative-user-sim	Evaluating LLMs as Generative User Simulators for Conversational Recommendation	2024	simulation-user,simulation-validity		NAACL 2024	acl:2024.naacl-long.83	code	gh:granelle/naacl24-user-sim
 ggbond	GGBond	2025	simulation-environment	2505.21154
 google-self-evolving	Self-Evolving Recommendation System (Google / YouTube)	2026	rsi	2602.10226	RecSys 2026	doi:10.1145/3773078.3831919
 guardagent	GuardAgent	2026	action-quality	2611.22274
@@ -94,26 +104,34 @@ madrec-debate	MADRec: Reliable Multi-Agent Reasoning with Evidence-Grounded Deba
 marc	MARC: Multimodal and Multi-task Agentic RAG	2025	tools-multimodal	2511.08181
 marpa	MARPA	2026	profile,multi-coordination	2612.04820
 matcha	MATCHA	2025	multi-coordination,multi-communication,action-quality	2504.20094	Findings of EACL 2026	acl:2026.findings-eacl.238
+meddr	MedDR: Causality-Guided Proactive Research Agents for Personalized Medication Recommendation	2026	retrieval-process,tools-external,optimization	2612.32030			code	gh:lixiang-222/MedDR
 melo	Melo	2026	tools-rec,tool-use,workflow	2607.23718	RecSys 2026	doi:10.1145/3773078.3831935
 memory-multi-agent	Memory-Aware Multi-Agent Architecture with LLM-Based Orchestration	2026	memory,multi-coordination	2611.08718	BRACIS 2026	doi:10.1007/978-3-032-39892-5_25
 memrec	MemRec	2026	memory	2601.08816	ACL 2026	acl:2026.acl-long.2061	code	gh:rutgerswiselab/memrec
+memvista	MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents	2026	memory,profile,optimization	2612.34311
 mirroring-users	Mirroring Users: Preference-Aligned User Simulator	2025	simulation-user,simulation-validity	2508.18142	ACL 2026	acl:2026.acl-long.273	code	gh:Joinn99/UserMirrorer
 mixragrec	MixRAGRec	2026	retrieval-process,multi-coordination	2605.28175	KDD 2026	doi:10.1145/3770855.3817630	code	gh:Sjay-Wang/MixRAGRec
 mle-agents	MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems	2026	rsi	2611.23910	NeurIPS 2026 AutoMLR Workshop	https://openreview.net/forum?id=b2UcmSJTPK
 more	MoRE	2025	planning-ranking,workflow,optimization		RecSys 2025	doi:10.1145/3705328.3748055	code	gh:E-qin/MoRE-Rec
+mosaicrec	MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents	2026	rec-quality,action-quality,output-quality	2612.31020			code	gh:zhiyiscs/MosaicRec
 multi-agent-internalization	Internalizing Multi-Agent Reasoning for Recommendation	2026	multi-optimization	2602.09829	Findings of ACL 2026	acl:2026.findings-acl.2134
 muser	MUSER	2026	memory,multi-coordination		CIKM 2026	doi:10.1145/3799682.3841142
-nova	NOVA: A Self-Evolving Swarm of AI Researchers	2026	multi-coordination,rsi	2612.08441
+nova	NOVA-AutoResearch: A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization	2026	multi-coordination,rsi	2612.08441
+ocg-agent	OCG-Agent	2025	retrieval-process,planning-ranking,workflow		EMNLP 2025	acl:2025.emnlp-main.667	code	gh:Ancientshi/OCG-Agent
 oear	OEAR	2026	memory,optimization,simulation-user	2611.36008
+omnisim	OmniSim	2026	simulation-user,simulation-data,simulation-environment		UMAP 2026 Demo	doi:10.1145/3774935.3812730	code	gh:irecsys/OmniSim
+pair-ideation	PAIR: A Private Agentic Ideation Recommender	2026	workflow,multi-coordination,output-quality	2612.38177
 pamo	MediateRec / PAMO	2026	profile,memory	2610.07588
 papo	PAPO: Typed Counterfactual Preference Optimization for Multi-Turn Conversational Recommendation Agents	2026	planning-interaction,tool-use,optimization		CIKM 2026	doi:10.1145/3799682.3839937
 pcn-rec	PCN-Rec	2026	multi-coordination,multi-communication	2601.09771
+pepper	PEPPER: Target-free User Simulation for Evaluating Conversational Recommender Systems	2024	simulation-user,simulation-validity,simulation-utility	2411.16160	Findings of EMNLP 2025	acl:2025.findings-emnlp.1067	code	gh:happysnail06/PEPPER
 personalization-debate	Not All Information Brings Benefits: Personalization-Driven Agent Debate for Conversational Recommendation	2026	multi-communication		The Web Conference 2026	doi:10.1145/3774904.3792152
 personalization-matters	Personalization Matters: Long-Horizon Conversation Agent	2026	retrieval-content,tools-multimodal,multi-coordination	2610.11375	Findings of IJCNLP-AACL 2026	acl:2026.findings-aacl.199	code	gh:RenaGao/Multimodel_RAG_Indexing
 personax	PersonaX	2025	profile,retrieval-content	2503.02398	Findings of ACL 2025	acl:2025.findings-acl.300	code	gh:Ancientshi/PersonaX
 pmrecbench	PMRecBench	2026	tools-multimodal,action-quality	2611.06349
 pose-marl	PoSE-MARL: Dynamic Desire Guidance for Personalized Tourism Marketing	2026	multi-coordination,profile,memory		Journal of King Saud University Computer and Information Sciences	doi:10.1007/s44443-026-01537-1
 privacy-preferences	Aligning Conversational Recommendation Agents with Users’ Privacy Preferences	2025	action-quality	2508.07672
+prta	PRTA: Personalized Recommendation Tool Learning via Autonomous Language Agents	2026	tools-rec,memory,tool-use,planning-ranking	2607.19739	RecSys 2026	doi:10.1145/3773078.3831794	code	gh:mdyfrank/RecToolAgent
 psyber	PsyBer-Agent	2026	simulation-user,simulation-validity	2610.13989			code	https://anonymous.4open.science/r/CC66F/
 puma	PUMA: Personalized Web Agents	2024	memory,workflow	2410.17236	The Web Conference 2025	doi:10.1145/3696410.3714842	code	gh:HongruCai/PersonalWAB
 r3coach	R3Coach	2026	tools-multimodal,retrieval-process,multi-coordination	2612.17565
@@ -130,12 +148,14 @@ recbot	RecBot / IRF: Interactive Recommendation Agent with Active User Commands	
 recharness	RecHarness	2026	rsi	2607.29241			code	gh:6lyc/RecHarness
 recinter	RecInter	2025	simulation-environment	2505.16429	EMNLP 2025	acl:2025.emnlp-main.956	code	gh:jinsong8/RecInter
 recnet	RecNet: Self-Evolving Preference Propagation	2026	multi-optimization,memory	2601.21609
+recoatlas	RecoAtlas: A Benchmark and RL Environment for LLM Recommendation Agents Optimizing Set-Level Utility	2026	tools-rec,tool-use,rec-quality,simulation-environment	2605.18805			code	gh:criteo-research/recoatlas
 recoworld	RecoWorld	2025	simulation-environment,simulation-utility	2509.10397	The Web Conference 2026 Companion	doi:10.1145/3774905.3794661
 recrsi	RecRSI / Try Before You Evolve	2026	rsi	2610.39352
 recthinker	RecThinker	2026	tool-use,workflow	2603.09843			code	gh:Aska-zhang/RecThinker
 recthry	RECTHRY: Open-Ended Autonomous Model Research for Recommendation Systems	2026	rsi	2612.16576	NeurIPS 2026 AutoMLR Workshop	https://openreview.net/forum?id=91mjHN3kDp
 rectoolbench	RecToolBench	2026	output-quality,action-quality	2609.30717	Findings of EMNLP 2026	acl:2026.findings-emnlp.1132	code	gh:ShawnChenn/RecToolBench
 recusersim	RecUserSim	2025	simulation-user,simulation-validity	2507.22897	The Web Conference 2025 Companion	doi:10.1145/3701716.3715258
+regional-sandbox	Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research	2026	rsi,workflow	2612.30146
 remem	ReMem	2026	memory,tools-multimodal	2609.37311
 retrieval-multi-agent	Retrieval Augmented Multi-agent Recommender	2025	retrieval-process,multi-coordination		The Web Conference 2025 Companion	doi:10.1145/3701716.3719231
 rrcm	RRCM	2026	retrieval-content,tool-use	2605.07129
@@ -145,10 +165,12 @@ rxmas	RxMAS	2026	multi-coordination,multi-communication,tools-external	2612.2247
 safegeo	SafeGEO	2026	rec-quality,output-quality	2606.28356	EMNLP 2026	acl:2026.emnlp-main.603	code	gh:QianfengWen/SafeGEO
 saferx-agent	SafeRx-Agent	2026	tools-external,multi-coordination,output-quality	2605.29146	EMNLP 2026	acl:2026.emnlp-main.1003	code	gh:HWu3150/SafeRx-Agent
 sager	SAGER	2026	memory,optimization	2604.14972	Findings of EMNLP 2026	acl:2026.findings-emnlp.872
-sciencedb-ai	ScienceDB AI	2026	workflow,tool-use	2601.01118
+sciencedb-ai	ScienceDB AI	2026	workflow,tool-use	2601.01118	KDD 2026	doi:10.1145/3770855.3818479
 self-evolverec	Self-EvolveRec	2026	rsi	2602.12612	NeurIPS 2026	https://neurips.cc/virtual/2026/poster/153076	code	gh:Sein-Kim/self_evolverec
 sempa	SEMPA: Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records	2026	multi-coordination,optimization,tools-external	2611.18615	Findings of EMNLP 2026	acl:2026.findings-emnlp.994
+sera	SERA: A Multi-Dimensional Evaluation Framework for Retail Agentic Shopping Assistants	2026	output-quality,action-quality,rec-quality		RecSys 2026 Research & Practice Notes	doi:10.1145/3773078.3841258
 shape-your-feed	Shape Your Feed	2026	planning-interaction,profile,workflow,optimization	2608.06632	RecSys 2026	doi:10.1145/3773078.3831877
+shopperbench	ShopperBench: A Benchmark for Personalized Shopping with Persona-Guided Simulation	2026	simulation-user,action-quality,rec-quality		EACL 2026 Industry	acl:2026.eacl-industry.62
 shopping-companion	Shopping Companion	2026	memory,tool-use,rec-quality,action-quality		Findings of EMNLP 2026	acl:2026.findings-emnlp.1669	code	gh:Jarvis33yu/Shopping-Companion
 shopsimulator	ShopSimulator	2026	simulation-user,simulation-environment,rec-quality,action-quality	2601.18225	ACL 2026	acl:2026.acl-long.1647	code	gh:ShopAgent-Team/ShopSimulator
 sim-explanations	Simulating Users to Evaluate LLM-Generated Explanations in Recommender Systems	2026	simulation-user,output-quality,simulation-utility		Electronics	doi:10.3390/electronics15204640	code	gh:Neri-kun/Simulating-Users-to-Evaluate-LLM-Generated-Explanations-in-Recommender-Systems
@@ -162,6 +184,7 @@ straight-to-product	Straight to the Product: What Online Retailers Miss When Sho
 t-pra	T-PRA: Tunable LLM-based Proactive Recommendation Agent	2025	workflow,optimization		ACL 2025	acl:2025.acl-long.944	code	gh:gnaWeinrE/T-PRA
 taira	TAIRA	2025	tools-rec,planning-ranking,multi-coordination,multi-communication,multi-optimization,action-quality	2506.23485	KDD 2026	doi:10.1145/3770854.3780286	code	gh:USTC-StarTeam/TAIRA
 talkplaydata	TalkPlayData 2	2025	simulation-data	2509.09685			data	https://huggingface.co/datasets/talkpl-ai/TalkPlayData-2
+tare	Tare: Search-Budget Parity Auditing for AutoResearch in Recommender Systems	2026	rsi,action-quality	2612.31572
 tasteprint	Tasteprint	2026	profile,memory,retrieval-content		RecSys 2026	doi:10.1145/3773078.3841271	code	gh:zaodushi/Tasteprint.skill
 tau-rec	τ-Rec	2026	rec-quality,output-quality,action-quality	2606.10156	RecSys 2026	doi:10.1145/3773078.3831847	code	gh:nbharaths/tau-rec
 tau-rec-books	τ-Rec-Books	2026	rec-quality,action-quality	2611.04459			benchmark	gh:nbharaths/tau-rec/tree/main/data/tracks/books-wikidata-v2
@@ -171,11 +194,15 @@ toolrec	ToolRec	2024	tools-rec,tools-attribute,memory,tool-use,rec-quality,actio
 travelplanner-personalized	LLM-based Personalized Travel Planner	2026	planning-interaction,tools-external,multi-coordination	2611.25531			code	gh:nimashaklaa/TravelPlanner_Research
 twi-star	TwiSTAR	2026	planning-ranking,workflow,agentic-gr	2605.11553
 usb-rec	USB-Rec	2025	simulation-utility,optimization		RecSys 2025	doi:10.1145/3705328.3748089
+user-centered-agentic	Toward User-Centered Agentic Recommendation: When Does Platform Competition Benefit Users?	2026	multi-coordination,rec-quality,planning-ranking	2611.04203
+user-centric-refinement	Enhancing Recommendation Explanations through User-Centric Refinement	2025	multi-coordination,workflow,output-quality	2502.11721	Findings of EMNLP 2025	acl:2025.findings-emnlp.434
 user-stereotypes	Simulating Diverse User Behavioral Stereotypes for Evaluating Agentic Conversational Recommenders	2026	simulation-user,simulation-validity,action-quality		RecSys 2026	doi:10.1145/3773078.3831840	code	gh:swapUniba/Simulating-Diverse-User-Behavioral-Stereotypes
 userarena	UserArena	2026	simulation-validity,rec-quality	2610.30932			code	gh:RecGPT-Team/UserArena
 visa-agentic-commerce	Visa Agentic Commerce Benchmark	2026	planning-interaction,simulation-user,rec-quality,action-quality	2612.03215
+visual-inception	Visual Inception / CognitiveGuard	2026	memory,tools-multimodal,action-quality	2604.16966	ACL 2026	acl:2026.acl-long.954
 vragent	VRAgent-R1	2025	tools-multimodal,tool-use	2507.02626	AAAI 2026	doi:10.1609/aaai.v40i3.37152
 waterfall	Agentic Waterfall	2026	profile,memory,workflow	2611.34407			code	gh:XiaoLuoLYG/Agentic-Waterfall
 weight-coding	Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits	2026	rsi	2611.29613
 weightrec	WeightRec	2026	rsi	2611.36398
 wemusic	WeMusic-Agent	2025	tool-use,workflow	2512.16108
+wmg-rl	WMG-RL / UEWM	2026	simulation-user,simulation-utility	2609.01067	EMNLP 2026	acl:2026.emnlp-main.2012

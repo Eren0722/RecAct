@@ -46,6 +46,21 @@
   },
   "papers": [
     {
+      "id": "ab-agent",
+      "name": "A/B Agent: Exploring Recommender System Evaluation",
+      "year": 2026,
+      "topics": [
+        "simulation-user",
+        "simulation-environment",
+        "simulation-utility"
+      ],
+      "preprint": "https://arxiv.org/abs/2601.04554",
+      "venue": "KDD 2026",
+      "publication": "https://doi.org/10.1145/3770854.3785688",
+      "resource": "code",
+      "resourceUrl": "https://github.com/Applied-Machine-Learning-Lab/ABAgent"
+    },
+    {
       "id": "adapttour",
       "name": "AdaptTour: Real-Time Adaptive Tour Recommendation with Agentic AI",
       "year": 2026,
@@ -54,7 +69,7 @@
         "planning-interaction",
         "workflow"
       ],
-      "preprint": "",
+      "preprint": "https://arxiv.org/abs/2612.34647",
       "venue": "CIKM 2026 Demo",
       "publication": "https://doi.org/10.1145/3799682.3840259",
       "resource": "code",
@@ -90,6 +105,21 @@
       "resourceUrl": "https://github.com/yy-Hou/Agent4ExpRec"
     },
     {
+      "id": "agent4poi",
+      "name": "Agent4POI",
+      "year": 2026,
+      "topics": [
+        "tools-multimodal",
+        "planning-representation",
+        "planning-ranking"
+      ],
+      "preprint": "https://arxiv.org/abs/2605.15203",
+      "venue": "ACM Multimedia 2026",
+      "publication": "https://doi.org/10.1145/3767308.3835679",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
       "id": "agentcom",
       "name": "AgentCom",
       "year": 2026,
@@ -117,6 +147,21 @@
       "publication": "",
       "resource": "code",
       "resourceUrl": "https://github.com/llm-ml/AgentCR"
+    },
+    {
+      "id": "constraint-movie",
+      "name": "Agentic AI for Recommender Systems: A Multi-Agent Framework for Grounded, Explainable, and Constraint-Aware Movie Recommendation",
+      "year": 2026,
+      "topics": [
+        "tools-rec",
+        "planning-ranking",
+        "multi-coordination"
+      ],
+      "preprint": "",
+      "venue": "International Journal of Engineering and Computer Science",
+      "publication": "https://doi.org/10.18535/ijecs.v15i10.5761",
+      "resource": "",
+      "resourceUrl": ""
     },
     {
       "id": "belief-state",
@@ -344,6 +389,20 @@
       "resourceUrl": ""
     },
     {
+      "id": "auto-recsys",
+      "name": "Auto-RecSys: Harnessing Autonomous Research Agents for Industry-Scale Recommender System",
+      "year": 2026,
+      "topics": [
+        "rsi",
+        "workflow"
+      ],
+      "preprint": "https://arxiv.org/abs/2609.10922",
+      "venue": "",
+      "publication": "",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
       "id": "amazon-autoresearch",
       "name": "AutoResearch at Production Scale: Failure Modes and a Multi-Agent Framework",
       "year": 2026,
@@ -518,6 +577,21 @@
       "resourceUrl": "https://github.com/CoderWZW/CoARS"
     },
     {
+      "id": "connacf",
+      "name": "ConnACF: Attacking and Defending Multi-Agent Collaborative Filtering Systems Through Connectivity",
+      "year": 2026,
+      "topics": [
+        "multi-communication",
+        "action-quality",
+        "rec-quality"
+      ],
+      "preprint": "https://arxiv.org/abs/2608.03272",
+      "venue": "RecSys 2026",
+      "publication": "https://doi.org/10.1145/3773078.3831748",
+      "resource": "code",
+      "resourceUrl": "https://github.com/anjunhu/ConnACF"
+    },
+    {
       "id": "consilient-persona",
       "name": "Consilient persona induction from observed behaviour for user simulation by language models",
       "year": 2026,
@@ -545,6 +619,21 @@
       "publication": "https://aclanthology.org/2026.emnlp-industry.2/",
       "resource": "",
       "resourceUrl": ""
+    },
+    {
+      "id": "convapparel",
+      "name": "ConvApparel",
+      "year": 2026,
+      "topics": [
+        "simulation-user",
+        "simulation-validity",
+        "simulation-utility"
+      ],
+      "preprint": "https://arxiv.org/abs/2602.16938",
+      "venue": "EACL 2026",
+      "publication": "https://aclanthology.org/2026.eacl-long.244/",
+      "resource": "data",
+      "resourceUrl": "https://huggingface.co/datasets/google/ConvApparel"
     },
     {
       "id": "covemem",
@@ -628,6 +717,21 @@
       "publication": "",
       "resource": "code",
       "resourceUrl": "https://github.com/marcopoli/decision4rec"
+    },
+    {
+      "id": "dreams",
+      "name": "DREAMS: Dual-node Monte Carlo Tree Search for Conversational Recommendation",
+      "year": 2026,
+      "topics": [
+        "planning-interaction",
+        "retrieval-process",
+        "workflow"
+      ],
+      "preprint": "https://arxiv.org/abs/2609.00618",
+      "venue": "EMNLP 2026",
+      "publication": "https://aclanthology.org/2026.emnlp-main.1257/",
+      "resource": "code",
+      "resourceUrl": "https://github.com/SCUNLP/DREAMS"
     },
     {
       "id": "dualevolve",
@@ -736,6 +840,35 @@
       "preprint": "https://arxiv.org/abs/2610.30359",
       "venue": "",
       "publication": "",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
+      "id": "regional-sandbox",
+      "name": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+      "year": 2026,
+      "topics": [
+        "rsi",
+        "workflow"
+      ],
+      "preprint": "https://arxiv.org/abs/2612.30146",
+      "venue": "",
+      "publication": "",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
+      "id": "foreseeagent",
+      "name": "ForeseeAgent: A Research-Structured Agentic Workflow for Multi-Dimensional Scholarly Recommendation",
+      "year": 2026,
+      "topics": [
+        "profile",
+        "retrieval-process",
+        "workflow"
+      ],
+      "preprint": "",
+      "venue": "ASIS&T 2026 Poster",
+      "publication": "https://doi.org/10.1002/pra2.70278",
       "resource": "",
       "resourceUrl": ""
     },
@@ -930,6 +1063,21 @@
       "resourceUrl": ""
     },
     {
+      "id": "meddr",
+      "name": "MedDR: Causality-Guided Proactive Research Agents for Personalized Medication Recommendation",
+      "year": 2026,
+      "topics": [
+        "retrieval-process",
+        "tools-external",
+        "optimization"
+      ],
+      "preprint": "https://arxiv.org/abs/2612.32030",
+      "venue": "",
+      "publication": "",
+      "resource": "code",
+      "resourceUrl": "https://github.com/lixiang-222/MedDR"
+    },
+    {
       "id": "pamo",
       "name": "MediateRec / PAMO",
       "year": 2026,
@@ -986,6 +1134,21 @@
       "resourceUrl": "https://github.com/rutgerswiselab/memrec"
     },
     {
+      "id": "memvista",
+      "name": "MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents",
+      "year": 2026,
+      "topics": [
+        "memory",
+        "profile",
+        "optimization"
+      ],
+      "preprint": "https://arxiv.org/abs/2612.34311",
+      "venue": "",
+      "publication": "",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
       "id": "mixragrec",
       "name": "MixRAGRec",
       "year": 2026,
@@ -1011,6 +1174,21 @@
       "publication": "https://openreview.net/forum?id=b2UcmSJTPK",
       "resource": "",
       "resourceUrl": ""
+    },
+    {
+      "id": "mosaicrec",
+      "name": "MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents",
+      "year": 2026,
+      "topics": [
+        "rec-quality",
+        "action-quality",
+        "output-quality"
+      ],
+      "preprint": "https://arxiv.org/abs/2612.31020",
+      "venue": "",
+      "publication": "",
+      "resource": "code",
+      "resourceUrl": "https://github.com/zhiyiscs/MosaicRec"
     },
     {
       "id": "muser",
@@ -1041,7 +1219,7 @@
     },
     {
       "id": "nova",
-      "name": "NOVA: A Self-Evolving Swarm of AI Researchers",
+      "name": "NOVA-AutoResearch: A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
       "year": 2026,
       "topics": [
         "multi-coordination",
@@ -1063,6 +1241,36 @@
         "simulation-user"
       ],
       "preprint": "https://arxiv.org/abs/2611.36008",
+      "venue": "",
+      "publication": "",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
+      "id": "omnisim",
+      "name": "OmniSim",
+      "year": 2026,
+      "topics": [
+        "simulation-user",
+        "simulation-data",
+        "simulation-environment"
+      ],
+      "preprint": "",
+      "venue": "UMAP 2026 Demo",
+      "publication": "https://doi.org/10.1145/3774935.3812730",
+      "resource": "code",
+      "resourceUrl": "https://github.com/irecsys/OmniSim"
+    },
+    {
+      "id": "pair-ideation",
+      "name": "PAIR: A Private Agentic Ideation Recommender",
+      "year": 2026,
+      "topics": [
+        "workflow",
+        "multi-coordination",
+        "output-quality"
+      ],
+      "preprint": "https://arxiv.org/abs/2612.38177",
       "venue": "",
       "publication": "",
       "resource": "",
@@ -1140,6 +1348,22 @@
       "publication": "https://doi.org/10.1007/s44443-026-01537-1",
       "resource": "",
       "resourceUrl": ""
+    },
+    {
+      "id": "prta",
+      "name": "PRTA: Personalized Recommendation Tool Learning via Autonomous Language Agents",
+      "year": 2026,
+      "topics": [
+        "tools-rec",
+        "memory",
+        "tool-use",
+        "planning-ranking"
+      ],
+      "preprint": "https://arxiv.org/abs/2607.19739",
+      "venue": "RecSys 2026",
+      "publication": "https://doi.org/10.1145/3773078.3831794",
+      "resource": "code",
+      "resourceUrl": "https://github.com/mdyfrank/RecToolAgent"
     },
     {
       "id": "psyber",
@@ -1237,6 +1461,22 @@
       "publication": "",
       "resource": "",
       "resourceUrl": ""
+    },
+    {
+      "id": "recoatlas",
+      "name": "RecoAtlas: A Benchmark and RL Environment for LLM Recommendation Agents Optimizing Set-Level Utility",
+      "year": 2026,
+      "topics": [
+        "tools-rec",
+        "tool-use",
+        "rec-quality",
+        "simulation-environment"
+      ],
+      "preprint": "https://arxiv.org/abs/2605.18805",
+      "venue": "",
+      "publication": "",
+      "resource": "code",
+      "resourceUrl": "https://github.com/criteo-research/recoatlas"
     },
     {
       "id": "recrsi",
@@ -1387,8 +1627,8 @@
         "tool-use"
       ],
       "preprint": "https://arxiv.org/abs/2601.01118",
-      "venue": "",
-      "publication": "",
+      "venue": "KDD 2026",
+      "publication": "https://doi.org/10.1145/3770855.3818479",
       "resource": "",
       "resourceUrl": ""
     },
@@ -1449,6 +1689,21 @@
       "resourceUrl": ""
     },
     {
+      "id": "sera",
+      "name": "SERA: A Multi-Dimensional Evaluation Framework for Retail Agentic Shopping Assistants",
+      "year": 2026,
+      "topics": [
+        "output-quality",
+        "action-quality",
+        "rec-quality"
+      ],
+      "preprint": "",
+      "venue": "RecSys 2026 Research & Practice Notes",
+      "publication": "https://doi.org/10.1145/3773078.3841258",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
       "id": "shape-your-feed",
       "name": "Shape Your Feed",
       "year": 2026,
@@ -1461,6 +1716,21 @@
       "preprint": "https://arxiv.org/abs/2608.06632",
       "venue": "RecSys 2026",
       "publication": "https://doi.org/10.1145/3773078.3831877",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
+      "id": "shopperbench",
+      "name": "ShopperBench: A Benchmark for Personalized Shopping with Persona-Guided Simulation",
+      "year": 2026,
+      "topics": [
+        "simulation-user",
+        "action-quality",
+        "rec-quality"
+      ],
+      "preprint": "",
+      "venue": "EACL 2026 Industry",
+      "publication": "https://aclanthology.org/2026.eacl-industry.62/",
       "resource": "",
       "resourceUrl": ""
     },
@@ -1570,6 +1840,20 @@
       "resourceUrl": ""
     },
     {
+      "id": "tare",
+      "name": "Tare: Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "year": 2026,
+      "topics": [
+        "rsi",
+        "action-quality"
+      ],
+      "preprint": "https://arxiv.org/abs/2612.31572",
+      "venue": "",
+      "publication": "",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
       "id": "tasteprint",
       "name": "Tasteprint",
       "year": 2026,
@@ -1607,6 +1891,21 @@
       "preprint": "",
       "venue": "CIKM 2026",
       "publication": "https://doi.org/10.1145/3799682.3840738",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
+      "id": "user-centered-agentic",
+      "name": "Toward User-Centered Agentic Recommendation: When Does Platform Competition Benefit Users?",
+      "year": 2026,
+      "topics": [
+        "multi-coordination",
+        "rec-quality",
+        "planning-ranking"
+      ],
+      "preprint": "https://arxiv.org/abs/2611.04203",
+      "venue": "",
+      "publication": "",
       "resource": "",
       "resourceUrl": ""
     },
@@ -1656,6 +1955,21 @@
       "resourceUrl": ""
     },
     {
+      "id": "visual-inception",
+      "name": "Visual Inception / CognitiveGuard",
+      "year": 2026,
+      "topics": [
+        "memory",
+        "tools-multimodal",
+        "action-quality"
+      ],
+      "preprint": "https://arxiv.org/abs/2604.16966",
+      "venue": "ACL 2026",
+      "publication": "https://aclanthology.org/2026.acl-long.954/",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
       "id": "weight-coding",
       "name": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits",
       "year": 2026,
@@ -1678,6 +1992,20 @@
       "preprint": "https://arxiv.org/abs/2611.36398",
       "venue": "",
       "publication": "",
+      "resource": "",
+      "resourceUrl": ""
+    },
+    {
+      "id": "wmg-rl",
+      "name": "WMG-RL / UEWM",
+      "year": 2026,
+      "topics": [
+        "simulation-user",
+        "simulation-utility"
+      ],
+      "preprint": "https://arxiv.org/abs/2609.01067",
+      "venue": "EMNLP 2026",
+      "publication": "https://aclanthology.org/2026.emnlp-main.2012/",
       "resource": "",
       "resourceUrl": ""
     },
@@ -1877,6 +2205,21 @@
       "resourceUrl": "https://github.com/ashmibanerjee/collab-rec"
     },
     {
+      "id": "crave",
+      "name": "CRAVE: LLM-based Conversational Recommendation Agents with Collaborative Verbalized Experience",
+      "year": 2025,
+      "topics": [
+        "memory",
+        "retrieval-content",
+        "planning-interaction"
+      ],
+      "preprint": "",
+      "venue": "Findings of EMNLP 2025",
+      "publication": "https://aclanthology.org/2025.findings-emnlp.119/",
+      "resource": "code",
+      "resourceUrl": "https://github.com/yaochenzhu/CRAVE"
+    },
+    {
       "id": "creagent",
       "name": "CreAgent",
       "year": 2025,
@@ -1888,6 +2231,21 @@
       "publication": "",
       "resource": "code",
       "resourceUrl": "https://github.com/shawnye2000/CreAgent"
+    },
+    {
+      "id": "csi",
+      "name": "CSI / CSUSER: Towards Personalized Conversational Sales Agents",
+      "year": 2025,
+      "topics": [
+        "profile",
+        "planning-interaction",
+        "simulation-user"
+      ],
+      "preprint": "https://arxiv.org/abs/2504.08754",
+      "venue": "Findings of EMNLP 2025",
+      "publication": "https://aclanthology.org/2025.findings-emnlp.275/",
+      "resource": "code",
+      "resourceUrl": "https://github.com/kimtongyoung/CSI"
     },
     {
       "id": "dyta4rec",
@@ -1917,6 +2275,21 @@
       "publication": "https://aclanthology.org/2025.findings-acl.307/",
       "resource": "code",
       "resourceUrl": "https://github.com/XueyangFeng/ECPO"
+    },
+    {
+      "id": "user-centric-refinement",
+      "name": "Enhancing Recommendation Explanations through User-Centric Refinement",
+      "year": 2025,
+      "topics": [
+        "multi-coordination",
+        "workflow",
+        "output-quality"
+      ],
+      "preprint": "https://arxiv.org/abs/2502.11721",
+      "venue": "Findings of EMNLP 2025",
+      "publication": "https://aclanthology.org/2025.findings-emnlp.434/",
+      "resource": "",
+      "resourceUrl": ""
     },
     {
       "id": "ggbond",
@@ -2073,6 +2446,21 @@
       "publication": "https://doi.org/10.1145/3705328.3748055",
       "resource": "code",
       "resourceUrl": "https://github.com/E-qin/MoRE-Rec"
+    },
+    {
+      "id": "ocg-agent",
+      "name": "OCG-Agent",
+      "year": 2025,
+      "topics": [
+        "retrieval-process",
+        "planning-ranking",
+        "workflow"
+      ],
+      "preprint": "",
+      "venue": "EMNLP 2025",
+      "publication": "https://aclanthology.org/2025.emnlp-main.667/",
+      "resource": "code",
+      "resourceUrl": "https://github.com/Ancientshi/OCG-Agent"
     },
     {
       "id": "personax",
@@ -2404,8 +2792,8 @@
       "preprint": "",
       "venue": "NAACL 2024",
       "publication": "https://aclanthology.org/2024.naacl-long.83/",
-      "resource": "",
-      "resourceUrl": ""
+      "resource": "code",
+      "resourceUrl": "https://github.com/granelle/naacl24-user-sim"
     },
     {
       "id": "hybrid-macrs",
@@ -2467,6 +2855,21 @@
       "publication": "",
       "resource": "",
       "resourceUrl": ""
+    },
+    {
+      "id": "pepper",
+      "name": "PEPPER: Target-free User Simulation for Evaluating Conversational Recommender Systems",
+      "year": 2024,
+      "topics": [
+        "simulation-user",
+        "simulation-validity",
+        "simulation-utility"
+      ],
+      "preprint": "https://arxiv.org/abs/2411.16160",
+      "venue": "Findings of EMNLP 2025",
+      "publication": "https://aclanthology.org/2025.findings-emnlp.1067/",
+      "resource": "code",
+      "resourceUrl": "https://github.com/happysnail06/PEPPER"
     },
     {
       "id": "puma",
