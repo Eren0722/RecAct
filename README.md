@@ -2,15 +2,15 @@
 
 <img src="docs/site/favicon.png" width="56" height="56" alt="">
 
-<h1>RecAct</h1>
+<h1>AgeGR</h1>
 
-<p>面向 Agentic Recommendation 的开源研究框架</p>
+<p>Agentic Generative Recommendation · 智能体生成式推荐研究框架</p>
 
 **[Agentic Rec 论文库](papers/library.md) · [网页筛选](https://eren0722.github.io/RecAct/library.html) · [每周新增](https://eren0722.github.io/RecAct/#weekly) · [文档导航](docs/README.md) · [参与贡献](CONTRIBUTING.md)**
 
 </div>
 
-RecAct 提供统一的数据、生成式推荐基线和评测接口，用来检验一个具体问题：**Agent 主动查到的证据，能不能让推荐更好？**
+AgeGR（原 RecAct）提供统一的数据、生成式推荐基线和评测接口，用来检验一个具体问题：**Agent 主动查到的证据，能不能让推荐更好？**
 
 ## 核心功能
 
